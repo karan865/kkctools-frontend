@@ -74,7 +74,7 @@ const jsonLd = [
         name: 'How do I use a stud calculator for a wall with doors and windows?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Enter your total wall run length, height, and stud spacing (16" or 24" OC). Then enter the number of wall corners, partition T-intersections, door openings, and window openings. The calculator adds the required king studs, jack trimmer studs, header boards, and a waste allowance (10% recommended) so you order the exact lumber needed without shortages.',
+          text: 'Enter total length, spacing, corners, T-walls, doors and windows; the calculator adds king/jack studs and waste.',
         },
       },
       {
@@ -90,7 +90,7 @@ const jsonLd = [
         name: 'What is the rule of thumb for calculating studs?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'A common rule of thumb is one stud per linear foot of wall (1 stud per linear foot). While 16-inch on-center field framing only places a stud every 1.33 feet (0.75 studs per linear foot), the extra 0.25 studs per foot serves as a quick ballpark for walls with a few openings and corners. For an exact lumber list and cost estimate, always use the calculator.',
+          text: 'A common contractor rule of thumb is 1 stud per linear foot of wall. It serves as a quick ballpark for walls with a few openings; use the calculator for the exact count.',
         },
       },
       {
@@ -106,7 +106,7 @@ const jsonLd = [
         name: 'Do I need a pressure-treated bottom plate?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Yes, pressure-treated lumber is required by most building codes where the bottom plate sits directly on interior concrete slabs or basement floors in contact with the ground, unless separated by an approved continuous moisture-barrier sill gasket.',
+          text: 'Most building codes require pressure-treated lumber where a plate sits on concrete in contact with the ground, unless separated by an approved moisture barrier or sill gasket.',
         },
       },
       {
@@ -114,7 +114,7 @@ const jsonLd = [
         name: 'Should I use 2x4 or 2x6 lumber for framing?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Use 2x4 lumber for standard interior non-bearing partition walls, basement divider walls, and closet framing (3.5-inch finished cavity depth). Use 2x6 lumber for exterior walls to accommodate high-R-value R-19 or R-21 insulation batts, tall walls over 10 feet, second-story exterior load-bearing walls, and plumbing wet walls containing 3-inch drain pipes.',
+          text: 'Use 2x4 lumber for interior non-bearing partition walls, divider walls, and standard closets. Use 2x6 lumber for exterior walls to accommodate high-R-value insulation batts, load-bearing exterior walls, and plumbing wet walls.',
         },
       },
     ],

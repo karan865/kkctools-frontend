@@ -33,10 +33,6 @@ export interface SquareFootageContent {
 
 export const SQUARE_FOOTAGE_FAQS: FaqItem[] = [
   {
-    q: 'What is a sqft calculator and how does it work?',
-    a: 'A sqft calculator is a specialized area calculation tool designed to measure two-dimensional surface space in square feet. It works by taking the linear dimensions of a space—most commonly length and width—converting any mixed units into decimal feet, and multiplying them together according to the appropriate geometric formula. It also accounts for practical installation needs by applying waste percentages and estimating total material cost.',
-  },
-  {
     q: 'How do you figure out square footage of a room?',
     a: 'To figure out square footage of a rectangular room, measure its length and width in feet using a standard tape measure or laser distance meter. Then multiply those two numbers together: Length (ft) × Width (ft) = Square Footage (sq ft). For example, a 12 ft by 15 ft room equals 180 square feet. If you measure in inches, multiply length by width and divide by 144.',
   },
@@ -51,14 +47,6 @@ export const SQUARE_FOOTAGE_FAQS: FaqItem[] = [
   {
     q: 'How much waste percentage should I add for flooring or tile?',
     a: 'For standard square or rectangular rooms using straight-lay tile, laminate, or hardwood planks, professional contractors recommend adding a 10% waste buffer to account for end-cuts and trimming. For diagonal layouts, herringbone patterns, complex room geometries, or rooms with multiple pillars, increase your waste allowance to 15% to 20%.',
-  },
-  {
-    q: 'How do you convert square feet to square meters (m²)?',
-    a: 'To convert square feet to square meters, multiply the square footage by 0.09290304 (or divide by 10.7639). For example, a 500 sq ft room equals 500 × 0.09290304 ≈ 46.45 square meters. Conversely, to convert square meters to square feet, multiply square meters by 10.7639.',
-  },
-  {
-    q: 'How do I convert square feet to linear feet?',
-    a: 'Square feet measures 2D surface area, while linear feet measures 1D length. To convert square feet to linear feet of material, divide the square footage by the width of the material expressed in feet: Linear Feet = Square Feet ÷ Material Width (ft). For instance, 100 sq ft of 6-inch wide (0.5 ft) flooring planks requires 100 ÷ 0.5 = 200 linear feet of boards.',
   },
   {
     q: 'How do real estate agents calculate house square footage (GLA)?',

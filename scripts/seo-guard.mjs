@@ -66,9 +66,12 @@ function relToRoutePath(rel) {
   return '/' + rel;
 }
 
-function normalizeText(str) {
+// Strip tags only from HTML strings (JSON-LD answers). Visible text from cheerio is already plain text,
+// and running the tag regex on it deletes everything between a literal "<" and the next ">".
+function normalizeText(str, { isHtml = false } = {}) {
   return String(str || '')
-    .replace(/<[^>]+>/g, ' ')
+    // Real tags only (<p>, </strong>), so math like "a² + b² < c²" survives.
+    .replace(isHtml ? /<\/?[a-zA-Z][^<>]*>/g : /$^/, ' ')
     .replace(/&rsquo;|&lsquo;|&#39;|&apos;/g, "'")
     .replace(/&rdquo;|&ldquo;|&quot;/g, '"')
     .replace(/&amp;/g, '&')
@@ -114,7 +117,10 @@ const BANNED_PHRASES = [
 for (const file of htmlFiles) {
   const routePath = relToRoutePath(file.rel);
   const route = routesByPath.get(routePath);
-  const is404 = file.rel === '404.html';
+  const is404 =
+    file.rel === '404.html' ||
+    file.rel === '404/index.html' ||
+    file.rel === '_not-found/index.html';
   const html = fs.readFileSync(file.full, 'utf8');
   const sizeBytes = Buffer.byteLength(html, 'utf8');
   const sizeKb = (sizeBytes / 1024).toFixed(1);
@@ -147,7 +153,7 @@ for (const file of htmlFiles) {
     if (hasType(node, 'FAQPage') && Array.isArray(node.mainEntity)) {
       faqCount += node.mainEntity.length;
       for (const q of node.mainEntity) {
-        const ansText = normalizeText(q?.acceptedAnswer?.text || '');
+        const ansText = normalizeText(q?.acceptedAnswer?.text || '', { isHtml: true });
         if (ansText && !visibleText.includes(ansText)) {
           invisibleFaqCount++;
         }
@@ -182,8 +188,15 @@ for (const file of htmlFiles) {
   }
 
   // G7: Banned phrases (error)
+  // '#1' and 'most accurate' only count as self-claims about the site or a tool. UI labels such as
+  // "Area #1" / "Drop #1" and factual statements such as "the Rule of 72 is most accurate for…" are fine.
+  const SELF_CLAIM = {
+    '#1': /\b(?:ranked|rated|voted|the|our)\s+#1\b|#1\s+(?:calculator|tool|site|choice|rated|ranked|free)\b/,
+    'most accurate': /\b(?:the|our)\s+most accurate\s+(?:calculator|tool|site|estimator|estimate|results?)\b|\bmost accurate\s+(?:calculator|tool|site|estimator)\b/,
+  };
   for (const phrase of BANNED_PHRASES) {
-    if (visibleText.includes(phrase)) {
+    const matched = SELF_CLAIM[phrase] ? SELF_CLAIM[phrase].test(visibleText) : visibleText.includes(phrase);
+    if (matched) {
       const msg = `[G7] ${routePath}: Banned phrase "${phrase}"`;
       errors.push(msg);
       pageErrors.push(`G7(${phrase})`);
@@ -269,10 +282,32 @@ for (const route of routesByPath.values()) {
   if (route.published && route.updated !== route.published && !route.updateNote?.trim()) {
     errors.push(`[G4] ${route.path}: updated (${route.updated}) != published (${route.published}) but updateNote is empty`);
   }
+  if (route.updateNote?.includes('pending owner review')) {
+    warnings.push(`[G4] ${route.path}: updated ${route.updated} still waits for the owner's keep/revert decision`);
+  }
 }
 
-// G5: Skipped until published exists (Phase B)
-const g5Status = 'SKIPPED (published field not yet added — Phase B)';
+// G5: at most 2 new indexable routes with a published date inside any 7-day window after 2026-12-03
+const FREEZE_START = '2026-12-04';
+const MAX_NEW_PER_WEEK = 2;
+const dayNumber = (d) => Math.floor(Date.parse(`${d}T00:00:00Z`) / 86400000);
+const newRoutes = [...routesByPath.values()]
+  .filter((r) => r.indexable && r.published && r.published >= FREEZE_START)
+  .sort((a, b) => a.published.localeCompare(b.published));
+let g5Failed = false;
+for (let i = 0; i < newRoutes.length; i++) {
+  const windowRoutes = newRoutes.filter(
+    (r) => dayNumber(r.published) >= dayNumber(newRoutes[i].published) && dayNumber(r.published) < dayNumber(newRoutes[i].published) + 7,
+  );
+  if (windowRoutes.length > MAX_NEW_PER_WEEK) {
+    g5Failed = true;
+    errors.push(`[G5] ${windowRoutes.length} new indexable routes published within 7 days from ${newRoutes[i].published} (max ${MAX_NEW_PER_WEEK}): ${windowRoutes.map((r) => r.path).join(', ')}`);
+    break;
+  }
+}
+const missingPublished = [...routesByPath.values()].filter((r) => r.indexable && !r.published).length;
+if (missingPublished > 0) errors.push(`[G5] ${missingPublished} indexable route(s) have no published date`);
+const g5Status = g5Failed ? 'FAILED' : `PASS (${newRoutes.length} new route(s) since ${FREEZE_START})`;
 
 // --- Format report ---
 const lines = [];

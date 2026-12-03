@@ -156,7 +156,7 @@ export default function PaintCostCalculatorPage() {
 
         <div className={styles.contentWrapper}>
           <p className={styles.dateVerified} style={{ marginTop: '16px', marginBottom: '8px' }}>
-            Last updated: November 2026. Prices are typical US retail and contractor ranges; enter your local price.
+            Last updated: November 2026. Paint prices are starting values you can change; enter your local price.
           </p>
           <div style={{ marginBottom: '24px', color: 'var(--ink-2)', lineHeight: 1.65 }}>
             <p className={styles.paragraph}>
@@ -314,34 +314,24 @@ export default function PaintCostCalculatorPage() {
                   <tr>
                     <th>Project Scope</th>
                     <th>DIY Material Budget (Mid-Grade)</th>
-                    <th>Professional Painter Turnkey Cost</th>
-                    <th>Estimated DIY Cash Savings</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr>
                     <td><strong>Small Room (10 × 10 ft)</strong></td>
                     <td>$80 – $130</td>
-                    <td>$270 – $670</td>
-                    <td>Save $190 – $540</td>
                   </tr>
                   <tr>
                     <td><strong>Standard Bedroom (12 × 12 ft)</strong></td>
                     <td>$115 – $170</td>
-                    <td>$330 – $830</td>
-                    <td>Save $215 – $660</td>
                   </tr>
                   <tr>
                     <td><strong>Master Suite (14 × 16 ft)</strong></td>
                     <td>$145 – $210</td>
-                    <td>$430 – $1,070</td>
-                    <td>Save $285 – $860</td>
                   </tr>
                   <tr>
                     <td><strong>Whole House (2,000–2,300 sq ft)</strong></td>
                     <td>$650 – $1,200</td>
-                    <td>$4,000 – $11,000</td>
-                    <td>Save $3,350 – $9,800</td>
                   </tr>
                 </tbody>
               </table>
@@ -351,7 +341,7 @@ export default function PaintCostCalculatorPage() {
               <strong>DIY Cost Structure per Room:</strong> For a typical 12x14 room, two gallons of mid-grade interior latex paint cost about $90 ($45/gal). Sundries (painter&apos;s tape, 3/8&quot; microfiber roller covers, metal tray liners, drop cloths) add about $25 to $50. If applying primer, add $25 to $50. Your total out-of-pocket DIY cost is <strong>about $115 to $190</strong> per room (premium boutique paints can push this toward ~$230).
             </p>
             <p className={styles.paragraph}>
-              <strong>Professional Contractor Pricing:</strong> Professional painters typically charge <strong>$1.00 to $2.50 per square foot</strong> of paintable surface area (or $35 to $60 per hour per painter). That equates to $330–$830 for a 12×12 room and $370–$910 for a 12×14 room. Homeowners who supply their own labor save roughly <strong>50% to 80%</strong> compared to professional contractor quotes.
+              <strong>Comparing with a painter:</strong> Painters quote per square foot, per hour or per room, and rates vary a lot by region and job. We don&apos;t publish a typical rate because we have no reliable source for one. Get 2–3 local quotes, check whether each covers walls only or walls and ceilings, and enter the per-square-foot rate in the calculator to compare it with your DIY cost.
             </p>
           </section>
 

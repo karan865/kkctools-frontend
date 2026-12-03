@@ -11,11 +11,11 @@
 
 | # | Question | Answer (owner) |
 |---|---|---|
-| Q1 | What do you personally do for each tool? For example: write the spec, pick the sources, read the final page, test the numbers by hand, nothing yet? Be exact; this goes on the About page | |
-| Q2 | Which AI tools build the code and the text (Antigravity / Gemini, Claude, others)? Can we say so publicly on the About and editorial policy pages? | |
-| Q3 | Is "Senior software engineer" your current, real job title? Should it stay in the schema and on About? | |
-| Q4 | Should the public name be "Karan Kumar" everywhere (instead of "KKC Tools Team")? | |
-| Q5 | For the paint "pro rate" ($1.00–$2.50 per sq ft) and other prices: do you have a source you opened, or should these become user inputs with no default range? | |
+| Q1 | What do you personally do for each tool? For example: write the spec, pick the sources, read the final page, test the numbers by hand, nothing yet? Be exact; this goes on the About page | Writes the spec/prompt for each tool and reads the final page before it is published. Does not pick sources or hand-test numbers (answered 2026-12-03). |
+| Q2 | Which AI tools build the code and the text (Antigravity / Gemini, Claude, others)? Can we say so publicly on the About and editorial policy pages? | Yes, publicly, with names: Gemini (Antigravity) and Claude (2026-12-03). |
+| Q3 | Is "Senior software engineer" your current, real job title? Should it stay in the schema and on About? | Yes, current and real. Keep in schema and About (2026-12-03). |
+| Q4 | Should the public name be "Karan Kumar" everywhere (instead of "KKC Tools Team")? | Karan Kumar everywhere instead of KKC Tools Team (2026-12-03). |
+| Q5 | For the paint "pro rate" ($1.00–$2.50 per sq ft) and other prices: do you have a source you opened, or should these become user inputs with no default range? | Make them user inputs with no default range (2026-12-03). |
 
 ## Part 2 — Page review entries
 

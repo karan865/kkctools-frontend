@@ -59,32 +59,8 @@ const faqs = [
     a: `Stacked discounts compound sequentially rather than adding together. A 20% discount followed by an extra 10% discount on a $100 item does NOT equal 30% off ($70). Instead, the first 20% off reduces $100 to $80; the extra 10% off is then applied to the remaining $80, saving an additional $8.00. The final sale price is $${exStacked20and10.salePrice.toFixed(2)}, representing an effective ${exStacked20and10.effectiveDiscountPercent.toFixed(2)}% total discount.`,
   },
   {
-    q: 'Is it better to apply a dollar coupon before or after a percentage discount?',
-    a: `For shoppers, applying a percentage discount FIRST gives a lower total whenever the percentage discount exceeds the coupon fraction of the original price. For example, on a $100 item with 20% off and a $15 coupon: applying the 20% first drops the price to $80, and subtracting $15 gives $${exCouponPercentFirst.salePrice.toFixed(2)}. Applying the $15 coupon first reduces $100 to $85, and taking 20% off $85 gives $${exCouponFirst.salePrice.toFixed(2)} ($3.00 more expensive). Most retail POS systems automatically apply percentage store sales before manufacturer coupons.`,
-  },
-  {
     q: 'Is sales tax calculated before or after the discount?',
     a: `In almost all US states and Canadian provinces, state and local sales tax is calculated on the net discounted price paid by the customer for store-funded sales and retailer discounts. For example, on a $100 item discounted to $80 with an 8% sales tax, tax is $6.40 (total $86.40). However, if a manufacturer coupon is used where the retailer is reimbursed by the manufacturer, some state tax authorities (like California and New York) require sales tax to be assessed on the pre-coupon retail value.`,
-  },
-  {
-    q: 'How do BOGO and 3-for-2 deals translate into real percentage discounts?',
-    a: `Buy 1 Get 1 Free (BOGO) equals an exact 50.00% discount across 2 items ($${exBogoFree.pricePerUnit.toFixed(2)}/unit on a $${exBogoFree.totalOriginalCost / 2} item). Buy 1 Get 1 at 50% Off equals an effective ${exBogo50.effectiveDiscountPercent.toFixed(2)}% discount across both items ($${exBogo50.pricePerUnit.toFixed(2)}/unit on $60 items). Buy 2 Get 1 Free (3-for-2) yields a ${exBuy2Get1.effectiveDiscountPercent.toFixed(2)}% discount across all three units.`,
-  },
-  {
-    q: 'How much is 30% off $50?',
-    a: `30% off $50 is exactly $${ex30off50.salePrice.toFixed(2)}. To calculate it: 30% of $50 is $50 × 0.30 = $${ex30off50.totalSavings.toFixed(2)} in savings. Subtracting $${ex30off50.totalSavings.toFixed(2)} from $50 gives a final checkout price of $${ex30off50.salePrice.toFixed(2)}.`,
-  },
-  {
-    q: 'Why does the percentage discount matter if I already know the dollar savings?',
-    a: `The percentage discount reveals the proportional value of the deal relative to the investment. Saving $20 on a $40 shirt is a massive 50% discount, whereas saving $20 on a $2,000 refrigerator is a negligible 1% discount. Comparing percentages enables you to prioritize deals across different budget categories and spot genuine clearance bargains.`,
-  },
-  {
-    q: 'How does offering a discount impact a business owner’s profit margin?',
-    a: `Discounts erode profit margins much faster than top-line revenue because product costs (COGS) remain fixed. For example, if you sell an item for $100 that costs $60 to produce, your gross profit is $40 (40% margin). If you offer a 20% discount (sale price $80), your cost is still $60, leaving just $20 in profit—a 50% plunge in dollar earnings, dropping your profit margin to 25%.`,
-  },
-  {
-    q: 'How do you calculate a discount in Excel or Google Sheets?',
-    a: `In Excel or Google Sheets, if cell A2 contains the original price ($100) and cell B2 contains the discount percentage (20 or 20%), calculate the sale price using the formula =A2*(1-B2/100) (or =A2*(1-B2) if formatted as a percentage). To calculate total dollar savings, use =A2*(B2/100).`,
   },
 ];
 

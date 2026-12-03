@@ -91,6 +91,7 @@ export default function PaintCalculator() {
   const [ceilingPrice, setCeilingPrice] = useState<string>('45');
   const [primerPrice, setPrimerPrice] = useState<string>('25');
   const [sundriesCost, setSundriesCost] = useState<string>('25');
+  const [proQuote, setProQuote] = useState<string>('');
 
   const [copied, setCopied] = useState<boolean>(false);
   const idPrefix = useId();
@@ -169,6 +170,7 @@ export default function PaintCalculator() {
     setCeilingPrice('45');
     setPrimerPrice('25');
     setSundriesCost('25');
+    setProQuote('');
     setCopied(false);
   };
 
@@ -209,6 +211,7 @@ export default function PaintCalculator() {
     ceilingPricePerGallon: parseDimension(ceilingPrice),
     primerPricePerGallon: parseDimension(primerPrice),
     sundriesCost: parseDimension(sundriesCost),
+    proQuotePerSqFt: proQuote.trim() === '' ? undefined : parseDimension(proQuote),
   };
 
   const result = calculatePaint(calculationInput);
@@ -230,10 +233,10 @@ DIY Material Budget:
 ${result.ceilingPaintCost > 0 ? `• Ceiling Paint: $${result.ceilingPaintCost.toLocaleString()}\n` : ''}${result.primerCost > 0 ? `• Primer: $${result.primerCost.toLocaleString()}\n` : ''}• Supplies & Sundries: $${result.sundriesCost.toLocaleString()}
 • Total DIY Cost: $${result.totalDIYCost.toLocaleString()}
 
-Professional Contractor Benchmark:
-• Typical Pro Labor & Materials: $${result.proEstimateLow.toLocaleString()} – $${result.proEstimateHigh.toLocaleString()} (Estimate only. Get 2–3 local quotes.)
-• Estimated DIY Savings: $${result.proSavingsLow.toLocaleString()} – $${result.proSavingsHigh.toLocaleString()}
-
+${result.proEstimate !== null && result.proSavings !== null ? `Painter's Quote Comparison:
+• Painter (your quoted rate): $${result.proEstimate.toLocaleString()}
+• Estimated DIY Savings: $${result.proSavings.toLocaleString()}
+` : ''}
 Calculated with KKCTools Paint Cost Calculator (https://kkctools.com/paint-cost-calculator/)`;
 
     if (navigator.clipboard) {
@@ -720,6 +723,21 @@ Calculated with KKCTools Paint Cost Calculator (https://kkctools.com/paint-cost-
                   placeholder="25"
                 />
               </div>
+
+              <div className={styles.fieldGroup}>
+                <label htmlFor={`${idPrefix}-pro-quote`} className={styles.label}>
+                  Painter&apos;s quote ($ per sq ft, optional)
+                </label>
+                <input
+                  id={`${idPrefix}-pro-quote`}
+                  type="text"
+                  inputMode="decimal"
+                  className={styles.inputField}
+                  value={proQuote}
+                  onChange={(e) => setProQuote(e.target.value)}
+                  placeholder="From your local quote"
+                />
+              </div>
             </div>
           </div>
 
@@ -861,16 +879,23 @@ Calculated with KKCTools Paint Cost Calculator (https://kkctools.com/paint-cost-
 
           {/* PRO Contractor Benchmark */}
           <div className={styles.proBenchmarkCard}>
-            <div className={styles.proBenchmarkTitle}>Professional Contractor Benchmark</div>
-            <div className={styles.proBenchmarkPrice}>
-              ${result.proEstimateLow.toLocaleString()} – ${result.proEstimateHigh.toLocaleString()}
-            </div>
-            <div className={styles.proBenchmarkDesc}>
-              Estimated professional turnkey cost ($1.00–$2.50 per sq ft of surface). You save approximately{' '}
-              <strong>${result.proSavingsLow.toLocaleString()} – ${result.proSavingsHigh.toLocaleString()}</strong> by painting yourself.
-            </div>
+            <div className={styles.proBenchmarkTitle}>DIY vs Hiring a Painter</div>
+            {result.proEstimate !== null && result.proSavings !== null ? (
+              <>
+                <div className={styles.proBenchmarkPrice}>${result.proEstimate.toLocaleString()}</div>
+                <div className={styles.proBenchmarkDesc}>
+                  Your painter&apos;s rate × {result.totalPaintableSurfaceSqFt.toLocaleString()} sq ft of paintable surface.
+                  Painting it yourself saves about <strong>${result.proSavings.toLocaleString()}</strong>.
+                </div>
+              </>
+            ) : (
+              <div className={styles.proBenchmarkDesc}>
+                Painter prices vary a lot by region and job. Enter the per-square-foot rate from a local quote
+                above to compare it with your DIY cost of ${result.totalDIYCost.toLocaleString()}.
+              </div>
+            )}
             <div className={styles.proBenchmarkFootnote}>
-              Estimate only. Get 2–3 local quotes for actual contractor bids.
+              Get 2–3 local quotes, and check whether each one prices walls only or walls and ceilings.
             </div>
           </div>
 

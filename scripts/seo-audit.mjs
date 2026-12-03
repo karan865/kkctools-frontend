@@ -11,11 +11,10 @@ const isStrict = process.argv.includes('--strict');
 // Extract all routes of type 'tool' from src/lib/routes.ts
 const routesFile = fs.readFileSync(path.join(ROOT_DIR, 'src', 'lib', 'routes.ts'), 'utf8');
 const toolRoutes = new Set();
-for (const match of routesFile.matchAll(/path:\s*['"]([^'"]+)['"][\s\S]*?type:\s*['"]tool['"]/g)) {
-  toolRoutes.add(match[1]);
-}
-for (const match of routesFile.matchAll(/type:\s*['"]tool['"][\s\S]*?path:\s*['"]([^'"]+)['"]/g)) {
-  toolRoutes.add(match[1]);
+// Read each route object on its own, so a 'tool' type never leaks into the next route's path.
+for (const block of routesFile.matchAll(/\{[^{}]*\}/g)) {
+  const p = block[0].match(/path:\s*['"]([^'"]+)['"]/);
+  if (p && /type:\s*['"]tool['"]/.test(block[0])) toolRoutes.add(p[1]);
 }
 
 if (!fs.existsSync(OUT_DIR)) {

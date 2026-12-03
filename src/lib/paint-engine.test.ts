@@ -210,29 +210,20 @@ describe('paint-engine', () => {
     expect(res.primerGallonsToBuy).toBe(2);
   });
 
-  // Test vector 7: Pro benchmark for 12x12 -> $330-$830; for 14x12 (365 sq ft) -> $370-$910
-  it('vector 7: pro benchmark for 12x12 -> $330-$830; for 14x12 -> $370-$910', () => {
-    // 12x12: net wall 333, ceiling OFF -> 333 sq ft
-    // proLow = round10(333 * 1.00) = 330; proHigh = round10(333 * 2.50) = 832.5 -> 830
-    const res12 = calculatePaint({
-      rooms: [{ id: '1', name: '12x12', lengthFeet: 12, widthFeet: 12, heightFeet: 8, doorsCount: 1, windowsCount: 2, includeCeiling: false }],
-      textureKey: 'smooth',
-      coats: 2,
-      includePrimer: false,
-    });
-    expect(res12.proEstimateLow).toBe(330);
-    expect(res12.proEstimateHigh).toBe(830);
+  // Test vector 7: pro comparison only from the user's own quote rate (no built-in rate)
+  it('vector 7: no quote -> no pro estimate; $2/sq ft quote on 12x12 (333 sq ft) -> $670', () => {
+    const room = { id: '1', name: '12x12', lengthFeet: 12, widthFeet: 12, heightFeet: 8, doorsCount: 1, windowsCount: 2, includeCeiling: false };
+    const noQuote = calculatePaint({ rooms: [room], textureKey: 'smooth', coats: 2, includePrimer: false });
+    expect(noQuote.proEstimate).toBeNull();
+    expect(noQuote.proSavings).toBeNull();
 
-    // 14x12: net wall 365, ceiling OFF -> 365 sq ft
-    // proLow = round10(365 * 1.00) = 370; proHigh = round10(365 * 2.50) = 912.5 -> 910
-    const res14 = calculatePaint({
-      rooms: [{ id: '1', name: '14x12', lengthFeet: 14, widthFeet: 12, heightFeet: 8, doorsCount: 1, windowsCount: 2, includeCeiling: false }],
-      textureKey: 'smooth',
-      coats: 2,
-      includePrimer: false,
-    });
-    expect(res14.proEstimateLow).toBe(370);
-    expect(res14.proEstimateHigh).toBe(910);
+    // 333 * 2 = 666 -> round10 -> 670
+    const withQuote = calculatePaint({ rooms: [room], textureKey: 'smooth', coats: 2, includePrimer: false, proQuotePerSqFt: 2 });
+    expect(withQuote.proEstimate).toBe(670);
+    expect(withQuote.proSavings).toBe(Math.round(670 - withQuote.totalDIYCost));
+
+    const zeroQuote = calculatePaint({ rooms: [room], textureKey: 'smooth', coats: 2, includePrimer: false, proQuotePerSqFt: 0 });
+    expect(zeroQuote.proEstimate).toBeNull();
   });
 
   // Test vector 8: Multi-room 12x12 + 10x10 -> totals 602 net wall; 1,204 / 380 = 3.168 -> 3 gal + 1 qt (rounding on sum, not per room)
@@ -362,7 +353,6 @@ describe('paint-engine', () => {
     expect(res.wallPaintCost).toBe(90); // 2 * 45 = 90
     expect(res.sundriesCost).toBe(25);
     expect(res.totalDIYCost).toBe(115); // 90 + 25 = 115
-    expect(res.proEstimateLow).toBe(370);
-    expect(res.proEstimateHigh).toBe(910);
+    expect(res.proEstimate).toBeNull();
   });
 });

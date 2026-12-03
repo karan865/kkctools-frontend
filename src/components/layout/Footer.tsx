@@ -203,6 +203,7 @@ export default function Footer() {
         <div className={styles.companyRibbon}>
           <nav className={styles.companyNav} aria-label="Footer Company & Legal Navigation">
             <Link href="/about/" className={styles.companyLink}>About Us</Link>
+            <Link href="/editorial-policy/" className={styles.companyLink}>Editorial Policy</Link>
             <span className={styles.dot}>·</span>
             <Link href="/guides/" className={styles.companyLink}>Guides &amp; Articles</Link>
             <span className={styles.dot}>·</span>

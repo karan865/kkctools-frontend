@@ -114,7 +114,7 @@ const jsonLd = [
         name: 'How many tons in a cubic yard of sand / topsoil / mulch?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'One cubic yard of dry concrete sand weighs approximately 1.35 tons (2,700 lb), wet packed sand weighs 1.60 tons (3,200 lb), screened topsoil weighs 1.10 tons (2,200 lb), and shredded hardwood mulch weighs approximately 0.40 tons (800 lb).',
+          text: 'One cubic yard of dry concrete sand weighs 1.35 tons (2,700 lb), wet packed sand weighs 1.60 tons (3,200 lb), screened topsoil weighs 1.10 tons (2,200 lb), and shredded hardwood mulch weighs 0.40 tons (800 lb).',
         },
       },
       {
@@ -533,7 +533,7 @@ export default function TonsToCubicYardsPage() {
                   How many cubic yards in a ton?
                 </h3>
                 <p style={{ margin: 0, color: '#475569' }}>
-                  For typical crushed stone or gravel (approx 1.40 tons/yd³), 1 ton equals 0.71 cubic yards. For screened topsoil (approx 1.10 tons/yd³), 1 ton equals 0.91 cubic yards. For lightweight hardwood mulch (approx 0.40 tons/yd³), 1 ton equals 2.50 cubic yards.
+                  The number of cubic yards in a ton depends directly on the material bulk density. For typical crushed stone or gravel (approx 1.40 tons/yd³), 1 ton equals 0.71 cubic yards. For screened topsoil (approx 1.10 tons/yd³), 1 ton equals 0.91 cubic yards. For lightweight hardwood mulch (approx 0.40 tons/yd³), 1 ton equals 2.50 cubic yards.
                 </p>
               </div>
 

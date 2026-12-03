@@ -26,10 +26,9 @@ import { ROUTES } from '@/lib/routes';
 import { SITE_URL as LD_SITE_URL, WEBSITE_ID as LD_WEBSITE_ID, ORG_ID as LD_ORG_ID } from '@/config/site';
 
 export const metadata: Metadata = buildMetadata({
-  title: 'KKC Tools – Free Construction Calculators & Online Tools',
+  title: ROUTES.home.title,
   absoluteTitle: true,
-  description:
-    'Free calculators for concrete, gravel, lumber, roofing, flooring and paint, plus creative tools. No sign-up — everything runs in your browser.',
+  description: ROUTES.home.description,
   path: '/',
 });
 
@@ -143,9 +142,9 @@ function Band({ band, index }: { band: (typeof CATEGORY_BANDS)[number]; index: n
 }
 
 export default function Home() {
-  // Keep the "new" grid to full rows of three.
+  // Show 6 featured tools on Home; /tools/ holds the full directory.
   const newAndUpdated = getNewAndUpdatedTools();
-  const newShown = newAndUpdated.slice(0, Math.max(3, newAndUpdated.length - (newAndUpdated.length % 3)));
+  const newShown = newAndUpdated.slice(0, 6);
 
   return (
     <main id="main-content" className={styles.mainWrapper}>
@@ -191,21 +190,11 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 5. Category bands 01–03 */}
-      {CATEGORY_BANDS.slice(0, 3).map((band, i) => (
-        <Band key={band.id} band={band} index={i + 1} />
-      ))}
-
       {/* Reserved ad slot (renders nothing until ads are enabled) */}
       <AdPlaceholder slotName="home-between-categories" />
 
       {/* 6. Dark "why us" band breaks up the colourful sections */}
       <WhyUs />
-
-      {/* 7. Category bands 04–06 */}
-      {CATEGORY_BANDS.slice(3).map((band, i) => (
-        <Band key={band.id} band={band} index={i + 4} />
-      ))}
 
       {/* 8. Guides with coloured covers */}
       <section className={styles.sectionGuides} aria-labelledby="guides-title">

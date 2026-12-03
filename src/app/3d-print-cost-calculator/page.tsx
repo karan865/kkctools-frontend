@@ -36,7 +36,7 @@ const faqs = [
   },
   {
     q: 'How much electricity does a 3D printer use?',
-    a: 'It depends on the printer, the bed and nozzle temperatures, the room and whether it has an enclosure. The most accurate way is a plug-in power meter over a whole print: it gives kWh directly. Otherwise use the average watts from your printer’s spec sheet. Example: 120 W for 5 hours = 0.6 kWh; at $0.15 per kWh that is $0.09.',
+    a: 'It depends on the printer, the bed and nozzle temperatures, the room and whether it has an enclosure. The most reliable way is a plug-in power meter over a whole print: it gives kWh directly. Otherwise use the average watts from your printer’s spec sheet. Example: 120 W for 5 hours = 0.6 kWh; at $0.15 per kWh that is $0.09.',
   },
   {
     q: 'How much should I charge for 3D printing services?',
@@ -222,7 +222,7 @@ export default function PrintCostCalculatorPage() {
               Power use depends on your printer, the bed and nozzle temperatures, the room and whether the printer is enclosed. Two ways to get a real number:
             </p>
             <ul>
-              <li><strong>Measure it:</strong> a plug-in power meter over a whole print shows the kWh used, which is the most accurate input.</li>
+              <li><strong>Measure it:</strong> a plug-in power meter over a whole print shows the kWh used, which is the most reliable input.</li>
               <li><strong>Estimate it:</strong> use the average watts from your printer&apos;s specification. Heating the bed and nozzle draws more at the start than holding temperature later.</li>
               <li><strong>Example:</strong> 120 W for 10 hours is 1.2 kWh; at $0.15 per kWh that is $0.18.</li>
             </ul>

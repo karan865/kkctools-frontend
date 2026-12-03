@@ -33,8 +33,5 @@ export type PricePresetKey = keyof typeof PRICE_PRESETS | 'custom';
 export const DEFAULT_PRIMER_PRICE = 25;
 export const DEFAULT_SUNDRIES = 25;
 
-export const PRO_RATE_LOW = 1.00; // $ per sq ft of paintable surface
-export const PRO_RATE_HIGH = 2.50;
-
 export const MAX_ROOMS = 10;
 

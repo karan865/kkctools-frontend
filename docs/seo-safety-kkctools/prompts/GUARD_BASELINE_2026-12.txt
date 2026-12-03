@@ -1,0 +1,318 @@
+SEO Guard Report — 2026-12-03T07:48:02.235Z
+Pages scanned: 131
+Errors: 13 | Warnings: 163 | G5: SKIPPED (published field not yet added — Phase B)
+
+--- Errors ---
+  ERROR: [G7] /3d-print-cost-calculator/: Banned phrase "most accurate"
+  ERROR: [G7] /carpet-cost-calculator/: Banned phrase "#1"
+  ERROR: [G7] /compound-interest-calculator/: Banned phrase "most accurate"
+  ERROR: [G2] /deck-cost-calculator/: 12 invisible FAQ answer(s) in schema
+  ERROR: [G7] /epoxy-table-calculator/: Banned phrase "#1"
+  ERROR: [G7] /invoice-generator/: Banned phrase "#1"
+  ERROR: [G7] /keyword-density-checker/: Banned phrase "100% accurate"
+  ERROR: [G7] /percentage-change-calculator/: Banned phrase "#1"
+  ERROR: [G2] /pythagorean-theorem-calculator/: 4 invisible FAQ answer(s) in schema
+  ERROR: [G7] /sand-calculator/: Banned phrase "#1"
+  ERROR: [G2] /stud-calculator/: 4 invisible FAQ answer(s) in schema
+  ERROR: [G2] /t-test-calculator/: 5 invisible FAQ answer(s) in schema
+  ERROR: [G2] /tons-to-cubic-yards/: 2 invisible FAQ answer(s) in schema
+
+--- Warnings ---
+  WARN:  [G1] /3d-print-cost-calculator/: FAQ count 12 > 5
+  WARN:  [G8] /3d-print-cost-calculator/: 2 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /ab-test-significance-calculator/: FAQ count 12 > 5
+  WARN:  [G1] /age-difference-calculator/: FAQ count 10 > 5
+  WARN:  [G1] /airbnb-calculator/: FAQ count 12 > 5
+  WARN:  [G8] /airbnb-calculator/: 6 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /asphalt-calculator/: FAQ count 10 > 5
+  WARN:  [G1] /band-name-generator/: FAQ count 10 > 5
+  WARN:  [G1] /bathroom-remodel-cost-calculator/: FAQ count 10 > 5
+  WARN:  [G1] /binomial-probability-calculator/: FAQ count 10 > 5
+  WARN:  [G1] /board-and-batten-calculator/: FAQ count 10 > 5
+  WARN:  [G1] /boolean-algebra-calculator/: FAQ count 10 > 5
+  WARN:  [G1] /brick-calculator/: FAQ count 8 > 5
+  WARN:  [G8] /brick-calculator/: 2 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /budget-calculator/: FAQ count 11 > 5
+  WARN:  [G1] /business-valuation-calculator/: FAQ count 12 > 5
+  WARN:  [G8] /business-valuation-calculator/: 4 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /cagr-calculator/: FAQ count 12 > 5
+  WARN:  [G1] /cap-rate-calculator/: FAQ count 11 > 5
+  WARN:  [G1] /carpet-cost-calculator/: FAQ count 12 > 5
+  WARN:  [G8] /carpet-cost-calculator/: 1 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /character-counter/: FAQ count 11 > 5
+  WARN:  [G1] /characters-to-words/: FAQ count 10 > 5
+  WARN:  [G8] /characters-to-words/: 4 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /cinder-block-calculator/: FAQ count 8 > 5
+  WARN:  [G8] /cinder-block-calculator/: 2 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /comma-separator/: FAQ count 10 > 5
+  WARN:  [G1] /commercial-lease-calculator/: FAQ count 11 > 5
+  WARN:  [G8] /commercial-lease-calculator/: 2 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /commercial-mortgage-calculator/: FAQ count 11 > 5
+  WARN:  [G8] /commercial-mortgage-calculator/: 3 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /compost-calculator/: FAQ count 8 > 5
+  WARN:  [G1] /compound-interest-calculator/: FAQ count 12 > 5
+  WARN:  [G1] /concrete-calculator/: FAQ count 12 > 5
+  WARN:  [G8] /concrete-calculator/: 1 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /concrete-slab-cost-calculator/: FAQ count 13 > 5
+  WARN:  [G1] /construction-estimate-template/: FAQ count 8 > 5
+  WARN:  [G8] /construction-estimate-template/: 2 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /contribution-margin-calculator/: FAQ count 11 > 5
+  WARN:  [G8] /contribution-margin-calculator/: 2 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /credit-card-payoff-calculator/: FAQ count 12 > 5
+  WARN:  [G8] /credit-card-payoff-calculator/: 3 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /cubic-feet-to-square-feet/: FAQ count 10 > 5
+  WARN:  [G1] /cubic-inch-calculator/: FAQ count 10 > 5
+  WARN:  [G1] /cubic-yard-calculator/: FAQ count 10 > 5
+  WARN:  [G1] /deck-cost-calculator/: FAQ count 12 > 5
+  WARN:  [G8] /deck-cost-calculator/: 1 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /deck-stain-calculator/: FAQ count 10 > 5
+  WARN:  [G1] /discount-calculator/: FAQ count 11 > 5
+  WARN:  [G1] /drywall-calculator/: FAQ count 12 > 5
+  WARN:  [G1] /epoxy-resin-calculator/: FAQ count 12 > 5
+  WARN:  [G8] /epoxy-resin-calculator/: 1 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /epoxy-table-calculator/: FAQ count 12 > 5
+  WARN:  [G8] /epoxy-table-calculator/: 3 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /equipment-loan-calculator/: FAQ count 11 > 5
+  WARN:  [G1] /fence-cost-calculator/: FAQ count 12 > 5
+  WARN:  [G1] /fence-stain-calculator/: FAQ count 8 > 5
+  WARN:  [G1] /fill-dirt-calculator/: FAQ count 6 > 5
+  WARN:  [G8] /fill-dirt-calculator/: 3 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /final-grade-calculator/: FAQ count 10 > 5
+  WARN:  [G8] /final-grade-calculator/: 1 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /floor-refinishing-cost-calculator/: FAQ count 10 > 5
+  WARN:  [G1] /fraction-to-percent-calculator/: FAQ count 12 > 5
+  WARN:  [G1] /freelance-rate-calculator/: FAQ count 11 > 5
+  WARN:  [G8] /freelance-rate-calculator/: 2 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /gallons-to-cubic-feet/: FAQ count 10 > 5
+  WARN:  [G1] /hacker-name-generator/: FAQ count 8 > 5
+  WARN:  [G1] /heloc-calculator/: FAQ count 11 > 5
+  WARN:  [G8] /heloc-calculator/: 2 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /hourly-to-salary-calculator/: FAQ count 11 > 5
+  WARN:  [G8] /hourly-to-salary-calculator/: 3 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /how-long-will-my-money-last/: FAQ count 12 > 5
+  WARN:  [G8] /how-long-will-my-money-last/: 2 section(s) with typical/average/most people + number and no link
+  WARN:  [G6] /: HTML size 1189.8 KB > 400 KB
+  WARN:  [G1] /investment-return-calculator/: FAQ count 10 > 5
+  WARN:  [G1] /invoice-generator/: FAQ count 11 > 5
+  WARN:  [G1] /iqr-calculator/: FAQ count 10 > 5
+  WARN:  [G8] /iqr-calculator/: 1 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /keyword-density-checker/: FAQ count 10 > 5
+  WARN:  [G1] /labor-cost-calculator/: FAQ count 10 > 5
+  WARN:  [G8] /labor-cost-calculator/: 1 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /laminate-flooring-calculator/: FAQ count 8 > 5
+  WARN:  [G8] /laminate-flooring-calculator/: 3 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /lawn-mowing-cost-calculator/: FAQ count 12 > 5
+  WARN:  [G1] /linear-foot-calculator/: FAQ count 6 > 5
+  WARN:  [G1] /markup-calculator/: FAQ count 11 > 5
+  WARN:  [G1] /metal-roof-cost-calculator/: FAQ count 10 > 5
+  WARN:  [G1] /metric-conversion-calculator/: FAQ count 10 > 5
+  WARN:  [G1] /net-worth-calculator/: FAQ count 10 > 5
+  WARN:  [G8] /net-worth-calculator/: 1 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /numbers-to-words/: FAQ count 11 > 5
+  WARN:  [G1] /paint-cost-calculator/: FAQ count 8 > 5
+  WARN:  [G8] /paint-cost-calculator/: 4 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /passphrase-generator/: FAQ count 10 > 5
+  WARN:  [G8] /passphrase-generator/: 3 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /password-generator/: FAQ count 11 > 5
+  WARN:  [G8] /password-generator/: 1 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /password-strength-checker/: FAQ count 11 > 5
+  WARN:  [G8] /password-strength-checker/: 3 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /paver-base-calculator/: FAQ count 8 > 5
+  WARN:  [G1] /paver-sand-calculator/: FAQ count 8 > 5
+  WARN:  [G1] /percentage-change-calculator/: FAQ count 13 > 5
+  WARN:  [G8] /percentage-change-calculator/: 3 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /pipe-volume-calculator/: FAQ count 10 > 5
+  WARN:  [G1] /present-value-calculator/: FAQ count 12 > 5
+  WARN:  [G8] /present-value-calculator/: 1 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /processing-fee-calculator/: FAQ count 10 > 5
+  WARN:  [G8] /processing-fee-calculator/: 2 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /profit-margin-calculator/: FAQ count 11 > 5
+  WARN:  [G8] /profit-margin-calculator/: 1 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /pulley-calculator/: FAQ count 12 > 5
+  WARN:  [G1] /pythagorean-theorem-calculator/: FAQ count 11 > 5
+  WARN:  [G1] /rafter-calculator/: FAQ count 8 > 5
+  WARN:  [G8] /rafter-calculator/: 1 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /ratio-calculator/: FAQ count 12 > 5
+  WARN:  [G1] /reading-time-calculator/: FAQ count 11 > 5
+  WARN:  [G8] /reading-time-calculator/: 2 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /rebar-calculator/: FAQ count 11 > 5
+  WARN:  [G1] /rental-property-calculator/: FAQ count 12 > 5
+  WARN:  [G8] /rental-property-calculator/: 2 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /reverse-sales-tax-calculator/: FAQ count 10 > 5
+  WARN:  [G1] /roi-calculator/: FAQ count 10 > 5
+  WARN:  [G1] /roof-replacement-cost-calculator/: FAQ count 12 > 5
+  WARN:  [G8] /roof-replacement-cost-calculator/: 1 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /sand-calculator/: FAQ count 6 > 5
+  WARN:  [G8] /sand-calculator/: 2 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /sba-loan-calculator/: FAQ count 12 > 5
+  WARN:  [G8] /sba-loan-calculator/: 3 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /self-employment-tax-calculator/: FAQ count 12 > 5
+  WARN:  [G1] /sentence-counter/: FAQ count 10 > 5
+  WARN:  [G8] /sentence-counter/: 2 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /sfm-to-rpm-calculator/: FAQ count 12 > 5
+  WARN:  [G1] /shingle-calculator/: FAQ count 10 > 5
+  WARN:  [G1] /simple-interest-calculator/: FAQ count 10 > 5
+  WARN:  [G1] /slope-calculator/: FAQ count 12 > 5
+  WARN:  [G1] /speeds-and-feeds-calculator/: FAQ count 13 > 5
+  WARN:  [G1] /square-footage-calculator/: FAQ count 8 > 5
+  WARN:  [G8] /square-footage-calculator/: 1 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /standard-deviation-calculator/: FAQ count 13 > 5
+  WARN:  [G1] /steps-per-mm-calculator/: FAQ count 12 > 5
+  WARN:  [G1] /stone-calculator/: FAQ count 12 > 5
+  WARN:  [G8] /stone-calculator/: 1 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /stud-calculator/: FAQ count 6 > 5
+  WARN:  [G8] /stud-calculator/: 1 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /t-test-calculator/: FAQ count 11 > 5
+  WARN:  [G1] /tank-volume-calculator/: FAQ count 10 > 5
+  WARN:  [G1] /thread-pitch-diameter-calculator/: FAQ count 11 > 5
+  WARN:  [G1] /tile-calculator/: FAQ count 10 > 5
+  WARN:  [G6] /tile-calculator/: HTML size 628.9 KB > 400 KB
+  WARN:  [G8] /tile-calculator/: 3 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /tons-to-cubic-yards/: FAQ count 8 > 5
+  WARN:  [G8] /tons-to-cubic-yards/: 1 section(s) with typical/average/most people + number and no link
+  WARN:  [G6] /tools/: HTML size 414.0 KB > 400 KB
+  WARN:  [G1] /twitter-character-counter/: FAQ count 11 > 5
+  WARN:  [G8] /twitter-character-counter/: 1 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /unit-price-calculator/: FAQ count 10 > 5
+  WARN:  [G8] /unit-price-calculator/: 2 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /uuid-generator/: FAQ count 13 > 5
+  WARN:  [G1] /wire-gauge-calculator/: FAQ count 11 > 5
+  WARN:  [G1] /word-counter/: FAQ count 11 > 5
+  WARN:  [G8] /word-counter/: 1 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /words-to-pages/: FAQ count 12 > 5
+  WARN:  [G8] /words-to-pages/: 3 section(s) with typical/average/most people + number and no link
+
+--- Per-Page Table ---
+Path | FAQ | InvisFAQ | HTML KB | Status
+---|---|---|---|---
+/_not-found/ | 0 | 0 | 46.9 | OK
+/3d-print-cost-calculator/ | 12 | 0 | 124.6 | G7(most accurate), G1(FAQ:12), G8(2)
+/404.html | 0 | 0 | 46.9 | OK
+/404/ | 0 | 0 | 46.9 | OK
+/ab-test-significance-calculator/ | 12 | 0 | 127.4 | G1(FAQ:12)
+/about/ | 0 | 0 | 61.7 | OK
+/age-difference-calculator/ | 10 | 0 | 110.0 | G1(FAQ:10)
+/airbnb-calculator/ | 12 | 0 | 174.5 | G1(FAQ:12), G8(6)
+/asphalt-calculator/ | 10 | 0 | 136.1 | G1(FAQ:10)
+/band-name-generator/boy-band/ | 5 | 0 | 111.3 | OK
+/band-name-generator/heavy-metal/ | 5 | 0 | 112.9 | OK
+/band-name-generator/ | 10 | 0 | 152.0 | G1(FAQ:10)
+/band-name-generator/kpop/ | 5 | 0 | 112.5 | OK
+/band-name-generator/metal/ | 5 | 0 | 113.5 | OK
+/band-name-generator/random/ | 5 | 0 | 112.1 | OK
+/band-name-generator/rock/ | 5 | 0 | 112.5 | OK
+/bathroom-remodel-cost-calculator/ | 10 | 0 | 134.6 | G1(FAQ:10)
+/binomial-probability-calculator/ | 10 | 0 | 114.3 | G1(FAQ:10)
+/board-and-batten-calculator/ | 10 | 0 | 173.9 | G1(FAQ:10)
+/boolean-algebra-calculator/ | 10 | 0 | 111.0 | G1(FAQ:10)
+/brick-calculator/ | 8 | 0 | 156.0 | G1(FAQ:8), G8(2)
+/budget-calculator/ | 11 | 0 | 120.8 | G1(FAQ:11)
+/business-valuation-calculator/ | 12 | 0 | 156.9 | G1(FAQ:12), G8(4)
+/cagr-calculator/ | 12 | 0 | 120.0 | G1(FAQ:12)
+/cap-rate-calculator/ | 11 | 0 | 157.9 | G1(FAQ:11)
+/carpet-cost-calculator/ | 12 | 0 | 166.7 | G7(#1), G1(FAQ:12), G8(1)
+/character-counter/ | 11 | 0 | 127.4 | G1(FAQ:11)
+/characters-to-words/ | 10 | 0 | 119.3 | G1(FAQ:10), G8(4)
+/cinder-block-calculator/ | 8 | 0 | 167.2 | G1(FAQ:8), G8(2)
+/comma-separator/ | 10 | 0 | 113.8 | G1(FAQ:10)
+/commercial-lease-calculator/ | 11 | 0 | 152.1 | G1(FAQ:11), G8(2)
+/commercial-mortgage-calculator/ | 11 | 0 | 147.1 | G1(FAQ:11), G8(3)
+/compost-calculator/ | 8 | 0 | 146.0 | G1(FAQ:8)
+/compound-interest-calculator/ | 12 | 0 | 160.2 | G7(most accurate), G1(FAQ:12)
+/concrete-calculator/ | 12 | 0 | 214.9 | G1(FAQ:12), G8(1)
+/concrete-slab-cost-calculator/ | 13 | 0 | 191.1 | G1(FAQ:13)
+/construction-estimate-template/ | 8 | 0 | 197.8 | G1(FAQ:8), G8(2)
+/contact/ | 0 | 0 | 56.3 | OK
+/contribution-margin-calculator/ | 11 | 0 | 152.6 | G1(FAQ:11), G8(2)
+/credit-card-payoff-calculator/ | 12 | 0 | 160.9 | G1(FAQ:12), G8(3)
+/cubic-feet-to-square-feet/ | 10 | 0 | 112.8 | G1(FAQ:10)
+/cubic-inch-calculator/ | 10 | 0 | 136.3 | G1(FAQ:10)
+/cubic-yard-calculator/ | 10 | 0 | 158.5 | G1(FAQ:10)
+/deck-cost-calculator/ | 12 | 12 | 173.0 | G2(invis:12), G1(FAQ:12), G8(1)
+/deck-stain-calculator/ | 10 | 0 | 188.4 | G1(FAQ:10)
+/disclaimer/ | 0 | 0 | 60.8 | OK
+/discount-calculator/ | 11 | 0 | 138.5 | G1(FAQ:11)
+/drywall-calculator/ | 12 | 0 | 205.5 | G1(FAQ:12)
+/epoxy-resin-calculator/ | 12 | 0 | 124.2 | G1(FAQ:12), G8(1)
+/epoxy-table-calculator/ | 12 | 0 | 119.4 | G7(#1), G1(FAQ:12), G8(3)
+/equipment-loan-calculator/ | 11 | 0 | 143.8 | G1(FAQ:11)
+/fence-cost-calculator/ | 12 | 0 | 154.8 | G1(FAQ:12)
+/fence-stain-calculator/ | 8 | 0 | 146.2 | G1(FAQ:8)
+/fill-dirt-calculator/ | 6 | 0 | 104.8 | G1(FAQ:6), G8(3)
+/final-grade-calculator/ | 10 | 0 | 107.2 | G1(FAQ:10), G8(1)
+/floor-refinishing-cost-calculator/ | 10 | 0 | 174.7 | G1(FAQ:10)
+/fraction-to-percent-calculator/ | 12 | 0 | 118.3 | G1(FAQ:12)
+/freelance-rate-calculator/ | 11 | 0 | 161.8 | G1(FAQ:11), G8(2)
+/gallons-to-cubic-feet/ | 10 | 0 | 116.0 | G1(FAQ:10)
+/guides/band-name-ideas-by-genre/ | 0 | 0 | 99.4 | OK
+/guides/how-to-check-if-a-band-name-is-taken/ | 0 | 0 | 98.8 | OK
+/guides/how-to-choose-a-band-name/ | 0 | 0 | 96.0 | OK
+/guides/ | 0 | 0 | 64.1 | OK
+/hacker-name-generator/ | 8 | 0 | 94.5 | G1(FAQ:8)
+/heloc-calculator/ | 11 | 0 | 145.3 | G1(FAQ:11), G8(2)
+/hourly-to-salary-calculator/ | 11 | 0 | 147.4 | G1(FAQ:11), G8(3)
+/how-long-will-my-money-last/ | 12 | 0 | 150.4 | G1(FAQ:12), G8(2)
+/ | 5 | 0 | 1189.8 | G6(1189.8KB)
+/investment-return-calculator/ | 10 | 0 | 141.7 | G1(FAQ:10)
+/invoice-generator/ | 11 | 0 | 156.4 | G7(#1), G1(FAQ:11)
+/iqr-calculator/ | 10 | 0 | 119.0 | G1(FAQ:10), G8(1)
+/keyword-density-checker/ | 10 | 0 | 118.3 | G7(100% accurate), G1(FAQ:10)
+/labor-cost-calculator/ | 10 | 0 | 162.1 | G1(FAQ:10), G8(1)
+/laminate-flooring-calculator/ | 8 | 0 | 379.7 | G1(FAQ:8), G8(3)
+/lawn-mowing-cost-calculator/ | 12 | 0 | 164.9 | G1(FAQ:12)
+/linear-foot-calculator/ | 6 | 0 | 111.2 | G1(FAQ:6)
+/markup-calculator/ | 11 | 0 | 146.1 | G1(FAQ:11)
+/metal-roof-cost-calculator/ | 10 | 0 | 137.1 | G1(FAQ:10)
+/metric-conversion-calculator/ | 10 | 0 | 115.0 | G1(FAQ:10)
+/net-worth-calculator/ | 10 | 0 | 139.2 | G1(FAQ:10), G8(1)
+/numbers-to-words/ | 11 | 0 | 133.7 | G1(FAQ:11)
+/paint-cost-calculator/ | 8 | 0 | 145.0 | G1(FAQ:8), G8(4)
+/passphrase-generator/ | 10 | 0 | 109.6 | G1(FAQ:10), G8(3)
+/password-generator/ | 11 | 0 | 121.1 | G1(FAQ:11), G8(1)
+/password-strength-checker/ | 11 | 0 | 111.0 | G1(FAQ:11), G8(3)
+/paver-base-calculator/ | 8 | 0 | 160.6 | G1(FAQ:8)
+/paver-sand-calculator/ | 8 | 0 | 145.4 | G1(FAQ:8)
+/percentage-change-calculator/ | 13 | 0 | 152.4 | G7(#1), G1(FAQ:13), G8(3)
+/pipe-volume-calculator/ | 10 | 0 | 145.7 | G1(FAQ:10)
+/present-value-calculator/ | 12 | 0 | 139.5 | G1(FAQ:12), G8(1)
+/privacy-policy/ | 0 | 0 | 67.0 | OK
+/processing-fee-calculator/ | 10 | 0 | 130.6 | G1(FAQ:10), G8(2)
+/profit-margin-calculator/ | 11 | 0 | 129.2 | G1(FAQ:11), G8(1)
+/pulley-calculator/ | 12 | 0 | 112.7 | G1(FAQ:12)
+/pythagorean-theorem-calculator/ | 11 | 4 | 105.9 | G2(invis:4), G1(FAQ:11)
+/rafter-calculator/ | 8 | 0 | 125.8 | G1(FAQ:8), G8(1)
+/ratio-calculator/ | 12 | 0 | 116.9 | G1(FAQ:12)
+/reading-time-calculator/ | 11 | 0 | 131.4 | G1(FAQ:11), G8(2)
+/rebar-calculator/ | 11 | 0 | 181.2 | G1(FAQ:11)
+/rental-property-calculator/ | 12 | 0 | 166.8 | G1(FAQ:12), G8(2)
+/reverse-sales-tax-calculator/ | 10 | 0 | 105.1 | G1(FAQ:10)
+/roi-calculator/ | 10 | 0 | 109.0 | G1(FAQ:10)
+/roof-replacement-cost-calculator/ | 12 | 0 | 156.9 | G1(FAQ:12), G8(1)
+/sand-calculator/ | 6 | 0 | 107.0 | G7(#1), G1(FAQ:6), G8(2)
+/sba-loan-calculator/ | 12 | 0 | 132.8 | G1(FAQ:12), G8(3)
+/self-employment-tax-calculator/ | 12 | 0 | 126.8 | G1(FAQ:12)
+/sentence-counter/ | 10 | 0 | 119.9 | G1(FAQ:10), G8(2)
+/sfm-to-rpm-calculator/ | 12 | 0 | 106.2 | G1(FAQ:12)
+/shingle-calculator/ | 10 | 0 | 172.5 | G1(FAQ:10)
+/simple-interest-calculator/ | 10 | 0 | 115.0 | G1(FAQ:10)
+/site-map/ | 0 | 0 | 111.5 | OK
+/slope-calculator/ | 12 | 0 | 106.0 | G1(FAQ:12)
+/speeds-and-feeds-calculator/ | 13 | 0 | 126.0 | G1(FAQ:13)
+/square-footage-calculator/ | 8 | 0 | 168.9 | G1(FAQ:8), G8(1)
+/standard-deviation-calculator/ | 13 | 0 | 117.8 | G1(FAQ:13)
+/steps-per-mm-calculator/ | 12 | 0 | 117.1 | G1(FAQ:12)
+/stone-calculator/ | 12 | 0 | 165.0 | G1(FAQ:12), G8(1)
+/stud-calculator/ | 6 | 4 | 143.8 | G2(invis:4), G1(FAQ:6), G8(1)
+/t-test-calculator/ | 11 | 5 | 119.9 | G2(invis:5), G1(FAQ:11)
+/tank-volume-calculator/ | 10 | 0 | 107.6 | G1(FAQ:10)
+/terms/ | 0 | 0 | 60.4 | OK
+/thread-pitch-diameter-calculator/ | 11 | 0 | 113.4 | G1(FAQ:11)
+/tile-calculator/ | 10 | 0 | 628.9 | G1(FAQ:10), G6(628.9KB), G8(3)
+/tons-to-cubic-yards/ | 8 | 2 | 148.2 | G2(invis:2), G1(FAQ:8), G8(1)
+/tools/ | 0 | 0 | 414.0 | G6(414.0KB)
+/twitter-character-counter/ | 11 | 0 | 126.7 | G1(FAQ:11), G8(1)
+/unit-price-calculator/ | 10 | 0 | 142.2 | G1(FAQ:10), G8(2)
+/uuid-generator/ | 13 | 0 | 125.9 | G1(FAQ:13)
+/wire-gauge-calculator/ | 11 | 0 | 161.6 | G1(FAQ:11)
+/word-counter/ | 11 | 0 | 127.3 | G1(FAQ:11), G8(1)
+/words-to-pages/ | 12 | 0 | 138.9 | G1(FAQ:12), G8(3)

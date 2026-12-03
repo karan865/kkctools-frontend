@@ -52,7 +52,7 @@ const faqs = [
   },
   {
     q: 'Do stop words count in keyword density calculations?',
-    a: 'In our tool, stop words (such as "the", "is", "at", "which", "and") are counted in the total word denominator so your overall document metrics remain 100% accurate. However, in the phrase tables, stop words are filtered out by default so you can focus on substantive topical keywords. You can edit, add, or reset stop words at any time in the Settings tab.',
+    a: 'In our tool, stop words (such as "the", "is", "at", "which", "and") are counted in the total word denominator so your overall document metrics remain exact. However, in the phrase tables, stop words are filtered out by default so you can focus on substantive topical keywords. You can edit, add, or reset stop words at any time in the Settings tab.',
   },
   {
     q: 'Why is keyword density misleading on short content?',

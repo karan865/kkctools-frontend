@@ -1,5 +1,5 @@
 # COMPLETE PROJECT REVIEW BUNDLE
-Generated on: 2026-11-25T08:34:49.037Z
+Generated on: 2026-12-03T08:42:37.673Z
 
 
 
@@ -2597,7 +2597,7 @@ No code changed.
 
 # SEO Audit Report
 
-Run Date: 2026-11-25T08:34:48.587Z
+Run Date: 2026-12-03T08:42:37.125Z
 Status: PASSED ✅
 
 | Route | Title | Words | H1 | Status |
@@ -2606,7 +2606,7 @@ Status: PASSED ✅
 | `/404/` | Page Not Found – 404 | KKC Tools | 23 | Page Not Found | PASS |
 | `/404/` | Page Not Found – 404 | KKC Tools | 23 | Page Not Found | PASS |
 | `/ab-test-significance-calculator/` | A/B Test Significance Calculator – Stat  | 3356 | A/B Test Significance Calculat | PASS |
-| `/about/` | About KKC Tools – How Our Calculators Wo | 491 | About KKC Tools | PASS |
+| `/about/` | About KKC Tools – How Our Calculators Wo | 548 | About KKC Tools | PASS |
 | `/age-difference-calculator/` | Age Difference Calculator – Years, Month | 2431 | Age Difference Calculator: How | PASS |
 | `/airbnb-calculator/` | Airbnb Calculator – Short-Term Rental Pr | 3479 | Airbnb Profit Calculator: Shor | PASS |
 | `/asphalt-calculator/` | Asphalt Calculator: Tons, Cubic Yards &  | 2487 | Asphalt Calculator: How Many T | PASS |
@@ -2647,8 +2647,9 @@ Status: PASSED ✅
 | `/deck-cost-calculator/` | Deck Cost Calculator & Estimator – Wood  | 3778 | Deck Cost Calculator & Estimat | PASS |
 | `/deck-stain-calculator/` | Deck Stain Calculator – Gallons, Coverag | 2826 | Deck Stain Calculator | PASS |
 | `/disclaimer/` | Disclaimer – Estimates, Safety & Accurac | 549 | Disclaimer | PASS |
-| `/discount-calculator/` | Discount Calculator – Percent Off & Sale | 2433 | Discount Calculator: Percent O | PASS |
+| `/discount-calculator/` | Discount Calculator – Percent Off & Sale | 2051 | Discount Calculator: Percent O | PASS |
 | `/drywall-calculator/` | Drywall Calculator – Sheetrock Sheets, M | 2823 | Drywall Calculator: Sheets, Jo | PASS |
+| `/editorial-policy/` | Editorial & AI Policy – KKC Tools | KKC  | 0 | Editorial & AI Policy | PASS |
 | `/epoxy-resin-calculator/` | Epoxy Resin Calculator – How Much Resin  | 3423 | Epoxy Resin Calculator: How Mu | PASS |
 | `/epoxy-table-calculator/` | Epoxy Table Calculator – River Table Res | 3028 | Epoxy River Table Calculator:  | PASS |
 | `/equipment-loan-calculator/` | Equipment Loan Calculator – Business Loa | 2831 | Equipment Loan Calculator: Pay | PASS |
@@ -2668,11 +2669,11 @@ Status: PASSED ✅
 | `/heloc-calculator/` | HELOC Loan Calculator – Payment, Limit & | 3096 | HELOC Calculator: Borrowing Li | PASS |
 | `/hourly-to-salary-calculator/` | Hourly to Salary Calculator – Yearly Wag | 2708 | Hourly to Salary Calculator (Y | PASS |
 | `/how-long-will-my-money-last/` | How Long Will My Money Last? Retirement  | 3541 | How Long Will My Money Last Ca | PASS |
-| `/` | KKC Tools – Free Construction Calculator | 5100 | Free Construction Calculators  | PASS |
+| `/` | KKC Tools – Free Construction, Business  | 967 | Free Construction Calculators  | PASS |
 | `/investment-return-calculator/` | Investment Calculator – S&P 500, T-Bills | 3187 | Investment Return Calculator:  | PASS |
 | `/invoice-generator/` | Free Invoice Generator – Hourly & Freela | 2854 | Invoice Generator: Make an Hou | PASS |
 | `/iqr-calculator/` | IQR Calculator – Quartiles, Outliers & B | 2974 | IQR Calculator: Interquartile  | PASS |
-| `/keyword-density-checker/` | Keyword Density Checker – Count Words in | 2082 | Keyword Density Checker: How O | PASS |
+| `/keyword-density-checker/` | Keyword Density Checker – Count Words in | 2081 | Keyword Density Checker: How O | PASS |
 | `/labor-cost-calculator/` | Labor Cost Calculator – Burdened Hourly  | 3524 | Labor Cost Calculator: True Ho | PASS |
 | `/laminate-flooring-calculator/` | Laminate Flooring Calculator (Boxes & Co | 2813 | Laminate Flooring Calculator:  | PASS |
 | `/lawn-mowing-cost-calculator/` | Lawn Mowing Cost Calculator – Price per  | 2771 | Lawn Mowing Cost Calculator | PASS |
@@ -2682,13 +2683,13 @@ Status: PASSED ✅
 | `/metric-conversion-calculator/` | Metric Conversion Calculator – Length, W | 2026 | Metric Conversion Calculator:  | PASS |
 | `/net-worth-calculator/` | Net Worth Calculator – Calculate Your Ne | 2834 | Net Worth Calculator: Calculat | PASS |
 | `/numbers-to-words/` | Numbers to Words Converter – Amount in W | 2699 | Numbers to Words: Write Any Nu | PASS |
-| `/paint-cost-calculator/` | Paint Cost Calculator (Coverage & Price) | 2547 | Paint Cost Calculator: Gallons | PASS |
+| `/paint-cost-calculator/` | Paint Cost Calculator (Coverage & Price) | 2324 | Paint Cost Calculator: Gallons | PASS |
 | `/passphrase-generator/` | Passphrase Generator – Random Memorable  | 2131 | Passphrase Generator: Strong P | PASS |
 | `/password-generator/` | Password Generator – Strong Random Passw | 2406 | Password Generator: Create a S | PASS |
 | `/password-strength-checker/` | Password Strength Checker – Test Your Pa | 1979 | Password Strength Checker: How | PASS |
 | `/paver-base-calculator/` | Paver Base Calculator (Tons & Cubic Yard | 3097 | Paver Base Calculator: Tons &  | PASS |
 | `/paver-sand-calculator/` | Paver Sand Calculator (Bedding & Polymer | 2494 | Paver Sand Calculator: Bedding | PASS |
-| `/percentage-change-calculator/` | Percentage Change Calculator – Increase  | 3881 | Percentage Change Calculator:  | PASS |
+| `/percentage-change-calculator/` | Percentage Change Calculator – Increase  | 2840 | Percentage Change Calculator:  | PASS |
 | `/pipe-volume-calculator/` | Pipe & Tube Volume Calculator – Gallons  | 2552 | Pipe & Tube Volume Calculator | PASS |
 | `/present-value-calculator/` | Present Value Calculator – PV Formula, N | 3290 | Present Value Calculator: PV F | PASS |
 | `/privacy-policy/` | Privacy Policy – Transparent & Privacy F | 876 | Privacy Policy | PASS |
@@ -2711,10 +2712,10 @@ Status: PASSED ✅
 | `/sfm-to-rpm-calculator/` | SFM to RPM Calculator – Surface Feet per | 2302 | SFM to RPM Calculator: Surface | PASS |
 | `/shingle-calculator/` | Shingle Roof Calculator – Bundles, Squar | 2895 | Shingle Roof Calculator: Bundl | PASS |
 | `/simple-interest-calculator/` | Simple Interest Calculator – Accrued Int | 2449 | Simple Interest Calculator: In | PASS |
-| `/site-map/` | Site Map – Every KKC Tools Page | KKC To | 2081 | Site Map | PASS |
+| `/site-map/` | Site Map – Every KKC Tools Page | KKC To | 2084 | Site Map | PASS |
 | `/slope-calculator/` | Slope Calculator – Rise over Run, Percen | 2613 | Slope Calculator: Rise over Ru | PASS |
 | `/speeds-and-feeds-calculator/` | Speeds and Feeds Calculator – CNC RPM &  | 3188 | Speeds and Feeds Calculator: C | PASS |
-| `/square-footage-calculator/` | Square Footage Calculator – Sq Ft of Roo | 3405 | Square Footage Calculator (Sq  | PASS |
+| `/square-footage-calculator/` | Square Footage Calculator – Sq Ft of Roo | 3208 | Square Footage Calculator (Sq  | PASS |
 | `/standard-deviation-calculator/` | Standard Deviation Calculator – Variance | 2937 | Standard Deviation Calculator: | PASS |
 | `/steps-per-mm-calculator/` | Steps per mm Calculator – Stepper & E-st | 2648 | Steps per mm Calculator: Stepp | PASS |
 | `/stone-calculator/` | Gravel & Stone Calculator – Yards, Tons  | 3609 | Gravel Calculator: Stone, Rock | PASS |
@@ -2724,10 +2725,10 @@ Status: PASSED ✅
 | `/terms/` | Terms of Service – Simple & Fair Usage | | 559 | Terms of Service | PASS |
 | `/thread-pitch-diameter-calculator/` | Thread Pitch Diameter Calculator – UN &  | 2530 | Thread Pitch Diameter Calculat | PASS |
 | `/tile-calculator/` | Tile Calculator (Tile Sq Ft & Boxes) | K | 3397 | Tile Calculator: Square Feet,  | PASS |
-| `/tons-to-cubic-yards/` | Tons to Cubic Yards Converter by Materia | 1975 | Tons to Cubic Yards Converter | PASS |
+| `/tons-to-cubic-yards/` | Tons to Cubic Yards Converter by Materia | 1990 | Tons to Cubic Yards Converter | PASS |
 | `/tools/` | All Free Tools – Construction Calculator | 3411 | All Free Tools: Construction C | PASS |
 | `/twitter-character-counter/` | Twitter Character Counter – X & Instagra | 2474 | Twitter (X) Character Counter: | PASS |
-| `/unit-price-calculator/` | Unit Price Calculator – Price per Ounce, | 2706 | Unit Price Calculator: Compare | PASS |
+| `/unit-price-calculator/` | Unit Price Calculator – Price per Ounce, | 2343 | Unit Price Calculator: Compare | PASS |
 | `/uuid-generator/` | UUID Generator – Random UUID v4 & GUID O | 2895 | UUID Generator: Create Random  | PASS |
 | `/wire-gauge-calculator/` | Wire Gauge Calculator – Wire Size by Amp | 2580 | Wire Gauge Calculator: Wire Si | PASS |
 | `/word-counter/` | Word Counter – Free Online Word Count To | 2984 | Word Counter: Count Words, Cha | PASS |
@@ -2788,6 +2789,7 @@ deck-stain-calculator/index.html
 disclaimer/index.html
 discount-calculator/index.html
 drywall-calculator/index.html
+editorial-policy/index.html
 epoxy-resin-calculator/index.html
 epoxy-table-calculator/index.html
 equipment-loan-calculator/index.html
@@ -2910,6 +2912,8 @@ _not-found/index.html
 <!-- ========================================================= -->
 
 ```
+a621a33 seo safety docs added
+d380563 batch 7 complete
 d1cf3d1 tools updated
 930c190 Batch 6 - bug fixed
 ba85920 feat(writing): build and integrate all 10 Batch 6 Text & Writing tools - Add new 'writing' (Text & Writing) category across design tokens, 3x3 category grid, hero chips, megamenu, and footer - Implement core client-side engines and unit test suites:   * text-engine: Grapheme clusters, UTF-8 bytes, CJK glyphs, and sentence segmentation   * page-estimate-engine: Single/1.5/double spacing and Letter/A4 pagination models   * char-word-engine: Ranges, space toggles, and personalized pace calibration   * x-count-engine: Official X weighted rules (links=23, emoji=2) and thread splitter   * reading-time-engine: Silent/spoken pace conversion and speech practice timer   * number-words-engine: US check and Indian cheque (lakh/crore) formats with reverse parser   * list-engine: RFC 4180 auto-quoting, SQL/JSON/Excel presets, dedupe, and sorting   * sentence-stats-engine: Abbreviation merge pass, histogram, and paragraph density   * keyword-density-engine: Sentence-bounded 1/2/3-grams, stop-word filters, decile heatmap, and KWIC - Build 10 complete UI tools and long-form SEO pages (1,000-1,500+ words, JSON-LD schemas, verified FAQs):   1. Character Counter (/character-counter/)   2. Words to Pages Calculator (/words-to-pages/)   3. Characters to Words Converter (/characters-to-words/)   4. Twitter (X) Character Counter (/twitter-character-counter/)   5. Word Counter (/word-counter/)   6. Reading & Speaking Time Calculator (/reading-time-calculator/)   7. Numbers to Words Converter (/numbers-to-words/)   8. Comma Separator (/comma-separator/)   9. Sentence & Paragraph Counter (/sentence-counter/)   10. Keyword Density Checker (/keyword-density-checker/) - Establish bidirectional cross-links across counters, converters, social, and invoice tools - Update catalog to 105 tools; 140 static HTML export pages; 1,225 vitest tests passing (100% green)
@@ -2928,8 +2932,6 @@ f32ee21 feat(tool): build Hourly to Salary Calculator (#45) and fix FAQ answer w
 cb8433a feat(tool): build Unit Price Calculator (#44) with interactive visual diagram and 3 modes
 e0883d1 feat(tool): build Profit Margin Calculator (#43) with interactive P&L waterfall diagram and 4 modes
 47208bf feat(tool): build Markup Calculator (#42) with interactive visual diagram and 5 modes
-d7b7d42 feat(tool): build Percentage Change Calculator (#41) with interactive visual diagram and 8 modes
-c70c17f all Batch 2 completed
 ```
 
 
@@ -2945,18 +2947,18 @@ c70c17f all Batch 2 completed
 > next build --webpack
 
 ▲ Next.js 16.4.5 (webpack)
-✓ Running next.config.ts took 27ms
+✓ Running next.config.ts took 30ms
 
   Creating an optimized production build ...
-✓ Compiled successfully in 10.0s
+✓ Compiled successfully in 11.4s
   Running TypeScript ...
-  Finished TypeScript in 3.6s ...
+  Finished TypeScript in 15.5s ...
   Collecting page data using 15 workers ...
-  Generating static pages using 15 workers (0/145) ...
-  Generating static pages using 15 workers (36/145) 
-  Generating static pages using 15 workers (72/145) 
-  Generating static pages using 15 workers (108/145) 
-✓ Generating static pages using 15 workers (145/145) in 5.2s
+  Generating static pages using 15 workers (0/146) ...
+  Generating static pages using 15 workers (36/146) 
+  Generating static pages using 15 workers (72/146) 
+  Generating static pages using 15 workers (109/146) 
+✓ Generating static pages using 15 workers (146/146) in 5.4s
   Finalizing page optimization ...
   Collecting build traces ...
 
@@ -3011,6 +3013,7 @@ Route (app)
 ├ ○ /disclaimer
 ├ ○ /discount-calculator
 ├ ○ /drywall-calculator
+├ ○ /editorial-policy
 ├ ○ /epoxy-resin-calculator
 ├ ○ /epoxy-table-calculator
 ├ ○ /equipment-loan-calculator
@@ -3148,6 +3151,12 @@ D:\1_programmins\5.kkctools\src\app\binomial-probability-calculator\page.tsx
 D:\1_programmins\5.kkctools\src\app\budget-calculator\page.tsx
   3:8  warning  'JsonLd' is defined but never used  @typescript-eslint/no-unused-vars
 
+D:\1_programmins\5.kkctools\src\app\discount-calculator\page.tsx
+  38:7  warning  'exBogoFree' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  39:7  warning  'exBogo50' is assigned a value but never used    @typescript-eslint/no-unused-vars
+  40:7  warning  'exBuy2Get1' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  41:7  warning  'ex30off50' is assigned a value but never used   @typescript-eslint/no-unused-vars
+
 D:\1_programmins\5.kkctools\src\app\final-grade-calculator\page.tsx
   3:8  warning  'JsonLd' is defined but never used  @typescript-eslint/no-unused-vars
 
@@ -3155,11 +3164,18 @@ D:\1_programmins\5.kkctools\src\app\guides\page.tsx
   12:74  warning  'LD_ORG_ID' is defined but never used  @typescript-eslint/no-unused-vars
 
 D:\1_programmins\5.kkctools\src\app\layout.tsx
-  119:13  warning  Prefer `GoogleTagManager` component from `@next/third-parties/google` when using the inline script for Google Tag Manager. See: https://nextjs.org/docs/messages/next-script-for-ga  @next/next/next-script-for-ga
+  120:13  warning  Prefer `GoogleTagManager` component from `@next/third-parties/google` when using the inline script for Google Tag Manager. See: https://nextjs.org/docs/messages/next-script-for-ga  @next/next/next-script-for-ga
 
 D:\1_programmins\5.kkctools\src\app\numbers-to-words\page.tsx
   17:3  warning  'bigIntToIndianWords' is defined but never used  @typescript-eslint/no-unused-vars
   20:3  warning  'groupDigits' is defined but never used          @typescript-eslint/no-unused-vars
+
+D:\1_programmins\5.kkctools\src\app\page.tsx
+   59:7   warning  'CATEGORY_BANDS' is assigned a value but only used as a type  @typescript-eslint/no-unused-vars
+  114:10  warning  'Band' is defined but never used                              @typescript-eslint/no-unused-vars
+
+D:\1_programmins\5.kkctools\src\app\percentage-change-calculator\page.tsx
+  57:7  warning  'ex10PctOf50' is assigned a value but never used  @typescript-eslint/no-unused-vars
 
 D:\1_programmins\5.kkctools\src\app\pythagorean-theorem-calculator\page.tsx
   3:8  warning  'JsonLd' is defined but never used  @typescript-eslint/no-unused-vars
@@ -3254,7 +3270,7 @@ D:\1_programmins\5.kkctools\src\components\tool\paint-calculator\PaintCalculator
    12:3   warning  'COVERAGE' is defined but never used              @typescript-eslint/no-unused-vars
    15:3   warning  'DEFAULT_PRIMER_PRICE' is defined but never used  @typescript-eslint/no-unused-vars
    16:3   warning  'DEFAULT_SUNDRIES' is defined but never used      @typescript-eslint/no-unused-vars
-  296:35  warning  'idx' is defined but never used                   @typescript-eslint/no-unused-vars
+  299:35  warning  'idx' is defined but never used                   @typescript-eslint/no-unused-vars
 
 D:\1_programmins\5.kkctools\src\components\tool\password-generator\PasswordGenerator.tsx
   8:3  warning  'DEFAULT_PASSWORD_OPTIONS' is defined but never used  @typescript-eslint/no-unused-vars
@@ -3323,7 +3339,7 @@ D:\1_programmins\5.kkctools\src\lib\tvm-engine.test.ts
 D:\1_programmins\5.kkctools\src\lib\volume-units-engine.test.ts
   5:3  warning  'calculateCylinderVolume' is defined but never used  @typescript-eslint/no-unused-vars
 
-✖ 87 problems (0 errors, 87 warnings)
+✖ 94 problems (0 errors, 94 warnings)
 
 
 ```
@@ -3335,9 +3351,316 @@ D:\1_programmins\5.kkctools\src\lib\volume-units-engine.test.ts
 > band-name-generator-site@0.1.0 seo:audit
 > node scripts/seo-audit.mjs
 
-Auditing 131 HTML files in out/...
+Auditing 132 HTML files in out/...
 Report written to docs/seo-audit-report.md
 ✅ SEO Audit Passed with 0 errors.
+
+```
+
+### Evidence: seo-guard.txt
+
+```
+SEO Guard Report — 2026-12-03T08:37:01.010Z
+Pages scanned: 132
+Errors: 0 | Warnings: 157 | G5: PASS (0 new route(s) since 2026-12-04)
+
+--- Errors ---
+(none)
+
+--- Warnings ---
+  WARN:  [G1] /3d-print-cost-calculator/: FAQ count 12 > 5
+  WARN:  [G8] /3d-print-cost-calculator/: 2 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /ab-test-significance-calculator/: FAQ count 12 > 5
+  WARN:  [G1] /age-difference-calculator/: FAQ count 10 > 5
+  WARN:  [G1] /airbnb-calculator/: FAQ count 12 > 5
+  WARN:  [G8] /airbnb-calculator/: 6 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /asphalt-calculator/: FAQ count 10 > 5
+  WARN:  [G1] /band-name-generator/: FAQ count 10 > 5
+  WARN:  [G1] /bathroom-remodel-cost-calculator/: FAQ count 10 > 5
+  WARN:  [G1] /binomial-probability-calculator/: FAQ count 10 > 5
+  WARN:  [G1] /board-and-batten-calculator/: FAQ count 10 > 5
+  WARN:  [G1] /boolean-algebra-calculator/: FAQ count 10 > 5
+  WARN:  [G1] /brick-calculator/: FAQ count 8 > 5
+  WARN:  [G8] /brick-calculator/: 2 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /budget-calculator/: FAQ count 11 > 5
+  WARN:  [G1] /business-valuation-calculator/: FAQ count 12 > 5
+  WARN:  [G8] /business-valuation-calculator/: 4 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /cagr-calculator/: FAQ count 12 > 5
+  WARN:  [G1] /cap-rate-calculator/: FAQ count 11 > 5
+  WARN:  [G1] /carpet-cost-calculator/: FAQ count 12 > 5
+  WARN:  [G8] /carpet-cost-calculator/: 1 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /character-counter/: FAQ count 11 > 5
+  WARN:  [G1] /characters-to-words/: FAQ count 10 > 5
+  WARN:  [G8] /characters-to-words/: 4 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /cinder-block-calculator/: FAQ count 8 > 5
+  WARN:  [G8] /cinder-block-calculator/: 2 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /comma-separator/: FAQ count 10 > 5
+  WARN:  [G1] /commercial-lease-calculator/: FAQ count 11 > 5
+  WARN:  [G8] /commercial-lease-calculator/: 2 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /commercial-mortgage-calculator/: FAQ count 11 > 5
+  WARN:  [G8] /commercial-mortgage-calculator/: 3 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /compost-calculator/: FAQ count 8 > 5
+  WARN:  [G1] /compound-interest-calculator/: FAQ count 12 > 5
+  WARN:  [G1] /concrete-calculator/: FAQ count 12 > 5
+  WARN:  [G8] /concrete-calculator/: 1 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /concrete-slab-cost-calculator/: FAQ count 13 > 5
+  WARN:  [G1] /construction-estimate-template/: FAQ count 8 > 5
+  WARN:  [G8] /construction-estimate-template/: 2 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /contribution-margin-calculator/: FAQ count 11 > 5
+  WARN:  [G8] /contribution-margin-calculator/: 2 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /credit-card-payoff-calculator/: FAQ count 12 > 5
+  WARN:  [G8] /credit-card-payoff-calculator/: 3 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /cubic-feet-to-square-feet/: FAQ count 10 > 5
+  WARN:  [G1] /cubic-inch-calculator/: FAQ count 10 > 5
+  WARN:  [G1] /cubic-yard-calculator/: FAQ count 10 > 5
+  WARN:  [G1] /deck-cost-calculator/: FAQ count 12 > 5
+  WARN:  [G8] /deck-cost-calculator/: 1 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /deck-stain-calculator/: FAQ count 10 > 5
+  WARN:  [G1] /drywall-calculator/: FAQ count 12 > 5
+  WARN:  [G1] /epoxy-resin-calculator/: FAQ count 12 > 5
+  WARN:  [G8] /epoxy-resin-calculator/: 1 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /epoxy-table-calculator/: FAQ count 12 > 5
+  WARN:  [G8] /epoxy-table-calculator/: 3 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /equipment-loan-calculator/: FAQ count 11 > 5
+  WARN:  [G1] /fence-cost-calculator/: FAQ count 12 > 5
+  WARN:  [G1] /fence-stain-calculator/: FAQ count 8 > 5
+  WARN:  [G1] /fill-dirt-calculator/: FAQ count 6 > 5
+  WARN:  [G8] /fill-dirt-calculator/: 3 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /final-grade-calculator/: FAQ count 10 > 5
+  WARN:  [G8] /final-grade-calculator/: 1 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /floor-refinishing-cost-calculator/: FAQ count 10 > 5
+  WARN:  [G1] /fraction-to-percent-calculator/: FAQ count 12 > 5
+  WARN:  [G1] /freelance-rate-calculator/: FAQ count 11 > 5
+  WARN:  [G8] /freelance-rate-calculator/: 2 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /gallons-to-cubic-feet/: FAQ count 10 > 5
+  WARN:  [G1] /hacker-name-generator/: FAQ count 8 > 5
+  WARN:  [G1] /heloc-calculator/: FAQ count 11 > 5
+  WARN:  [G8] /heloc-calculator/: 2 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /hourly-to-salary-calculator/: FAQ count 11 > 5
+  WARN:  [G8] /hourly-to-salary-calculator/: 3 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /how-long-will-my-money-last/: FAQ count 12 > 5
+  WARN:  [G8] /how-long-will-my-money-last/: 2 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /investment-return-calculator/: FAQ count 10 > 5
+  WARN:  [G1] /invoice-generator/: FAQ count 11 > 5
+  WARN:  [G1] /iqr-calculator/: FAQ count 10 > 5
+  WARN:  [G8] /iqr-calculator/: 1 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /keyword-density-checker/: FAQ count 10 > 5
+  WARN:  [G1] /labor-cost-calculator/: FAQ count 10 > 5
+  WARN:  [G8] /labor-cost-calculator/: 1 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /laminate-flooring-calculator/: FAQ count 8 > 5
+  WARN:  [G8] /laminate-flooring-calculator/: 3 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /lawn-mowing-cost-calculator/: FAQ count 12 > 5
+  WARN:  [G1] /linear-foot-calculator/: FAQ count 6 > 5
+  WARN:  [G1] /markup-calculator/: FAQ count 11 > 5
+  WARN:  [G1] /metal-roof-cost-calculator/: FAQ count 10 > 5
+  WARN:  [G1] /metric-conversion-calculator/: FAQ count 10 > 5
+  WARN:  [G1] /net-worth-calculator/: FAQ count 10 > 5
+  WARN:  [G8] /net-worth-calculator/: 1 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /numbers-to-words/: FAQ count 11 > 5
+  WARN:  [G8] /paint-cost-calculator/: 4 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /passphrase-generator/: FAQ count 10 > 5
+  WARN:  [G8] /passphrase-generator/: 3 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /password-generator/: FAQ count 11 > 5
+  WARN:  [G8] /password-generator/: 1 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /password-strength-checker/: FAQ count 11 > 5
+  WARN:  [G8] /password-strength-checker/: 3 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /paver-base-calculator/: FAQ count 8 > 5
+  WARN:  [G1] /paver-sand-calculator/: FAQ count 8 > 5
+  WARN:  [G8] /percentage-change-calculator/: 3 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /pipe-volume-calculator/: FAQ count 10 > 5
+  WARN:  [G1] /present-value-calculator/: FAQ count 12 > 5
+  WARN:  [G8] /present-value-calculator/: 1 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /processing-fee-calculator/: FAQ count 10 > 5
+  WARN:  [G8] /processing-fee-calculator/: 2 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /profit-margin-calculator/: FAQ count 11 > 5
+  WARN:  [G8] /profit-margin-calculator/: 1 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /pulley-calculator/: FAQ count 12 > 5
+  WARN:  [G1] /pythagorean-theorem-calculator/: FAQ count 11 > 5
+  WARN:  [G1] /rafter-calculator/: FAQ count 8 > 5
+  WARN:  [G8] /rafter-calculator/: 1 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /ratio-calculator/: FAQ count 12 > 5
+  WARN:  [G1] /reading-time-calculator/: FAQ count 11 > 5
+  WARN:  [G8] /reading-time-calculator/: 2 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /rebar-calculator/: FAQ count 11 > 5
+  WARN:  [G1] /rental-property-calculator/: FAQ count 12 > 5
+  WARN:  [G8] /rental-property-calculator/: 2 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /reverse-sales-tax-calculator/: FAQ count 10 > 5
+  WARN:  [G1] /roi-calculator/: FAQ count 10 > 5
+  WARN:  [G1] /roof-replacement-cost-calculator/: FAQ count 12 > 5
+  WARN:  [G8] /roof-replacement-cost-calculator/: 1 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /sand-calculator/: FAQ count 6 > 5
+  WARN:  [G8] /sand-calculator/: 2 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /sba-loan-calculator/: FAQ count 12 > 5
+  WARN:  [G8] /sba-loan-calculator/: 3 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /self-employment-tax-calculator/: FAQ count 12 > 5
+  WARN:  [G1] /sentence-counter/: FAQ count 10 > 5
+  WARN:  [G8] /sentence-counter/: 2 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /sfm-to-rpm-calculator/: FAQ count 12 > 5
+  WARN:  [G1] /shingle-calculator/: FAQ count 10 > 5
+  WARN:  [G1] /simple-interest-calculator/: FAQ count 10 > 5
+  WARN:  [G1] /slope-calculator/: FAQ count 12 > 5
+  WARN:  [G1] /speeds-and-feeds-calculator/: FAQ count 13 > 5
+  WARN:  [G8] /square-footage-calculator/: 1 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /standard-deviation-calculator/: FAQ count 13 > 5
+  WARN:  [G1] /steps-per-mm-calculator/: FAQ count 12 > 5
+  WARN:  [G1] /stone-calculator/: FAQ count 12 > 5
+  WARN:  [G8] /stone-calculator/: 1 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /stud-calculator/: FAQ count 6 > 5
+  WARN:  [G8] /stud-calculator/: 1 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /t-test-calculator/: FAQ count 11 > 5
+  WARN:  [G1] /tank-volume-calculator/: FAQ count 10 > 5
+  WARN:  [G1] /thread-pitch-diameter-calculator/: FAQ count 11 > 5
+  WARN:  [G1] /tile-calculator/: FAQ count 10 > 5
+  WARN:  [G6] /tile-calculator/: HTML size 629.1 KB > 400 KB
+  WARN:  [G8] /tile-calculator/: 3 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /tons-to-cubic-yards/: FAQ count 8 > 5
+  WARN:  [G8] /tons-to-cubic-yards/: 1 section(s) with typical/average/most people + number and no link
+  WARN:  [G6] /tools/: HTML size 414.2 KB > 400 KB
+  WARN:  [G1] /twitter-character-counter/: FAQ count 11 > 5
+  WARN:  [G8] /twitter-character-counter/: 1 section(s) with typical/average/most people + number and no link
+  WARN:  [G8] /unit-price-calculator/: 2 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /uuid-generator/: FAQ count 13 > 5
+  WARN:  [G1] /wire-gauge-calculator/: FAQ count 11 > 5
+  WARN:  [G1] /word-counter/: FAQ count 11 > 5
+  WARN:  [G8] /word-counter/: 1 section(s) with typical/average/most people + number and no link
+  WARN:  [G1] /words-to-pages/: FAQ count 12 > 5
+  WARN:  [G8] /words-to-pages/: 3 section(s) with typical/average/most people + number and no link
+
+--- Per-Page Table ---
+Path | FAQ | InvisFAQ | HTML KB | Status
+---|---|---|---|---
+/_not-found/ | 0 | 0 | 47.1 | OK
+/3d-print-cost-calculator/ | 12 | 0 | 124.8 | G1(FAQ:12), G8(2)
+/404.html | 0 | 0 | 47.1 | OK
+/404/ | 0 | 0 | 47.1 | OK
+/ab-test-significance-calculator/ | 12 | 0 | 127.6 | G1(FAQ:12)
+/about/ | 0 | 0 | 63.1 | OK
+/age-difference-calculator/ | 10 | 0 | 110.2 | G1(FAQ:10)
+/airbnb-calculator/ | 12 | 0 | 174.7 | G1(FAQ:12), G8(6)
+/asphalt-calculator/ | 10 | 0 | 136.3 | G1(FAQ:10)
+/band-name-generator/boy-band/ | 5 | 0 | 111.5 | OK
+/band-name-generator/heavy-metal/ | 5 | 0 | 113.1 | OK
+/band-name-generator/ | 10 | 0 | 152.3 | G1(FAQ:10)
+/band-name-generator/kpop/ | 5 | 0 | 112.8 | OK
+/band-name-generator/metal/ | 5 | 0 | 113.7 | OK
+/band-name-generator/random/ | 5 | 0 | 112.3 | OK
+/band-name-generator/rock/ | 5 | 0 | 112.7 | OK
+/bathroom-remodel-cost-calculator/ | 10 | 0 | 134.9 | G1(FAQ:10)
+/binomial-probability-calculator/ | 10 | 0 | 114.5 | G1(FAQ:10)
+/board-and-batten-calculator/ | 10 | 0 | 174.1 | G1(FAQ:10)
+/boolean-algebra-calculator/ | 10 | 0 | 111.2 | G1(FAQ:10)
+/brick-calculator/ | 8 | 0 | 156.2 | G1(FAQ:8), G8(2)
+/budget-calculator/ | 11 | 0 | 121.0 | G1(FAQ:11)
+/business-valuation-calculator/ | 12 | 0 | 157.1 | G1(FAQ:12), G8(4)
+/cagr-calculator/ | 12 | 0 | 120.2 | G1(FAQ:12)
+/cap-rate-calculator/ | 11 | 0 | 158.1 | G1(FAQ:11)
+/carpet-cost-calculator/ | 12 | 0 | 166.9 | G1(FAQ:12), G8(1)
+/character-counter/ | 11 | 0 | 127.6 | G1(FAQ:11)
+/characters-to-words/ | 10 | 0 | 119.5 | G1(FAQ:10), G8(4)
+/cinder-block-calculator/ | 8 | 0 | 167.4 | G1(FAQ:8), G8(2)
+/comma-separator/ | 10 | 0 | 114.0 | G1(FAQ:10)
+/commercial-lease-calculator/ | 11 | 0 | 152.3 | G1(FAQ:11), G8(2)
+/commercial-mortgage-calculator/ | 11 | 0 | 147.3 | G1(FAQ:11), G8(3)
+/compost-calculator/ | 8 | 0 | 146.2 | G1(FAQ:8)
+/compound-interest-calculator/ | 12 | 0 | 160.4 | G1(FAQ:12)
+/concrete-calculator/ | 12 | 0 | 215.1 | G1(FAQ:12), G8(1)
+/concrete-slab-cost-calculator/ | 13 | 0 | 191.3 | G1(FAQ:13)
+/construction-estimate-template/ | 8 | 0 | 198.0 | G1(FAQ:8), G8(2)
+/contact/ | 0 | 0 | 56.6 | OK
+/contribution-margin-calculator/ | 11 | 0 | 152.8 | G1(FAQ:11), G8(2)
+/credit-card-payoff-calculator/ | 12 | 0 | 161.1 | G1(FAQ:12), G8(3)
+/cubic-feet-to-square-feet/ | 10 | 0 | 113.1 | G1(FAQ:10)
+/cubic-inch-calculator/ | 10 | 0 | 136.5 | G1(FAQ:10)
+/cubic-yard-calculator/ | 10 | 0 | 158.7 | G1(FAQ:10)
+/deck-cost-calculator/ | 12 | 0 | 173.2 | G1(FAQ:12), G8(1)
+/deck-stain-calculator/ | 10 | 0 | 188.6 | G1(FAQ:10)
+/disclaimer/ | 0 | 0 | 61.0 | OK
+/discount-calculator/ | 5 | 0 | 125.9 | OK
+/drywall-calculator/ | 12 | 0 | 205.7 | G1(FAQ:12)
+/editorial-policy/ | 0 | 0 | 57.1 | OK
+/epoxy-resin-calculator/ | 12 | 0 | 124.4 | G1(FAQ:12), G8(1)
+/epoxy-table-calculator/ | 12 | 0 | 119.7 | G1(FAQ:12), G8(3)
+/equipment-loan-calculator/ | 11 | 0 | 144.1 | G1(FAQ:11)
+/fence-cost-calculator/ | 12 | 0 | 155.0 | G1(FAQ:12)
+/fence-stain-calculator/ | 8 | 0 | 146.5 | G1(FAQ:8)
+/fill-dirt-calculator/ | 6 | 0 | 105.0 | G1(FAQ:6), G8(3)
+/final-grade-calculator/ | 10 | 0 | 107.4 | G1(FAQ:10), G8(1)
+/floor-refinishing-cost-calculator/ | 10 | 0 | 174.9 | G1(FAQ:10)
+/fraction-to-percent-calculator/ | 12 | 0 | 118.5 | G1(FAQ:12)
+/freelance-rate-calculator/ | 11 | 0 | 162.0 | G1(FAQ:11), G8(2)
+/gallons-to-cubic-feet/ | 10 | 0 | 116.2 | G1(FAQ:10)
+/guides/band-name-ideas-by-genre/ | 0 | 0 | 99.6 | OK
+/guides/how-to-check-if-a-band-name-is-taken/ | 0 | 0 | 99.0 | OK
+/guides/how-to-choose-a-band-name/ | 0 | 0 | 96.2 | OK
+/guides/ | 0 | 0 | 64.3 | OK
+/hacker-name-generator/ | 8 | 0 | 94.7 | G1(FAQ:8)
+/heloc-calculator/ | 11 | 0 | 145.5 | G1(FAQ:11), G8(2)
+/hourly-to-salary-calculator/ | 11 | 0 | 147.6 | G1(FAQ:11), G8(3)
+/how-long-will-my-money-last/ | 12 | 0 | 150.6 | G1(FAQ:12), G8(2)
+/ | 5 | 0 | 201.5 | OK
+/investment-return-calculator/ | 10 | 0 | 141.9 | G1(FAQ:10)
+/invoice-generator/ | 11 | 0 | 156.6 | G1(FAQ:11)
+/iqr-calculator/ | 10 | 0 | 119.2 | G1(FAQ:10), G8(1)
+/keyword-density-checker/ | 10 | 0 | 118.5 | G1(FAQ:10)
+/labor-cost-calculator/ | 10 | 0 | 162.3 | G1(FAQ:10), G8(1)
+/laminate-flooring-calculator/ | 8 | 0 | 379.9 | G1(FAQ:8), G8(3)
+/lawn-mowing-cost-calculator/ | 12 | 0 | 165.1 | G1(FAQ:12)
+/linear-foot-calculator/ | 6 | 0 | 111.5 | G1(FAQ:6)
+/markup-calculator/ | 11 | 0 | 146.3 | G1(FAQ:11)
+/metal-roof-cost-calculator/ | 10 | 0 | 137.3 | G1(FAQ:10)
+/metric-conversion-calculator/ | 10 | 0 | 115.2 | G1(FAQ:10)
+/net-worth-calculator/ | 10 | 0 | 139.4 | G1(FAQ:10), G8(1)
+/numbers-to-words/ | 11 | 0 | 133.9 | G1(FAQ:11)
+/paint-cost-calculator/ | 5 | 0 | 135.4 | G8(4)
+/passphrase-generator/ | 10 | 0 | 109.8 | G1(FAQ:10), G8(3)
+/password-generator/ | 11 | 0 | 121.3 | G1(FAQ:11), G8(1)
+/password-strength-checker/ | 11 | 0 | 111.3 | G1(FAQ:11), G8(3)
+/paver-base-calculator/ | 8 | 0 | 160.8 | G1(FAQ:8)
+/paver-sand-calculator/ | 8 | 0 | 145.6 | G1(FAQ:8)
+/percentage-change-calculator/ | 5 | 0 | 136.3 | G8(3)
+/pipe-volume-calculator/ | 10 | 0 | 145.9 | G1(FAQ:10)
+/present-value-calculator/ | 12 | 0 | 139.7 | G1(FAQ:12), G8(1)
+/privacy-policy/ | 0 | 0 | 67.3 | OK
+/processing-fee-calculator/ | 10 | 0 | 130.8 | G1(FAQ:10), G8(2)
+/profit-margin-calculator/ | 11 | 0 | 129.4 | G1(FAQ:11), G8(1)
+/pulley-calculator/ | 12 | 0 | 112.9 | G1(FAQ:12)
+/pythagorean-theorem-calculator/ | 11 | 0 | 106.1 | G1(FAQ:11)
+/rafter-calculator/ | 8 | 0 | 126.0 | G1(FAQ:8), G8(1)
+/ratio-calculator/ | 12 | 0 | 117.1 | G1(FAQ:12)
+/reading-time-calculator/ | 11 | 0 | 131.7 | G1(FAQ:11), G8(2)
+/rebar-calculator/ | 11 | 0 | 181.4 | G1(FAQ:11)
+/rental-property-calculator/ | 12 | 0 | 167.0 | G1(FAQ:12), G8(2)
+/reverse-sales-tax-calculator/ | 10 | 0 | 105.3 | G1(FAQ:10)
+/roi-calculator/ | 10 | 0 | 109.2 | G1(FAQ:10)
+/roof-replacement-cost-calculator/ | 12 | 0 | 157.1 | G1(FAQ:12), G8(1)
+/sand-calculator/ | 6 | 0 | 107.2 | G1(FAQ:6), G8(2)
+/sba-loan-calculator/ | 12 | 0 | 133.0 | G1(FAQ:12), G8(3)
+/self-employment-tax-calculator/ | 12 | 0 | 127.1 | G1(FAQ:12)
+/sentence-counter/ | 10 | 0 | 120.1 | G1(FAQ:10), G8(2)
+/sfm-to-rpm-calculator/ | 12 | 0 | 106.4 | G1(FAQ:12)
+/shingle-calculator/ | 10 | 0 | 172.7 | G1(FAQ:10)
+/simple-interest-calculator/ | 10 | 0 | 115.2 | G1(FAQ:10)
+/site-map/ | 0 | 0 | 112.0 | OK
+/slope-calculator/ | 12 | 0 | 106.2 | G1(FAQ:12)
+/speeds-and-feeds-calculator/ | 13 | 0 | 126.2 | G1(FAQ:13)
+/square-footage-calculator/ | 5 | 0 | 160.6 | G8(1)
+/standard-deviation-calculator/ | 13 | 0 | 118.0 | G1(FAQ:13)
+/steps-per-mm-calculator/ | 12 | 0 | 117.3 | G1(FAQ:12)
+/stone-calculator/ | 12 | 0 | 165.2 | G1(FAQ:12), G8(1)
+/stud-calculator/ | 6 | 0 | 142.8 | G1(FAQ:6), G8(1)
+/t-test-calculator/ | 11 | 0 | 120.1 | G1(FAQ:11)
+/tank-volume-calculator/ | 10 | 0 | 107.8 | G1(FAQ:10)
+/terms/ | 0 | 0 | 60.6 | OK
+/thread-pitch-diameter-calculator/ | 11 | 0 | 113.6 | G1(FAQ:11)
+/tile-calculator/ | 10 | 0 | 629.1 | G1(FAQ:10), G6(629.1KB), G8(3)
+/tons-to-cubic-yards/ | 8 | 0 | 148.5 | G1(FAQ:8), G8(1)
+/tools/ | 0 | 0 | 414.2 | G6(414.2KB)
+/twitter-character-counter/ | 11 | 0 | 126.9 | G1(FAQ:11), G8(1)
+/unit-price-calculator/ | 5 | 0 | 131.6 | G8(2)
+/uuid-generator/ | 13 | 0 | 126.1 | G1(FAQ:13)
+/wire-gauge-calculator/ | 11 | 0 | 161.8 | G1(FAQ:11)
+/word-counter/ | 11 | 0 | 127.5 | G1(FAQ:11), G8(1)
+/words-to-pages/ | 12 | 0 | 139.1 | G1(FAQ:12), G8(3)
 
 ```
 
@@ -3354,8 +3677,8 @@ Report written to docs/seo-audit-report.md
 
  Test Files  115 passed (115)
       Tests  1387 passed (1387)
-   Start at  14:04:03
-   Duration  5.87s (transform 15.56s, setup 0ms, import 22.22s, tests 8.73s, environment 41ms)
+   Start at  14:11:35
+   Duration  6.56s (transform 11.35s, setup 0ms, import 17.28s, tests 8.43s, environment 27ms)
 
 
 ```

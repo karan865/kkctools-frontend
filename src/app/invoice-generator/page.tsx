@@ -342,7 +342,7 @@ export default function InvoiceGeneratorPage() {
                 <strong>Client-Specific Prefixes:</strong> <code>ACME-01</code>, <code>NIKE-01</code>. Keeps ongoing accounts organized if you invoice the same enterprise client multiple times per month.
               </li>
               <li style={{ marginBottom: '8px' }}>
-                <strong>Never Start at #1:</strong> Begin your series at <code>INV-1001</code> or <code>INV-2026-001</code> to project an established commercial track record to corporate clients.
+                <strong>Never Start at 1:</strong> Begin your series at <code>INV-1001</code> or <code>INV-2026-001</code> to project an established commercial track record to corporate clients.
               </li>
             </ul>
           </section>

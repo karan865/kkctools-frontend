@@ -41,8 +41,8 @@ export default function AboutPage() {
           <Breadcrumbs items={BREADCRUMBS} />
           <h1 style={{ marginTop: 'var(--space-4)' }}>About {SITE_NAME}</h1>
           <p style={{ fontSize: '1.25rem', color: 'var(--ink-2)', maxWidth: '780px', lineHeight: 1.6 }}>
-            {SITE_NAME} is a free collection of construction and landscaping calculators, plus a few naming
-            generators. Every tool runs in your browser, shows how it works, and asks for nothing in return.
+            {SITE_NAME} is a free collection of calculators for construction, home projects, business, money
+            and math, plus a few writing tools and naming generators. Every tool runs in your browser, shows how it works, and asks for nothing in return.
           </p>
         </Container>
       </Section>
@@ -52,9 +52,11 @@ export default function AboutPage() {
           <div className="prose">
             <h2>What you will find here</h2>
             <p>
-              Most of the site is <strong>construction and landscaping calculators</strong>: concrete, rebar,
-              drywall, brick, cinder block, gravel and stone, sand, paver base, asphalt, fill dirt, compost, studs,
-              rafters, paint, tile, laminate, square footage and more. There is also a free{' '}
+              The site has about 110 tools. The largest groups are <strong>construction and home-project
+              calculators</strong> (concrete, gravel, framing, roofing, paint, flooring and more) and{' '}
+              <strong>business and money calculators</strong> (discount, markup, profit margin, loans, salary).
+              There are also math and statistics calculators, 3D-printing and CNC calculators, writing tools such
+              as a word and character counter, and a few developer tools. There is also a free{' '}
               <Link href="/construction-estimate-template/" style={link}>construction estimate template</Link> and a{' '}
               <Link href="/band-name-generator/" style={link}>band name generator</Link> with genre pages. The full
               list is on the <Link href="/tools/" style={link}>Tools page</Link>.
@@ -91,11 +93,24 @@ export default function AboutPage() {
             </p>
 
             <h2>Who runs {SITE_NAME}</h2>
+            {/* eslint-disable-next-line @next/next/no-img-element -- static export, pre-sized 480×480 WebP */}
+            <img
+              src={FOUNDER.photo}
+              alt={`${FOUNDER.name}, founder of ${SITE_NAME}`}
+              width={240}
+              height={240}
+              loading="lazy"
+              style={{ borderRadius: '50%', display: 'block', margin: '0 0 var(--space-4)', objectFit: 'cover' }}
+            />
             <p>
-              {SITE_NAME} is built and run by <strong>{FOUNDER.name}</strong>, the site&rsquo;s founder and developer.
-              Karan is a senior software engineer and writes the code for every calculator and generator, checks each formula against the standards,
-              tables and manufacturer data named in the &ldquo;How we calculate&rdquo; section of that page, and tests
-              the results before a tool goes live.
+              {SITE_NAME} is run by <strong>{FOUNDER.name}</strong> ({FOUNDER.role}), a senior software
+              engineer. Karan decides which tools to build and writes the specification for each one. The
+              code and the explanatory text are written by AI coding assistants (Google Gemini in
+              Antigravity, and Anthropic&rsquo;s Claude), and Karan reads every page before it is published.
+              Each calculator page lists its formula, the defaults it uses and their sources, so you can
+              check the numbers yourself. Read our{' '}
+              <Link href="/editorial-policy/" style={link}>editorial &amp; AI policy</Link> for
+              details.
             </p>
             <p>
               Our calculators are planning tools, not professional advice. For structural, electrical or other

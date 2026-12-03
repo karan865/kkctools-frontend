@@ -83,6 +83,7 @@ export default function RootLayout({
         hasOccupation: { '@type': 'Occupation', name: FOUNDER.qualification },
         description: `${FOUNDER.qualification}; ${FOUNDER.role.toLowerCase()} of ${SITE_NAME}.`,
         url: `${SITE_URL}/about/`,
+        image: `${SITE_URL}${FOUNDER.photo}`,
         email: FOUNDER.email,
         sameAs: [FOUNDER.instagram],
         worksFor: { '@id': ORG_ID },

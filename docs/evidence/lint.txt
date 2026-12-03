@@ -9,6 +9,12 @@ D:\1_programmins\5.kkctools\src\app\binomial-probability-calculator\page.tsx
 D:\1_programmins\5.kkctools\src\app\budget-calculator\page.tsx
   3:8  warning  'JsonLd' is defined but never used  @typescript-eslint/no-unused-vars
 
+D:\1_programmins\5.kkctools\src\app\discount-calculator\page.tsx
+  38:7  warning  'exBogoFree' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  39:7  warning  'exBogo50' is assigned a value but never used    @typescript-eslint/no-unused-vars
+  40:7  warning  'exBuy2Get1' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  41:7  warning  'ex30off50' is assigned a value but never used   @typescript-eslint/no-unused-vars
+
 D:\1_programmins\5.kkctools\src\app\final-grade-calculator\page.tsx
   3:8  warning  'JsonLd' is defined but never used  @typescript-eslint/no-unused-vars
 
@@ -16,11 +22,18 @@ D:\1_programmins\5.kkctools\src\app\guides\page.tsx
   12:74  warning  'LD_ORG_ID' is defined but never used  @typescript-eslint/no-unused-vars
 
 D:\1_programmins\5.kkctools\src\app\layout.tsx
-  119:13  warning  Prefer `GoogleTagManager` component from `@next/third-parties/google` when using the inline script for Google Tag Manager. See: https://nextjs.org/docs/messages/next-script-for-ga  @next/next/next-script-for-ga
+  120:13  warning  Prefer `GoogleTagManager` component from `@next/third-parties/google` when using the inline script for Google Tag Manager. See: https://nextjs.org/docs/messages/next-script-for-ga  @next/next/next-script-for-ga
 
 D:\1_programmins\5.kkctools\src\app\numbers-to-words\page.tsx
   17:3  warning  'bigIntToIndianWords' is defined but never used  @typescript-eslint/no-unused-vars
   20:3  warning  'groupDigits' is defined but never used          @typescript-eslint/no-unused-vars
+
+D:\1_programmins\5.kkctools\src\app\page.tsx
+   59:7   warning  'CATEGORY_BANDS' is assigned a value but only used as a type  @typescript-eslint/no-unused-vars
+  114:10  warning  'Band' is defined but never used                              @typescript-eslint/no-unused-vars
+
+D:\1_programmins\5.kkctools\src\app\percentage-change-calculator\page.tsx
+  57:7  warning  'ex10PctOf50' is assigned a value but never used  @typescript-eslint/no-unused-vars
 
 D:\1_programmins\5.kkctools\src\app\pythagorean-theorem-calculator\page.tsx
   3:8  warning  'JsonLd' is defined but never used  @typescript-eslint/no-unused-vars
@@ -115,7 +128,7 @@ D:\1_programmins\5.kkctools\src\components\tool\paint-calculator\PaintCalculator
    12:3   warning  'COVERAGE' is defined but never used              @typescript-eslint/no-unused-vars
    15:3   warning  'DEFAULT_PRIMER_PRICE' is defined but never used  @typescript-eslint/no-unused-vars
    16:3   warning  'DEFAULT_SUNDRIES' is defined but never used      @typescript-eslint/no-unused-vars
-  296:35  warning  'idx' is defined but never used                   @typescript-eslint/no-unused-vars
+  299:35  warning  'idx' is defined but never used                   @typescript-eslint/no-unused-vars
 
 D:\1_programmins\5.kkctools\src\components\tool\password-generator\PasswordGenerator.tsx
   8:3  warning  'DEFAULT_PASSWORD_OPTIONS' is defined but never used  @typescript-eslint/no-unused-vars
@@ -184,5 +197,5 @@ D:\1_programmins\5.kkctools\src\lib\tvm-engine.test.ts
 D:\1_programmins\5.kkctools\src\lib\volume-units-engine.test.ts
   5:3  warning  'calculateCylinderVolume' is defined but never used  @typescript-eslint/no-unused-vars
 
-✖ 87 problems (0 errors, 87 warnings)
+✖ 94 problems (0 errors, 94 warnings)
 

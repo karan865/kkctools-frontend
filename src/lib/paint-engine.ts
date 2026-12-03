@@ -8,8 +8,6 @@ import {
   PRICE_PRESETS,
   DEFAULT_PRIMER_PRICE,
   DEFAULT_SUNDRIES,
-  PRO_RATE_LOW,
-  PRO_RATE_HIGH,
   MAX_ROOMS,
 } from './paint-constants';
 
@@ -59,6 +57,9 @@ export interface PaintCalculationInput {
   ceilingPricePerGallon?: number;
   primerPricePerGallon?: number;
   sundriesCost?: number;
+  // The user's own painter quote in $ per sq ft of paintable surface. We publish no default
+  // rate because we have no source for one; with no quote, no pro comparison is shown.
+  proQuotePerSqFt?: number;
 }
 
 export interface PaintCalculationResult {
@@ -82,11 +83,9 @@ export interface PaintCalculationResult {
   primerCost: number;
   sundriesCost: number;
   totalDIYCost: number;
-  // Pro benchmark
-  proEstimateLow: number;
-  proEstimateHigh: number;
-  proSavingsLow: number;
-  proSavingsHigh: number;
+  // Pro comparison, only when the user entered a quote rate (otherwise null)
+  proEstimate: number | null;
+  proSavings: number | null;
   // Flags & Warnings
   unprimedPrimerConflict: boolean;
   roomBreakdowns: RoomBreakdownResult[];
@@ -286,12 +285,11 @@ export function calculatePaint(input: PaintCalculationInput): PaintCalculationRe
   const primerCost = primerGallonsToBuy * primerPrice;
   const totalDIYCost = wallPaintCost + ceilingPaintCost + primerCost + sundries;
 
-  // PRO benchmark
+  // Pro comparison from the user's own quote rate
   const totalPaintableSurfaceSqFt = totalNetWallSqFt + totalCeilingSqFt;
-  const proEstimateLow = round10(totalPaintableSurfaceSqFt * PRO_RATE_LOW);
-  const proEstimateHigh = round10(totalPaintableSurfaceSqFt * PRO_RATE_HIGH);
-  const proSavingsLow = Math.max(0, proEstimateLow - totalDIYCost);
-  const proSavingsHigh = Math.max(0, proEstimateHigh - totalDIYCost);
+  const proRate = input.proQuotePerSqFt !== undefined && input.proQuotePerSqFt > 0 ? Math.min(100, input.proQuotePerSqFt) : null;
+  const proEstimate = proRate !== null ? round10(totalPaintableSurfaceSqFt * proRate) : null;
+  const proSavings = proEstimate !== null ? Math.max(0, proEstimate - totalDIYCost) : null;
 
   // Conflict flag: texture = unprimed (250) AND primer is enabled
   const unprimedPrimerConflict = input.textureKey === 'unprimed' && input.includePrimer;
@@ -314,10 +312,8 @@ export function calculatePaint(input: PaintCalculationInput): PaintCalculationRe
     primerCost: Number(primerCost.toFixed(2)),
     sundriesCost: Number(sundries.toFixed(2)),
     totalDIYCost: Number(totalDIYCost.toFixed(2)),
-    proEstimateLow,
-    proEstimateHigh,
-    proSavingsLow: Math.round(proSavingsLow),
-    proSavingsHigh: Math.round(proSavingsHigh),
+    proEstimate,
+    proSavings: proSavings !== null ? Math.round(proSavings) : null,
     unprimedPrimerConflict,
     roomBreakdowns,
   };

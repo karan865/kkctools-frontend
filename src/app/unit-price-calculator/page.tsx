@@ -71,16 +71,8 @@ const faqs = [
     a: 'To calculate unit price, divide the total item price by the total quantity or volume: Unit Price = Price ÷ Quantity. For example, if a 24-ounce box of cereal costs $4.80, the unit price is $4.80 ÷ 24 oz = $0.20 per ounce. When comparing two items, convert them to the same base measurement first so you compare identical units.',
   },
   {
-    q: 'How do I calculate price per ounce?',
-    a: 'To calculate price per ounce (oz), divide the total price by the weight in ounces: Price per Oz = Total Price ÷ Ounces. For example, a 12-ounce bag of gourmet coffee priced at $8.99 has a unit price of $8.99 ÷ 12 oz = $0.7492 per ounce ($0.75/oz). If the package is labeled in pounds, multiply pounds by 16 to get ounces before dividing (e.g. 2 lb = 32 oz).',
-  },
-  {
     q: 'Is the bigger size always cheaper per unit?',
     a: 'No. Retailers frequently leverage the "bulk assumption" that shoppers believe larger containers are automatically cheaper. Promotional discounts on standard sizes, package manufacturing variations, or higher wholesale demand for club sizes can make the larger pack more expensive per unit. For example, three standard 16 oz jars at $2.49 ($0.1556/oz) cost $7.47 for 48 oz, whereas a single 48 oz "value tub" priced at $8.49 costs $0.1769/oz—13.7% more per ounce.',
-  },
-  {
-    q: 'How do I compare a multi-pack with a single big bottle?',
-    a: 'Multiply the individual container size by the number of units in the multi-pack to determine its total volume, then divide total price by total volume. For example, a 6-pack of 330 ml cans provides 1,980 ml (1.98 L). At $4.50, that equals $2.27 per liter. A 2-liter bottle at $2.10 equals $1.05 per liter, making the single large bottle 53.8% cheaper per liter than the canned multi-pack.',
   },
   {
     q: 'How do I compare products sold in grams and ounces?',
@@ -91,20 +83,8 @@ const faqs = [
     a: 'No. An ounce (oz) is a measure of weight (mass), while a fluid ounce (fl oz) is a measure of liquid volume. In US customary measurement, 1 fluid ounce equals 29.5735 milliliters, while 1 ounce of weight equals 28.3495 grams. Unless the product has the exact physical density of pure water at 4°C, 16 fl oz will not weigh 16 oz. Never compare an ounce price directly against a fluid ounce price.',
   },
   {
-    q: 'How do coupons, BOGO deals, and sales change the unit price?',
-    a: 'Sales promotions reduce the effective total price paid. In a "Buy One, Get One Free" (BOGO) promotion, you receive two items for the price of one, which cuts your effective price per unit in half (50% discount). A "3 for $5" multi-buy deal gives an effective unit cost of $1.67 per item regardless of individual list price.',
-  },
-  {
     q: 'What is shrinkflation and how can I spot it?',
     a: 'Shrinkflation occurs when a manufacturer reduces the physical quantity or net weight of a product while keeping the retail price unchanged (or slightly higher). Because the shelf price looks identical, consumers perceive no inflation. To spot it, compare unit price (price per ounce or gram). If a 16 oz box shrinks to 14.2 oz at an unchanged $4.99, the unit price increases from $0.3119/oz to $0.3514/oz—an effective 12.68% hidden price rise.',
-  },
-  {
-    q: 'How do I work out cost per unit for my products?',
-    a: 'To work out cost per unit as a maker or seller, divide the total production batch cost by the number of finished sellable units produced: Cost per Unit = Batch Total Production Cost ÷ Units Produced. For instance, a batch of handcrafted candles costing $240 in raw wax, fragrance, wicks, and vessels that yields 80 candles has a unit manufacturing cost of $240 ÷ 80 = $3.00 per unit.',
-  },
-  {
-    q: 'Why do stores show a unit price on the shelf tag?',
-    a: 'Retail shelf-tag unit pricing is required by consumer protection regulations in many jurisdictions (such as the UK Price Marking Order 2004, EU Directive 98/6/EC, and state-level laws following NIST Handbook 130 in the US). It allows consumers to compare competing brands and package sizes on an objective, apples-to-apples basis per ounce, pound, kilogram, or liter without doing mental math.',
   },
 ];
 

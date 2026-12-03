@@ -28,20 +28,8 @@ export const PAINT_FAQS: FaqItem[] = [
     a: 'Two coats are the industry standard for interior walls to ensure uniform color depth, hide underlying drywall mud or minor scuffs, and create a durable, washable finish. One coat is generally only acceptable when refreshing walls with the exact same color and brand. Three coats may be required when transitioning from a dark saturated shade (such as navy or deep red) to a pale neutral or white.',
   },
   {
-    q: 'Is it cheaper to paint a room yourself or hire a professional painter?',
-    a: 'Painting yourself is significantly cheaper. DIY materials for a typical 12x12 to 14x12 room (2 gallons of mid-grade paint, tape, roller covers, tray liners) cost about $115 to $190 total. In contrast, hiring a professional painting contractor typically costs $330 to $830 for a 12x12 room ($1.00 to $2.50 per square foot of paintable surface), meaning DIYers save roughly 50% to 80% by supplying their own labor.',
-  },
-  {
-    q: 'How much paint do I need for a ceiling?',
-    a: 'Ceiling square footage equals the room length multiplied by room width. For a 12 ft by 12 ft room, the ceiling area is 144 square feet. Applying two coats requires 288 square feet of paint coverage (288 ÷ 380 ≈ 0.76 gallons), meaning you should buy 1 gallon of flat ceiling paint.',
-  },
-  {
     q: 'How much primer do I need?',
     a: 'Most dedicated stain-blocking latex primers cover roughly 250 to 400 square feet per gallon (the calculator uses 300 sq ft/gal as a safe default). For a 14x12 room with 365 sq ft of net walls plus a 168 sq ft ceiling (533 sq ft total surface), one coat of primer requires 533 ÷ 300 = 1.78 gallons, meaning you should buy 2 gallons of primer.',
-  },
-  {
-    q: 'Is this paint cost calculator accurate?',
-    a: 'This paint cost calculator uses a typical coverage figure of 350 to 380 sq ft per gallon for smooth drywall (the range most paint can labels print) and a typical retail price range of $30 to $65 per gallon, both of which you can edit. While actual results can vary slightly depending on wall porosity, roller nap thickness, and painter application technique, the calculated quantities provide a dependable, contractor-grade buying estimate. Always check your specific paint can label and obtain 2 to 3 written local contractor quotes.',
   },
 ];
 

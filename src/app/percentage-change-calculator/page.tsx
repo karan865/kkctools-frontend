@@ -62,42 +62,11 @@ const faqs = [
     a: 'To calculate growth percentage (or percent of change), subtract the beginning value from the ending value, divide by the beginning value, and multiply by 100: Growth % = ((End − Start) ÷ Start) × 100. For example, if annual sales grow from $50,000 to $65,000, your revenue growth percentage is ((65,000 − 50,000) ÷ 50,000) × 100 = +30%.',
   },
   {
-    q: 'How do you find percent change?',
-    a: `To find percent change, subtract the old value from the new value, divide the difference by the absolute value of the old value, and multiply by 100. For example, moving from 80 to 100: (100 − 80) ÷ 80 × 100 = 20 ÷ 80 × 100 = ${formatPct(
-      ex80to100
-    )} increase. If the new value is lower than the old value, the result is negative, indicating a percentage decrease.`,
-  },
-  {
-    q: 'What is the percentage change formula?',
-    a: `The standard percentage change formula is: Percentage Change = ((New Value − Old Value) ÷ |Old Value|) × 100. The old value is placed in the denominator because it represents the initial baseline from which change is measured. The absolute value |Old Value| ensures that calculations starting from negative numbers produce mathematically consistent directions.`,
-  },
-  {
     q: 'How do you calculate percentage difference between two numbers?',
     a: `Percentage difference is calculated using the formula: Percentage Difference = (|Value A − Value B| ÷ ((Value A + Value B) ÷ 2)) × 100. Unlike percentage change, percentage difference is symmetric: order does not matter. The denominator is the average of both values. Between 80 and 100, the percentage difference is ${formatNumber(
       exDiff80_100 ?? 0,
       2
     )}%.`,
-  },
-  {
-    q: 'Is percent difference the same as percent change?',
-    a: `No. Percent change requires an old (initial) value and a new (final) value to determine direction (increase or decrease). Percent difference is used when neither number is the baseline—for example, comparing prices or capacities between two competing stores. While moving from 80 to 100 is a ${formatPct(
-      ex80to100
-    )} change, the symmetric percent difference between 80 and 100 is ${formatNumber(
-      exDiff80_100 ?? 0,
-      2
-    )}%.`,
-  },
-  {
-    q: 'How do I calculate percent decrease?',
-    a: `To calculate a percent decrease, subtract the new value from the old value, divide by the old value, and multiply by 100. For example, if a price drops from 100 to 80: (100 − 80) ÷ 100 × 100 = 20%. Expressed as a signed percent change, this is ${formatPct(
-      ex100to80
-    )}. Notice that going from 100 to 80 is a 20% drop, even though going from 80 to 100 was a 25% gain.`,
-  },
-  {
-    q: 'How do I add 10% (or 15%, 20%) to a number?',
-    a: `To add a percentage to a number, convert the percentage into a decimal factor by adding 1. For a 10% increase, multiply by 1.10. For a 15% increase, multiply by 1.15. For a 20% increase, multiply by 1.20. For example, adding 15% to $100 equals $100 × 1.15 = $${formatNumber(
-      applyPct(100, 15)
-    )}. To decrease by 20%, multiply by (1 − 0.20) = 0.80.`,
   },
   {
     q: 'How do I find the original price before a percentage increase?',
@@ -106,26 +75,12 @@ const faqs = [
     )}. Subtracting 15% from $115 would give $97.75, which is incorrect.`,
   },
   {
-    q: 'How do I calculate percentage change in Excel or Google Sheets?',
-    a: `In Excel or Google Sheets, if the initial value is in cell A2 and the final value is in cell B2, enter the formula: =(B2-A2)/ABS(A2). Then format the cell as Percentage (Ctrl+Shift+%). Do NOT multiply by 100 inside the formula; Excel's percentage formatting automatically multiplies cell values by 100 and appends the % symbol.`,
-  },
-  {
-    q: 'Can a percentage increase be more than 100%?',
-    a: `Yes. A percentage increase exceeds 100% whenever the final value is more than double the original value. For example, if a metric increases from 50 to 125, the change is (125 − 50) ÷ 50 × 100 = +150% (meaning 2.5× the original baseline). Conversely, a standard percentage decrease cannot exceed 100% unless dealing with negative quantities, because a 100% decrease reduces any positive number to zero.`,
-  },
-  {
     q: 'What is the percent change when the starting value is zero?',
     a: `Percent change from zero is mathematically undefined. Because division by zero is impossible in arithmetic, you cannot compute a percentage increase from $0 to $50. In financial and business reports, this is stated as "undefined", "N/A", or reported simply as the absolute change (+50).`,
   },
   {
     q: "What's the difference between percent and percentage points?",
     a: `A percentage point (pp) measures the simple arithmetic difference between two percentages, whereas percent measures the relative change. If a mortgage interest rate moves from 4% to 5%, it increased by 1 percentage point (5 − 4 = 1 pp). However, the relative surge in your interest cost is ((5 − 4) ÷ 4) × 100 = +25%. Confusing the two is one of the most common statistical errors in media and finance.`,
-  },
-  {
-    q: 'What is 10% of 50, and 10 is 25% of what number?',
-    a: `10% of 50 equals ${formatNumber(
-      ex10PctOf50
-    )} (calculated as 0.10 × 50). To find what number 10 is 25% of, divide 10 by 0.25 (or 25 ÷ 100), which equals 40 (meaning 10 is 25% of 40).`,
   },
 ];
 
@@ -420,7 +375,7 @@ export default function PercentageChangePage() {
             what the starting amount was before the percentage was applied.
           </p>
           <p className={styles.p}>
-            <strong>The #1 Mistake:</strong> If an item costs $115 after a 15% markup, many people mistakenly calculate <code>$115 × 0.15 = $17.25</code>
+            <strong>The Most Common Mistake:</strong> If an item costs $115 after a 15% markup, many people mistakenly calculate <code>$115 × 0.15 = $17.25</code>
             and subtract that to guess $97.75. That is completely wrong because the 15% was originally calculated on the smaller, unknown baseline,
             not on the $115 total!
           </p>

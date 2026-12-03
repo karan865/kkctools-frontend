@@ -20,7 +20,7 @@ export const DEFAULT_OG_IMAGE_URL = `${SITE_URL}/opengraph-image.png`;
 
 export const OWNER_EMAIL = 'kkchub1@gmail.com';
 
-export const OWNER_NAME = 'KKC Tools Team';
+export const OWNER_NAME = 'Karan Kumar';
 
 // The real person who runs the site (supplied by the owner, 2026-11-15). Used on /about/ and in the
 // Organization `founder` schema. Do not add a background or credentials that the owner has not given.
@@ -30,6 +30,8 @@ export const FOUNDER = {
   qualification: 'Senior software engineer',
   email: OWNER_EMAIL,
   instagram: 'https://www.instagram.com/karankryadav3/',
+  // Real photo supplied by the owner on 2026-12-03 (cropped to remove an Instagram overlay icon).
+  photo: '/karan-kumar.webp',
 } as const;
 export const FOUNDER_ID = `${SITE_URL}/#founder`;
 

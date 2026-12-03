@@ -1,6 +1,6 @@
 # SEO Audit Report
 
-Run Date: 2026-11-25T08:34:48.587Z
+Run Date: 2026-12-03T08:42:37.125Z
 Status: PASSED ✅
 
 | Route | Title | Words | H1 | Status |
@@ -9,7 +9,7 @@ Status: PASSED ✅
 | `/404/` | Page Not Found – 404 | KKC Tools | 23 | Page Not Found | PASS |
 | `/404/` | Page Not Found – 404 | KKC Tools | 23 | Page Not Found | PASS |
 | `/ab-test-significance-calculator/` | A/B Test Significance Calculator – Stat  | 3356 | A/B Test Significance Calculat | PASS |
-| `/about/` | About KKC Tools – How Our Calculators Wo | 491 | About KKC Tools | PASS |
+| `/about/` | About KKC Tools – How Our Calculators Wo | 548 | About KKC Tools | PASS |
 | `/age-difference-calculator/` | Age Difference Calculator – Years, Month | 2431 | Age Difference Calculator: How | PASS |
 | `/airbnb-calculator/` | Airbnb Calculator – Short-Term Rental Pr | 3479 | Airbnb Profit Calculator: Shor | PASS |
 | `/asphalt-calculator/` | Asphalt Calculator: Tons, Cubic Yards &  | 2487 | Asphalt Calculator: How Many T | PASS |
@@ -50,8 +50,9 @@ Status: PASSED ✅
 | `/deck-cost-calculator/` | Deck Cost Calculator & Estimator – Wood  | 3778 | Deck Cost Calculator & Estimat | PASS |
 | `/deck-stain-calculator/` | Deck Stain Calculator – Gallons, Coverag | 2826 | Deck Stain Calculator | PASS |
 | `/disclaimer/` | Disclaimer – Estimates, Safety & Accurac | 549 | Disclaimer | PASS |
-| `/discount-calculator/` | Discount Calculator – Percent Off & Sale | 2433 | Discount Calculator: Percent O | PASS |
+| `/discount-calculator/` | Discount Calculator – Percent Off & Sale | 2051 | Discount Calculator: Percent O | PASS |
 | `/drywall-calculator/` | Drywall Calculator – Sheetrock Sheets, M | 2823 | Drywall Calculator: Sheets, Jo | PASS |
+| `/editorial-policy/` | Editorial & AI Policy – KKC Tools | KKC  | 0 | Editorial & AI Policy | PASS |
 | `/epoxy-resin-calculator/` | Epoxy Resin Calculator – How Much Resin  | 3423 | Epoxy Resin Calculator: How Mu | PASS |
 | `/epoxy-table-calculator/` | Epoxy Table Calculator – River Table Res | 3028 | Epoxy River Table Calculator:  | PASS |
 | `/equipment-loan-calculator/` | Equipment Loan Calculator – Business Loa | 2831 | Equipment Loan Calculator: Pay | PASS |
@@ -71,11 +72,11 @@ Status: PASSED ✅
 | `/heloc-calculator/` | HELOC Loan Calculator – Payment, Limit & | 3096 | HELOC Calculator: Borrowing Li | PASS |
 | `/hourly-to-salary-calculator/` | Hourly to Salary Calculator – Yearly Wag | 2708 | Hourly to Salary Calculator (Y | PASS |
 | `/how-long-will-my-money-last/` | How Long Will My Money Last? Retirement  | 3541 | How Long Will My Money Last Ca | PASS |
-| `/` | KKC Tools – Free Construction Calculator | 5100 | Free Construction Calculators  | PASS |
+| `/` | KKC Tools – Free Construction, Business  | 967 | Free Construction Calculators  | PASS |
 | `/investment-return-calculator/` | Investment Calculator – S&P 500, T-Bills | 3187 | Investment Return Calculator:  | PASS |
 | `/invoice-generator/` | Free Invoice Generator – Hourly & Freela | 2854 | Invoice Generator: Make an Hou | PASS |
 | `/iqr-calculator/` | IQR Calculator – Quartiles, Outliers & B | 2974 | IQR Calculator: Interquartile  | PASS |
-| `/keyword-density-checker/` | Keyword Density Checker – Count Words in | 2082 | Keyword Density Checker: How O | PASS |
+| `/keyword-density-checker/` | Keyword Density Checker – Count Words in | 2081 | Keyword Density Checker: How O | PASS |
 | `/labor-cost-calculator/` | Labor Cost Calculator – Burdened Hourly  | 3524 | Labor Cost Calculator: True Ho | PASS |
 | `/laminate-flooring-calculator/` | Laminate Flooring Calculator (Boxes & Co | 2813 | Laminate Flooring Calculator:  | PASS |
 | `/lawn-mowing-cost-calculator/` | Lawn Mowing Cost Calculator – Price per  | 2771 | Lawn Mowing Cost Calculator | PASS |
@@ -85,13 +86,13 @@ Status: PASSED ✅
 | `/metric-conversion-calculator/` | Metric Conversion Calculator – Length, W | 2026 | Metric Conversion Calculator:  | PASS |
 | `/net-worth-calculator/` | Net Worth Calculator – Calculate Your Ne | 2834 | Net Worth Calculator: Calculat | PASS |
 | `/numbers-to-words/` | Numbers to Words Converter – Amount in W | 2699 | Numbers to Words: Write Any Nu | PASS |
-| `/paint-cost-calculator/` | Paint Cost Calculator (Coverage & Price) | 2547 | Paint Cost Calculator: Gallons | PASS |
+| `/paint-cost-calculator/` | Paint Cost Calculator (Coverage & Price) | 2324 | Paint Cost Calculator: Gallons | PASS |
 | `/passphrase-generator/` | Passphrase Generator – Random Memorable  | 2131 | Passphrase Generator: Strong P | PASS |
 | `/password-generator/` | Password Generator – Strong Random Passw | 2406 | Password Generator: Create a S | PASS |
 | `/password-strength-checker/` | Password Strength Checker – Test Your Pa | 1979 | Password Strength Checker: How | PASS |
 | `/paver-base-calculator/` | Paver Base Calculator (Tons & Cubic Yard | 3097 | Paver Base Calculator: Tons &  | PASS |
 | `/paver-sand-calculator/` | Paver Sand Calculator (Bedding & Polymer | 2494 | Paver Sand Calculator: Bedding | PASS |
-| `/percentage-change-calculator/` | Percentage Change Calculator – Increase  | 3881 | Percentage Change Calculator:  | PASS |
+| `/percentage-change-calculator/` | Percentage Change Calculator – Increase  | 2840 | Percentage Change Calculator:  | PASS |
 | `/pipe-volume-calculator/` | Pipe & Tube Volume Calculator – Gallons  | 2552 | Pipe & Tube Volume Calculator | PASS |
 | `/present-value-calculator/` | Present Value Calculator – PV Formula, N | 3290 | Present Value Calculator: PV F | PASS |
 | `/privacy-policy/` | Privacy Policy – Transparent & Privacy F | 876 | Privacy Policy | PASS |
@@ -114,10 +115,10 @@ Status: PASSED ✅
 | `/sfm-to-rpm-calculator/` | SFM to RPM Calculator – Surface Feet per | 2302 | SFM to RPM Calculator: Surface | PASS |
 | `/shingle-calculator/` | Shingle Roof Calculator – Bundles, Squar | 2895 | Shingle Roof Calculator: Bundl | PASS |
 | `/simple-interest-calculator/` | Simple Interest Calculator – Accrued Int | 2449 | Simple Interest Calculator: In | PASS |
-| `/site-map/` | Site Map – Every KKC Tools Page | KKC To | 2081 | Site Map | PASS |
+| `/site-map/` | Site Map – Every KKC Tools Page | KKC To | 2084 | Site Map | PASS |
 | `/slope-calculator/` | Slope Calculator – Rise over Run, Percen | 2613 | Slope Calculator: Rise over Ru | PASS |
 | `/speeds-and-feeds-calculator/` | Speeds and Feeds Calculator – CNC RPM &  | 3188 | Speeds and Feeds Calculator: C | PASS |
-| `/square-footage-calculator/` | Square Footage Calculator – Sq Ft of Roo | 3405 | Square Footage Calculator (Sq  | PASS |
+| `/square-footage-calculator/` | Square Footage Calculator – Sq Ft of Roo | 3208 | Square Footage Calculator (Sq  | PASS |
 | `/standard-deviation-calculator/` | Standard Deviation Calculator – Variance | 2937 | Standard Deviation Calculator: | PASS |
 | `/steps-per-mm-calculator/` | Steps per mm Calculator – Stepper & E-st | 2648 | Steps per mm Calculator: Stepp | PASS |
 | `/stone-calculator/` | Gravel & Stone Calculator – Yards, Tons  | 3609 | Gravel Calculator: Stone, Rock | PASS |
@@ -127,10 +128,10 @@ Status: PASSED ✅
 | `/terms/` | Terms of Service – Simple & Fair Usage | | 559 | Terms of Service | PASS |
 | `/thread-pitch-diameter-calculator/` | Thread Pitch Diameter Calculator – UN &  | 2530 | Thread Pitch Diameter Calculat | PASS |
 | `/tile-calculator/` | Tile Calculator (Tile Sq Ft & Boxes) | K | 3397 | Tile Calculator: Square Feet,  | PASS |
-| `/tons-to-cubic-yards/` | Tons to Cubic Yards Converter by Materia | 1975 | Tons to Cubic Yards Converter | PASS |
+| `/tons-to-cubic-yards/` | Tons to Cubic Yards Converter by Materia | 1990 | Tons to Cubic Yards Converter | PASS |
 | `/tools/` | All Free Tools – Construction Calculator | 3411 | All Free Tools: Construction C | PASS |
 | `/twitter-character-counter/` | Twitter Character Counter – X & Instagra | 2474 | Twitter (X) Character Counter: | PASS |
-| `/unit-price-calculator/` | Unit Price Calculator – Price per Ounce, | 2706 | Unit Price Calculator: Compare | PASS |
+| `/unit-price-calculator/` | Unit Price Calculator – Price per Ounce, | 2343 | Unit Price Calculator: Compare | PASS |
 | `/uuid-generator/` | UUID Generator – Random UUID v4 & GUID O | 2895 | UUID Generator: Create Random  | PASS |
 | `/wire-gauge-calculator/` | Wire Gauge Calculator – Wire Size by Amp | 2580 | Wire Gauge Calculator: Wire Si | PASS |
 | `/word-counter/` | Word Counter – Free Online Word Count To | 2984 | Word Counter: Count Words, Cha | PASS |
