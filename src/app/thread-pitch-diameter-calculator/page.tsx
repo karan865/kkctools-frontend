@@ -26,10 +26,6 @@ export const metadata: Metadata = buildMetadata({
 
 const faqs = [
   {
-    q: 'What is the pitch diameter of a thread?',
-    a: 'The pitch diameter (effective diameter, d₂ for external or D₂ for internal) is the diameter of an imaginary coaxial cylinder that cuts through the thread flanks at the exact depth where the width of the thread ridge equals the width of the intervening thread groove.',
-  },
-  {
     q: 'How do you calculate pitch diameter (formula)?',
     a: 'For standard 60° V-threads (ISO Metric and Unified UN/UNC/UNF): Pitch Diameter = Major Diameter − [2 × (3/8) × H] = Major Diameter − (0.649519 × Pitch). For an M10 × 1.5 bolt: d₂ = 10 − (0.6495 × 1.5) = 9.026 mm.',
   },
@@ -42,28 +38,8 @@ const faqs = [
     a: 'Place three precision ground pins (wires) of known diameter W into the thread grooves—two wires on one side and one wire on the opposite side. Measure the outside distance M over the wires with a micrometer. For 60° threads, the basic pitch diameter is: d₂ = M − 3W + (0.86603 × Pitch).',
   },
   {
-    q: 'How is pitch diameter measured on Acme threads?',
-    a: 'On 29° Acme threads, pitch diameter is measured using the three-wire method or thread micrometers. The best wire size for 29° Acme is W = 0.51645 × Pitch, and measurement over wires M = d₂ + 4.99393W − 1.93336P.',
-  },
-  {
     q: 'What tap drill size do I need for a given % thread?',
     a: 'In metric units: Tap Drill Size (mm) = Nominal Tap Diameter − (0.01299 × Target % Thread × Pitch). For imperial threads: Tap Drill (in) = Nominal Tap Diameter − (0.01299 × Target % Thread ÷ TPI). A 75% thread is standard for general steel and aluminum.',
-  },
-  {
-    q: 'What do 6g/6H and 2A/2B mean?',
-    a: 'They designate manufacturing tolerance classes. In ISO metric: lowercase letters (e.g. 6g) denote external male bolts, while uppercase letters (e.g. 6H) denote internal female tapped nuts. In American Unified threads: 2A denotes standard commercial bolts, and 2B denotes mating nuts.',
-  },
-  {
-    q: 'Pitch vs TPI: how do I convert?',
-    a: 'To convert Threads Per Inch to metric pitch: Pitch (mm) = 25.4 ÷ TPI. To convert metric pitch to TPI: TPI = 25.4 ÷ Pitch (mm). For example, 20 TPI equals 25.4 ÷ 20 = 1.27 mm pitch.',
-  },
-  {
-    q: 'What is the blank diameter for rolled threads?',
-    a: 'Because thread rolling displaces rather than cuts metal, the raw unthreaded blank rod diameter must roughly equal the thread pitch diameter (d₂), rather than the finished major diameter. Consult thread roll die manufacturer charts for precise alloy tolerances.',
-  },
-  {
-    q: 'Thread pitch diameter vs gear pitch diameter',
-    a: 'On screw threads, pitch diameter is the cylinder where ridge and groove widths are equal. On spur gears or timing pulleys, pitch diameter is the theoretical diameter where two meshing gears roll together without slipping.',
   },
   {
     q: 'Why are my calculated values different from a chart?',

@@ -35,44 +35,16 @@ const faqs = [
     a: 'To calculate a ratio between two quantities, write them side by side separated by a colon (A : B) or as a fraction (A / B). To express it in simplest terms, divide both quantities by their greatest common divisor (GCD). For example, 12 and 18 share a GCD of 6, simplifying to 2 : 3.',
   },
   {
-    q: 'How do you simplify a ratio?',
-    a: 'Find the greatest common divisor (GCD) of all terms and divide each term by that number. If the ratio contains decimals or fractions, first multiply all terms by a common factor (such as 10 or the lowest common denominator) to convert them into whole numbers before dividing by their GCD.',
-  },
-  {
-    q: 'How do you solve a proportion for x?',
-    a: 'Set up the equality A / B = C / D and cross-multiply: A × D = B × C. If D is the unknown x, solve using x = (B × C) ÷ A. For example, in 2 : 3 = 10 : x, cross-multiplying gives 2x = 30, so x = 15.',
-  },
-  {
     q: 'What x-value makes two ratios equivalent?',
     a: 'Two ratios A:B and C:x are equivalent when their cross-products are equal: A × x = B × C. Dividing both sides by A yields the exact value of x that preserves the proportion. For instance, in 4:6 = 10:x, x = (6 × 10) ÷ 4 = 15.',
-  },
-  {
-    q: 'What are equivalent ratios?',
-    a: 'Equivalent ratios express the exact same proportional relationship even though their numbers differ. You produce equivalent ratios by multiplying or dividing each term by the same non-zero number. For example, multiplying 5:2 by 2, 3, and 4 yields 10:4, 15:6, and 20:8.',
-  },
-  {
-    q: 'What does a 1:2:1 ratio mean?',
-    a: 'A three-part ratio like 1:2:1 compares three distinct quantities. Together, they represent 1 + 2 + 1 = 4 total parts. Part 1 makes up 1/4 (25%), Part 2 makes up 2/4 (50%), and Part 3 makes up 1/4 (25%) of the total mixture.',
-  },
-  {
-    q: 'How do I split an amount in a ratio like 1:2:3?',
-    a: 'First, add all ratio parts together: 1 + 2 + 3 = 6 parts. Then divide your total quantity by 6 to find the value of one part. Finally, multiply each ratio number by that one-part value. For example, splitting 60 kg gives 10 kg, 20 kg, and 30 kg.',
   },
   {
     q: 'How do I turn a ratio into a percentage or a fraction?',
     a: 'There are two different ways: (1) Part-of-whole: divide each term by the sum of all terms. In a 3:4 ratio, total parts equal 7, so the shares are 3/7 (42.86%) and 4/7 (57.14%). (2) Part-to-part: compare the first term directly to the second term (3 ÷ 4 = 75%).',
   },
   {
-    q: 'Can a ratio have decimals or fractions?',
-    a: 'Yes. Ratios can be formed with any positive real numbers, including fractions like 1/2 : 3/4 or decimals like 1.5 : 2.5. To simplify them into standard whole-number integer ratios, multiply each term by the least common denominator or powers of 10.',
-  },
-  {
     q: 'Ratio vs proportion: what is the difference?',
     a: 'A ratio compares two or more numbers (such as 3 : 5). A proportion is an equation stating that two ratios are equal (such as 3 : 5 = 6 : 10). Ratios are individual relationships; proportions equate two relationships.',
-  },
-  {
-    q: 'How do map scales like 1:50,000 work?',
-    a: 'A representative fraction map scale like 1:50,000 means that 1 unit on the map equals 50,000 of the same units on the ground. For example, 1 cm on the map equals 50,000 cm (500 meters or 0.5 kilometers) in the real world.',
   },
 ];
 

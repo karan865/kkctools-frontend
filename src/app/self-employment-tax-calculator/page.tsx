@@ -35,44 +35,16 @@ const faqs = [
     a: 'Self-employment tax (SE tax) is calculated under Internal Revenue Code Section 1401 and 1402. First, calculate your net earnings from self-employment: Gross 1099 revenue minus allowable Schedule C business expenses and vehicle mileage. Second, multiply net profit by 92.35% (0.9235), which accounts for the deduction of half your SE tax. Third, apply the combined 15.3% tax rate: 12.4% for Social Security (capped at the annual wage base of $184,500 in 2026) plus 2.9% for Medicare (uncapped). If your net earnings exceed $200,000 ($250,000 for married couples filing jointly), an Additional Medicare tax of 0.9% applies to the excess.',
   },
   {
-    q: 'Why do I multiply my net earnings by 92.35%?',
-    a: 'Per IRS Schedule SE Line 4a and IRC § 1402(a)(12), you only pay self-employment tax on 92.35% of your net profit. This statutory multiplier exists to put self-employed individuals on equal tax footing with W-2 corporate employers, who deduct their 7.65% employer share of FICA payroll taxes as an ordinary business expense (100% − 7.65% = 92.35%).',
-  },
-  {
-    q: 'What is the deduction for half of self-employment tax?',
-    a: 'Under IRC § 164(f), self-employed taxpayers are allowed an "above-the-line" income tax deduction equal to exactly 50% of their total regular self-employment tax (the employer-equivalent portion). You claim this on Schedule 1 (Form 1040), Line 15. It lowers your Adjusted Gross Income (AGI) and reduces your federal income tax, regardless of whether you take the standard deduction or itemize deductions.',
-  },
-  {
-    q: 'What is the minimum net income threshold to owe self-employment tax?',
-    a: 'Under IRC § 1402(b)(2), you do not owe any self-employment tax if your net profit from self-employment is less than $400 for the tax year. However, if your net earnings reach $400.00 or more, you must file Schedule SE and pay self-employment tax on the entire amount.',
-  },
-  {
     q: 'How do W-2 wages affect my 1099 self-employment tax?',
     a: 'If you work a W-2 job and freelance on the side, your W-2 wages count toward the annual Social Security wage base ($184,500 for 2026) first. For example, if you earn $150,000 in W-2 salary, only $34,500 ($184,500 − $150,000) of your 1099 net earnings is subject to the 12.4% Social Security tax. Once your combined W-2 and 1099 income exceeds $184,500, you pay 0% Social Security tax on subsequent freelance profits, paying only the 2.9% Medicare tax.',
-  },
-  {
-    q: 'What are the official IRS estimated tax due dates for 2026?',
-    a: 'Estimated quarterly tax payments (Form 1040-ES) must be postmarked or submitted electronically via IRS Direct Pay or EFTPS by four statutory deadlines: Quarter 1 is due April 15, 2026; Quarter 2 is due June 15, 2026; Quarter 3 is due September 15, 2026; and Quarter 4 is due January 15, 2027.',
   },
   {
     q: 'What is the IRS safe harbor rule for quarterly estimated taxes?',
     a: 'To avoid underpayment penalties under IRC § 6654, the IRS requires you to prepay your taxes throughout the year. You meet the &ldquo;safe harbor&rdquo; standard if your total withholding and timely quarterly estimated payments equal at least: 1) 90% of the tax shown on your current year return; OR 2) 100% of the tax shown on your prior year 12-month return (increased to 110% if your prior year Adjusted Gross Income exceeded $150,000 for married couples or $75,000 for singles).',
   },
   {
-    q: 'How much should I set aside from each 1099 paycheck?',
-    a: 'There is no single right percentage: it depends on your profit, deductions, filing status and state. This calculator works it out for you from your own numbers (self-employment tax at 15.3% on 92.35% of net earnings, plus the income-tax rate you enter) and shows the share of your income to set aside.',
-  },
-  {
     q: 'What business expenses can I deduct to lower my 1099 tax?',
     a: 'Under IRC § 162, you can deduct all ordinary and necessary expenses incurred in carrying on your trade or business. Common deductions include business vehicle mileage at the standard IRS rate (72.5¢/mi for Jan–Jun 2026; 76.0¢/mi for Jul–Dec 2026), computer equipment, software subscriptions, office supplies, advertising, website hosting, client invoicing software, accounting fees, and the home office deduction.',
-  },
-  {
-    q: 'Can a retirement contribution reduce my self-employment tax?',
-    a: 'Contributions to a Traditional IRA, SEP-IRA, or Solo 401(k) reduce your taxable federal income and lower your federal income tax liability. However, retirement contributions do NOT reduce your net business profit on Schedule C and do NOT reduce your 15.3% self-employment tax. Ordinary business expenses are the only way to lower self-employment tax.',
-  },
-  {
-    q: 'What is the Additional Medicare Tax and when does it apply?',
-    a: 'The Affordable Care Act instituted an Additional Medicare Tax of 0.9% on earned income (wages and net self-employment earnings combined) that exceeds statutory statutory thresholds: $200,000 for single taxpayers, $250,000 for married taxpayers filing jointly, and $125,000 for married taxpayers filing separately. Unlike regular Medicare tax, there is no employer deduction for this 0.9% surtax.',
   },
   {
     q: 'Do I need to pay state estimated taxes as well?',

@@ -34,14 +34,6 @@ const faqs = [
     a: `Unlike W-2 employees who receive company-provided hardware and workspace, freelancers must fund 100% of their operational infrastructure. You should itemize: 1) Software subscriptions and digital tools (Adobe Creative Cloud, Figma, QuickBooks, project management); 2) Hardware depreciation (amortizing laptops, monitors, phones over 3 years); 3) Professional liability / Errors & Omissions insurance; 4) Coworking space or dedicated home office costs; 5) Professional services (CPA tax preparation, legal contracts); and 6) Marketing, web hosting, and client banking fees. In our standard model, baseline overhead averages $6,000 annually ($500/month).`,
   },
   {
-    q: 'How many billable hours should I assume per year?',
-    a: `A typical full-time year contains 2,080 calendar hours (52 weeks × 40 hours). However, no solo freelancer bills 40 hours every week. First, deduct 35 days (280 hours) for holidays, vacation, sick leave, and skills training, leaving 1,800 working hours. Second, apply a realistic billable percentage, because part of your working time goes to unbillable work (invoicing, sales proposals, marketing, client emails, bookkeeping). At 70% billability across 225 working days, you have exactly 1,260 billable hours per year (approximately 24 to 28 billable hours per active week).`,
-  },
-  {
-    q: 'How much should I set aside for taxes as a freelancer?',
-    a: `As an independent contractor or sole proprietor in the United States, you are responsible for both ordinary federal/state income tax and the 15.3% Self-Employment Tax (SECA), which covers both employee and employer halves of Social Security (12.4%) and Medicare (2.9%). Because self-employment tax is computed on 92.35% of your net business profit and half of it is deductible above-the-line on IRS Form 1040, your total tax rate depends on your income, deductions and state, so use your own effective rate in the calculator (last year’s return is a good starting point). Always pay quarterly estimated taxes (Form 1040-ES) to avoid IRS underpayment penalties.`,
-  },
-  {
     q: 'Should I charge hourly, per project, or a monthly retainer?',
     a: `Each pricing model serves distinct client engagements: 1) Hourly pricing ($80–$150/hr) is best for consulting, maintenance, ongoing troubleshooting, or open-ended projects where scope is unpredictable; 2) Project / Fixed-fee pricing (estimated hours × hourly rate + 15% revision buffer + fixed expenses) is ideal for discrete deliverables (websites, brand identities, audit reports) where clients demand budget certainty; 3) Monthly retainers (weekly billable hours × hourly rate × 4.33 weeks) are optimal for dedicated strategic retainers, ongoing SEO, or content retainers providing recurring baseline cash flow.`,
   },
@@ -50,24 +42,8 @@ const faqs = [
     a: `To convert an hourly rate to a daily rate, multiply your recommended hourly rate by the number of hours in a standard billable day (typically 7 to 8 hours). For example, at a recommended rate of $99.33/hr, a full 8-hour day rate is $99.33 × 8 = $794.66 (commonly rounded to $795.00 or $800.00/day). Day rates simplify billing for workshops, full-day on-site consulting, or intensive creative sprints.`,
   },
   {
-    q: 'How much do copywriters charge?',
-    a: `Copywriting fees vary based on scope, technical complexity, and distribution impact rather than generic industry averages. A practical method: take your hourly rate from this calculator, estimate the hours a piece really takes (research, drafting, revisions, calls) and quote hours × rate plus a revision buffer. Per-word pricing is also common, and you can convert it to an hourly equivalent to check it covers your costs. We don’t print market rates we can’t cite.`,
-  },
-  {
-    q: 'Why is SEO consulting expensive?',
-    a: `SEO work combines several skills (technical site work, analytics, keyword research and content strategy), takes months to show results, and usually needs paid software subscriptions. Those hours and tool costs go into the rate, which is exactly what this calculator adds up. Clients invest in SEO because achieving page-one organic rankings delivers compound commercial enterprise value over months and years.`,
-  },
-  {
     q: 'How does a freelance hourly rate compare to a corporate employee salary?',
     a: `A freelance hourly rate is typically 2.0× to 2.5× higher than a simple corporate salary divided by 2,080 hours. A full-time employee earning $70,000 per year makes $33.65/hour on paper. However, their employer also pays: 1) 7.65% matching payroll taxes (FICA); 2) 15 to 25 days of paid time off; 3) $5,000 to $9,000 in subsidized group health insurance; 4) 401(k) matching; and 5) Office space and equipment. When a freelancer provides all of these benefits independently and accounts for 30% unbillable administrative time, an equivalent target hourly rate is $85 to $100/hr.`,
-  },
-  {
-    q: 'Should I add VAT or sales tax to my freelance rate?',
-    a: `In the UK, European Union, Australia, and Canada, freelance service rates are typically quoted net of VAT/GST (e.g., £750/day + VAT). Once your annual taxable turnover exceeds statutory registration thresholds (e.g., £90,000 in the UK, A$75,000 in Australia), you are legally required to register for VAT/GST, charge it on invoices, and remit it to the tax authorities. In the United States, pure professional and creative services are exempt from sales tax in most states, though several jurisdictions (e.g., New Mexico, Hawaii, South Dakota) tax broad services. Check with your accountant.`,
-  },
-  {
-    q: 'How often should I raise my freelance rates?',
-    a: `You should review and adjust your freelance rates at least once per calendar year or whenever you achieve consistent full booking capacity. When your schedule is booked 85%+ for three consecutive months and you are turning down project inquiries, your market demand justifies a 10% to 20% rate increase. Existing retainer clients should be given 30 to 60 days of written advance notice, while all new incoming leads should immediately be quoted at your updated rate card.`,
   },
 ];
 

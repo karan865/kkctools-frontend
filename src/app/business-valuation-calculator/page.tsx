@@ -26,18 +26,6 @@ export const metadata: Metadata = buildMetadata({
 
 const faqs = [
   {
-    q: "What is SDE and what does SDE mean?",
-    a: "SDE stands for Seller's Discretionary Earnings. It measures the total financial benefit a single full-time owner-operator derives from a small business over a twelve-month period. Business brokerage listing sites (such as BizBuySell) frequently refer to SDE simply as 'Cash Flow'. SDE is calculated by taking pre-tax net profit from your income statement and adding back the owner's salary, personal health and auto perks, discretionary personal expenses, one-time extraordinary costs, depreciation, and interest expenses.",
-  },
-  {
-    q: "How do I calculate SDE?",
-    a: "To calculate SDE, begin with your company's pre-tax net income and systematically apply legitimate add-backs: SDE = Net Profit + Owner Salary & Draws + Owner Health & Retirement Perks + Personal/Discretionary Expenses + One-Time Extraordinary Costs + Depreciation & Amortization + Interest Expense. For example, a business with $120,000 in net profit, $80,000 in owner salary, $10,000 in personal health benefits, $5,000 in discretionary vehicle expenses, $8,000 in moving costs, $12,000 in depreciation, and $6,000 in interest generates exactly $241,000 in annual SDE.",
-  },
-  {
-    q: "What is the difference between SDE and EBITDA?",
-    a: "The core difference lies in how owner management is accounted for. SDE assumes the buyer will personally run the business as an active owner-operator; therefore, all owner compensation is added back into earnings. EBITDA (Earnings Before Interest, Taxes, Depreciation, and Amortization) assumes the business is managed by a hired executive team. Adjusted EBITDA equals SDE minus the market-rate salary required to hire a replacement general manager. In general, businesses generating under $1M in earnings are valued on SDE, while companies above $1M to $2M EBITDA are valued on EBITDA.",
-  },
-  {
     q: "How do you determine the value of a small business?",
     a: "Small business valuation typically follows the Market Approach using an earnings multiple: Enterprise Value = Earnings Base (SDE or Adjusted EBITDA) × Industry Valuation Multiple. The multiple reflects the risk profile, transferability, customer concentration, and historical growth rate of the enterprise. The resulting enterprise value is then converted into net owner equity proceeds by deducting outstanding corporate debt, adding retained cash, and reconciling working capital against normal peg requirements.",
   },
@@ -52,22 +40,6 @@ const faqs = [
   {
     q: "What factors increase a business's valuation multiple?",
     a: "Multiples expand toward the high end of the range when a business demonstrates: 1) Low owner dependence (the company operates smoothly when the founder takes a 3-week vacation); 2) High recurring contracted revenue (subscription models or annual service contracts); 3) Low customer concentration (no single client represents more than 10%–15% of annual revenue); 4) Verifiable, audited financial statements; 5) A capable middle management team; and 6) Documented standard operating procedures (SOPs).",
-  },
-  {
-    q: "What add-backs do buyers accept and question?",
-    a: "Institutional buyers and SBA lenders readily accept standard add-backs backed by documentation: the primary owner's W-2 wage, one owner's group health insurance, interest expenses, and tax depreciation. Conversely, buyers routinely question or reject aggressive add-backs such as personal travel, family cell phone plans, undocumented cash disbursements, above-market rent paid to an affiliated property entity, or 'future growth potential' adjustments.",
-  },
-  {
-    q: "What is my company worth if it isn't profitable?",
-    a: "When a business generates negative or break-even earnings, an income-based multiple cannot be applied. Instead, the business is appraised using the Asset-Based Approach (Net Asset Value): NAV = Fair Market Value of Tangible Assets (Equipment, Machinery, Inventory, Collectible AR, Cash) − Total Outstanding Liabilities. This establishes the liquidation floor value below which the owner should not sell.",
-  },
-  {
-    q: "What is the difference between enterprise value and equity value?",
-    a: "Enterprise Value (EV) measures the total operational value of the core business enterprise, free of cash and debt (the asset purchase price). Equity Value represents the actual net cash proceeds the owner receives after settling all balance sheet obligations: Equity Value = Enterprise Value − Debt to be Repaid at Close + Cash Kept by Seller ± Working Capital Adjustment vs Peg.",
-  },
-  {
-    q: "What do P/EBITDA and EV/EBIT mean?",
-    a: "P/EBITDA is Price-to-EBITDA, measuring market equity valuation divided by annual EBITDA. EV/EBIT is Enterprise Value divided by Earnings Before Interest and Taxes (operating profit). While SDE multiples are standard for owner-operator small businesses, EV/EBIT and EV/EBITDA are universal institutional metrics used in mid-market private equity and public stock market equity analysis.",
   },
   {
     q: "Do I need a professional business valuation?",

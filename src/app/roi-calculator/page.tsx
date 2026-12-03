@@ -35,10 +35,6 @@ const FAQ_ITEMS = [
     a: 'Return on Investment (ROI) is calculated as Net Profit divided by Initial Cost: ROI (%) = [(Final Value + Income − Expenses − Initial Cost) ÷ Initial Cost] × 100. For instance, investing $10,000 and returning $15,000 generates a 50% ROI.',
   },
   {
-    q: 'What does ROI mean?',
-    a: 'ROI (Return on Investment) is a performance metric used to evaluate the efficiency and profitability of an investment relative to its cost. It expresses net capital gain or loss as a percentage of the original capital expended.',
-  },
-  {
     q: 'What is annualized ROI, and why does it matter?',
     a: 'Annualized ROI translates cumulative multi-year returns into an equivalent compound annual rate: Annualized ROI = [(1 + Total ROI)^(1 ÷ Years)] − 1. It enables direct, fair comparisons between assets held for differing time horizons.',
   },
@@ -49,22 +45,6 @@ const FAQ_ITEMS = [
   {
     q: 'What is considered a positive or acceptable ROI?',
     a: 'Mathematically, any positive ROI (> 0%) means the investment returned more than its cost. In financial planning, an acceptable return is evaluated against an investor’s opportunity cost or benchmark hurdle rate—such as the risk-free rate on government bonds or broad market equity indices—adjusted for inflation and risk tolerance.',
-  },
-  {
-    q: 'How do I calculate marketing ROI?',
-    a: 'True marketing ROI accounts for gross product margin: Marketing ROI = [(Attributed Revenue × Gross Margin % − Ad Spend) ÷ Ad Spend] × 100. Comparing revenue directly to ad spend yields ROAS (Return on Ad Spend), which overstates profitability if product costs are ignored.',
-  },
-  {
-    q: 'How do I compare investments held for different lengths of time?',
-    a: 'To compare investments held for different lengths of time, compare their annualized ROI. For example, a 50% cumulative return achieved over 3 years equals 14.47% per year, which significantly outperforms a 60% cumulative return achieved over 5 years (9.86% per year).',
-  },
-  {
-    q: 'Can ROI be negative?',
-    a: 'Yes. If the final value plus distributions is less than the initial investment, the net gain is negative, producing a negative ROI. For example, losing $2,000 on a $10,000 investment equals a −20% ROI.',
-  },
-  {
-    q: 'What does simple ROI leave out?',
-    a: 'Simple ROI does not account for the time value of money, the timing of intermediate cash distributions, reinvestment risk, volatility, or inflation. For complex multi-period cash flows, use Net Present Value (NPV) or Internal Rate of Return (IRR).',
   },
   {
     q: 'How do I calculate ROI on capital equipment or software?',

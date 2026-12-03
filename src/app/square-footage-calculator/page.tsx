@@ -190,34 +190,6 @@ export default function SquareFootageCalculatorPage() {
             </ol>
           </section>
 
-          {/* Section 3: What Is Square Footage and Why Does It Matter? */}
-          <section className={styles.section}>
-            <h2 className={styles.sectionHeading}>What Is Square Footage and Why Does It Matter?</h2>
-            <p className={styles.paragraph}>
-              Square footage (commonly abbreviated as sq ft, sq. ft., or ft²) is the standard imperial unit of two-dimensional surface area used throughout the United States, Canada, and parts of the United Kingdom. One square foot represents the surface area contained within a square whose four sides each measure one linear foot (12 inches or 0.3048 meters). If you are working with lumber, trim runs, or board lengths instead of flat areas, use our <Link href="/linear-foot-calculator/">Linear Foot Calculator</Link>.
-            </p>
-            <p className={styles.paragraph}>
-              Accurate square footage calculations form the bedrock of residential real estate, home renovations, and construction budgeting:
-            </p>
-            <ul className={styles.unorderedList}>
-              <li className={styles.listItem}>
-                <strong>Real Estate Valuations:</strong> Residential homes are valued and appraised primarily on price per square foot. Overestimating or underestimating square footage can skew home appraisals, property taxes, and mortgage underwriting by tens of thousands of dollars.
-              </li>
-              <li className={styles.listItem}>
-                <strong>Flooring &amp; Tile Installation:</strong> Hardwood planks, luxury vinyl plank (LVP), <Link href="/tile-calculator/">ceramic tile</Link>, <Link href="/carpet-cost-calculator/">broadloom carpet</Link>, and <Link href="/laminate-flooring-calculator/">laminate flooring</Link> are sold strictly by the square foot or square yard. Accurate measurements prevent under-ordering (which halts jobs and risks mismatched manufacturing dye lots) and costly over-purchasing.
-              </li>
-              <li className={styles.listItem}>
-                <strong>Painting &amp; Drywall:</strong> Interior wall square footage directly governs how many gallons of paint, primer, and drywall boards you must purchase. See our <Link href="/paint-cost-calculator/">Paint Cost Calculator</Link> and <Link href="/drywall-calculator/">Drywall Calculator</Link> for itemized material takeoffs.
-              </li>
-              <li className={styles.listItem}>
-                <strong>Depth &amp; Concrete Volume:</strong> When pouring concrete slabs or spreading bulk aggregate across an area, pair your square footage with material thickness using our <Link href="/cubic-feet-to-square-feet/">Cubic Feet to Square Feet Converter</Link> or <Link href="/cubic-yard-calculator/">Cubic Yard Calculator</Link>.
-              </li>
-              <li className={styles.listItem}>
-                <strong>HVAC Sizing:</strong> Heating and air conditioning equipment tonnage and BTU capacities are engineered based directly on room square footage, ceiling heights, and exterior wall exposure.
-              </li>
-            </ul>
-          </section>
-
           {/* Section 4: How to Calculate Square Feet of Any Space: Formulas by Shape */}
           <section className={styles.section}>
             <h2 className={styles.sectionHeading}>How to Calculate Square Feet of Any Space: Formulas by Shape</h2>

@@ -25,47 +25,27 @@ export const metadata: Metadata = buildMetadata({
 
 export default function BooleanAlgebraCalculatorPage() {
   const faqs = [
-    {
-      q: 'How do you simplify a boolean expression?',
-      a: 'Boolean expressions can be simplified using classical boolean theorems (such as De Morgan’s laws, distributive laws, and absorption rules) or algorithmic approaches like the Quine-McCluskey method and Karnaugh maps (K-maps). These identify redundant literal terms and group adjacent minterms to produce the minimal Sum of Products (SOP).',
-    },
-    {
+  {
       q: 'What are De Morgan’s laws?',
       a: 'De Morgan’s laws state that the negation of a conjunction is the disjunction of the negations: NOT (A AND B) ≡ (NOT A) OR (NOT B), and the negation of a disjunction is the conjunction of the negations: NOT (A OR B) ≡ (NOT A) AND (NOT B).',
     },
-    {
+  {
       q: 'What are SOP (DNF) and POS (CNF) forms?',
       a: 'SOP (Sum of Products, or Disjunctive Normal Form) is an OR expression composed of AND terms (e.g. (A AND B) OR (C AND D)). POS (Product of Sums, or Conjunctive Normal Form) is an AND expression composed of OR clauses (e.g. (A OR B) AND (C OR D)).',
     },
-    {
-      q: 'How do I make a truth table?',
-      a: 'A truth table tabulates all possible boolean values (0 and 1) for n variables, yielding 2ⁿ distinct input combinations. For each row, substitute the input values into the logic expression to determine whether the output evaluates to True (1) or False (0).',
-    },
-    {
-      q: 'How do I prove two expressions are equivalent?',
-      a: 'Two boolean expressions are logically equivalent if and only if they produce identical output values across all 2ⁿ rows of their combined truth table. If any input state produces differing outputs, that row serves as a counterexample disproving equivalence.',
-    },
-    {
+  {
       q: 'What is a Karnaugh map (K-map)?',
       a: 'A Karnaugh map is a visual two-dimensional grid of minterms organized according to Gray code ordering (where adjacent cells differ by exactly one binary digit). Grouping adjacent 1s in powers of two (1, 2, 4, 8, 16) allows immediate visual reduction of boolean expressions.',
     },
-    {
+  {
       q: 'What is the order of operations in boolean algebra?',
       a: 'In formal digital logic and boolean algebra, the standard operator precedence from highest to lowest is: Parentheses (), Unary NOT (¬, !), Conjunction AND (&, ·), Exclusive OR XOR (⊕, ^), Disjunction OR (+, |), Implication (→), and Biconditional Equivalence (↔).',
     },
-    {
+  {
       q: 'How do you add and subtract binary numbers?',
       a: 'Binary addition follows base-2 arithmetic rules: 0+0=0, 0+1=1, 1+0=1, and 1+1=10 (0 with a carry bit of 1 to the next column). For subtraction, the standard computing architecture converts the subtrahend into its two’s complement representation and adds it to the minuend.',
     },
-    {
-      q: 'What is two’s complement?',
-      a: 'Two’s complement is the mathematical standard used by microprocessors to represent signed integers in binary. To form the two’s complement of a negative number in an N-bit system, invert all bits (one’s complement) and add 1. For example, in an 8-bit byte, −5 is represented as 11111011.',
-    },
-    {
-      q: 'How do bitwise AND, OR and XOR work?',
-      a: 'Bitwise operators execute boolean logic independently across corresponding bit positions of two binary words. Bitwise AND outputs 1 only when both bits are 1. Bitwise OR outputs 1 when at least one bit is 1. Bitwise XOR outputs 1 when the bits differ.',
-    },
-  ];
+];
 
   return (
     <main className={`${styles.main} ${toolDisplayFont.variable} ${typo.scope}`}>

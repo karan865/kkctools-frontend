@@ -33,18 +33,6 @@ const FAQ_ITEMS = [
     a: '16 out of 20 is exactly 80.0%. On the example US 10-point scale (A 90+, B 80+, C 70+, D 60+), 80.0% is a B (B− on the example plus/minus scale), and you need 2 more points (18/20) for an A. Your school’s scale may differ, so you can enter your own cutoffs.',
   },
   {
-    q: 'What is 4/5 as a percent?',
-    a: '4/5 is equal to 80%. When you divide 4 by 5 you get 0.80, which represents 80 out of 100 parts.',
-  },
-  {
-    q: 'What is 1/3 as a percent, and why does it repeat?',
-    a: '1/3 is equal to 33.3̅% (approximately 33.33%). It repeats indefinitely because 3 is not a prime factor of 10 (the base of our decimal system, which only factors into 2 and 5). Any fraction whose reduced denominator has prime factors other than 2 or 5 creates a non-terminating, repeating decimal.',
-  },
-  {
-    q: 'What is the "X is what percent of Y" formula?',
-    a: 'The formula is: Percentage = (X ÷ Y) × 100. For example, to find what percentage 12 is of 80: (12 ÷ 80) × 100 = 0.15 × 100 = 15%.',
-  },
-  {
     q: 'How do you find the percentage of a number?',
     a: 'To calculate P% of X, convert the percentage into a decimal by dividing by 100, then multiply by the base number: Result = (P ÷ 100) × X. For instance, 15% of 80 is 0.15 × 80 = 12.',
   },
@@ -53,24 +41,8 @@ const FAQ_ITEMS = [
     a: 'To subtract P% from a number X, calculate X × (1 − P ÷ 100). For example, subtracting 15% from 80 gives 80 × (1 − 0.15) = 80 × 0.85 = 68. Conversely, adding 15% gives 80 × 1.15 = 92.',
   },
   {
-    q: 'How do I convert a mixed number like 1 1/4 to a percent?',
-    a: 'First convert the mixed number into an improper fraction or decimal: 1 1/4 = 1 + 1/4 = 1.25. Then multiply by 100%: 1.25 × 100% = 125%. Any mixed number with a whole number greater than or equal to 1 will produce a percentage greater than or equal to 100%.',
-  },
-  {
-    q: 'Can a percentage be greater than 100%?',
-    a: 'Yes. A percentage greater than 100% simply means the part is larger than the base reference whole. For example, 5/4 = 125%, 3/2 = 150%, and 8/3 = 266.6̅%.',
-  },
-  {
-    q: 'What letter grade corresponds to my percentage?',
-    a: 'Grading policies vary by institution, country, and course syllabus. There is no single standard. This calculator offers an example US 10-point scale (A 90% and above, B 80% up to 90%, C 70% up to 80%, D 60% up to 70%, F below 60%), an example plus/minus scale, and a “My own cutoffs” option so you can match your syllabus.',
-  },
-  {
     q: 'How do I convert a percentage back into a simplified fraction?',
     a: 'Place the percentage number over 100, then divide both numerator and denominator by their greatest common divisor (GCD). For example, 37.5% = 37.5/100 = 375/1000. Dividing both by 125 yields 3/8.',
-  },
-  {
-    q: 'How do I find the whole number when given a part and a percentage?',
-    a: 'To find the base whole when X represents P% of it, divide the part by the decimal percentage: Whole = X ÷ (P ÷ 100). For example, if 12 is 15% of a total, the total is 12 ÷ 0.15 = 80.',
   },
 ];
 

@@ -81,24 +81,8 @@ const faqs = [
     a: `Measure in inches and multiply length × width × height. A 12 × 10 × 8 in box is ${f(box)} cubic inches. If you measured in feet or centimetres, convert to inches first (or pick the unit in the calculator), because multiplying mixed units gives a meaningless number.`,
   },
   {
-    q: 'How do I calculate engine displacement?',
-    a: `Displacement = π/4 × bore² × stroke × number of cylinders, with bore and stroke in inches for cubic inches (π/4 ≈ 0.7854). A V8 with a 4.000 in bore and 3.480 in stroke: 0.7854 × 4² × 3.48 × 8 = ${f(sbc.ci, 1)} ci, or ${f(sbc.litres, 2)} litres.`,
-  },
-  {
     q: 'How many cc are in a cubic inch?',
     a: `Exactly ${CC_PER_IN3} cc (cubic centimetres), because an inch is defined as exactly 2.54 cm and 2.54³ = ${CC_PER_IN3}. Going the other way, one litre (1,000 cc) is ${f(litreIn3, 3)} cubic inches.`,
-  },
-  {
-    q: 'How many litres is a 350?',
-    a: `${f(fromCubicInches(350).litres, 2)} litres, usually rounded to 5.7 L. Likewise a 302 is ${f(fromCubicInches(302).litres, 2)} L (sold as a “5.0”), a 454 is ${f(fromCubicInches(454).litres, 2)} L and a 427 is ${f(fromCubicInches(427).litres, 2)} L.`,
-  },
-  {
-    q: 'How much displacement does boring .030 over add?',
-    a: `On a 350 small-block (4.000 × 3.480 in), a .030 in overbore adds about ${f(mods[1].w.addedCi, 1)} cubic inches, to ${f(mods[1].w.after.ci, 1)} ci. A .060 in overbore adds about ${f(mods[3].w.addedCi, 1)} ci. Bore size counts twice in the formula (it is squared), so small overbores add a little more than you might expect.`,
-  },
-  {
-    q: 'What is a 383 stroker?',
-    a: `A 350 small-block bored .030 in over (4.030 in) and fitted with a longer 3.750 in stroke crankshaft. That works out to ${f(stroker.after.ci, 1)} ci — ${f(stroker.addedCi, 1)} ci (${f(stroker.pct, 1)}%) more than the stock 350. Any engine with a longer-than-stock stroke is called a stroker.`,
   },
   {
     q: 'How many cubic inches are in a cubic foot, a gallon or a litre?',
@@ -111,10 +95,6 @@ const faqs = [
   {
     q: 'What is the difference between square inches and cubic inches?',
     a: 'Square inches (in²) measure a flat area — length × width. Cubic inches (in³) measure a volume — length × width × height. A 10 × 10 in tile is 100 in²; a 10 × 10 × 10 in box is 1,000 in³.',
-  },
-  {
-    q: 'Is engine displacement the same as engine size?',
-    a: `Yes — “engine size” almost always means displacement, the total volume all the pistons sweep. Advertised sizes are rounded: the 392 HEMI’s published bore and stroke (4.09 × 3.72 in) work out to ${f(hemi.ci, 1)} ci, or ${f(hemi.litres, 2)} L, sold as a 6.4.`,
   },
 ];
 

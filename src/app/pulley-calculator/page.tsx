@@ -26,20 +26,8 @@ export const metadata: Metadata = buildMetadata({
 
 const faqs = [
   {
-    q: 'How do I calculate pulley ratio?',
-    a: 'Pulley ratio is determined by dividing the driven pulley pitch diameter by the driver pulley pitch diameter: Ratio = D_driven ÷ D_driver. For example, a 4-inch driven pulley powered by a 2-inch driver pulley produces a 2:1 speed reduction (doubling output torque while halving shaft RPM).',
-  },
-  {
-    q: 'How do I find the driven pulley speed (RPM)?',
-    a: 'Driven shaft speed is calculated by multiplying driver RPM by the driver diameter and dividing by the driven diameter: Driven RPM = (Driver RPM × Driver Diameter) ÷ Driven Diameter. Multiply by (1 − Slip%) if using non-positive V-belts or flat belts.',
-  },
-  {
     q: 'What pulley size do I need for a target RPM?',
     a: 'To achieve a specific output RPM on your machine shaft, solve for driven diameter: Driven Diameter = (Driver RPM × Driver Diameter) ÷ Target RPM. If sizing the motor pulley instead: Driver Diameter = (Driven RPM × Driven Diameter) ÷ Motor RPM.',
-  },
-  {
-    q: 'How do I calculate belt speed?',
-    a: 'Belt linear velocity is dictated purely by the driver pulley diameter and its rotational speed: Belt Speed (ft/min) = (π × Driver Diameter in inches × Driver RPM) ÷ 12. Because the belt forms a closed continuous loop, its linear speed is identical across both pulleys.',
   },
   {
     q: 'How do I calculate belt length for two pulleys?',
@@ -50,24 +38,8 @@ const faqs = [
     a: 'Yes. Increasing the driven pulley diameter reduces output rotational speed while proportionally multiplying mechanical torque (Torque_output = Torque_motor × Ratio × Efficiency). Conversely, increasing the driver pulley creates an overdrive that increases speed at the expense of torque.',
   },
   {
-    q: 'What centre distance do I need for my belt?',
-    a: 'If you already own a stock belt of length L, the required shaft centre distance C is solved using the quadratic relation C = [K + √(K² − 2Δ²)] ÷ 4, where K = L − [π × (D1 + D2) ÷ 2] and Δ = |D2 − D1|.',
-  },
-  {
-    q: 'Should I use outside or pitch diameter?',
-    a: 'Always use pitch diameter (PD) for accurate speed and ratio calculations. The pitch line is the neutral axis of the belt cords where tension is transmitted without stretching or compressing. For V-belts, pitch diameter is slightly smaller than outside rim diameter (OD).',
-  },
-  {
     q: 'How do I calculate a two-stage (compound) pulley drive?',
     a: 'Multiply the individual stage ratios together: Total Ratio = (D2a ÷ D1a) × (D2b ÷ D1b). The final output shaft RPM equals Motor RPM ÷ Total Ratio. Compound drives achieve massive 10:1 to 50:1 reductions in compact machine footprints.',
-  },
-  {
-    q: 'How do I convert wheel RPM to mph?',
-    a: 'Vehicle linear speed in miles per hour is calculated from tire diameter and axle rotation: Speed (mph) = (Axle RPM × π × Wheel Diameter in inches × 60) ÷ 63,360. A 26-inch bicycle wheel spinning at 200 RPM travels at 15.47 mph (24.90 km/h).',
-  },
-  {
-    q: 'How much does belt slip reduce speed?',
-    a: 'Toothed timing belts don’t slip. V-belts and flat belts can creep a little under load, which makes the driven pulley turn slightly slower than the ratio says. How much depends on the belt, tension and load, so enter your own slip percentage (or measure the driven RPM with a tachometer and compare).',
   },
   {
     q: 'How do I slow down a drill press, lathe or router spindle with pulleys?',

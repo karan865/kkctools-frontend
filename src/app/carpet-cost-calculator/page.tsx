@@ -44,40 +44,12 @@ const faqs = [
     a: `Carpeting a standard 12×12 bedroom (144 net square feet) typically costs between $650 and $1,350 installed, with an average midpoint around $950 for mid-grade nylon. Because carpet is sold in 12-foot-wide rolls, a 12×12 room requires roughly 150 square feet of purchased broadloom to account for 6 inches of perimeter cut-and-tuck allowance.`,
   },
   {
-    q: 'How much does it cost to carpet stairs?',
-    a: `Carpeting a standard flight of 13 stairs typically costs $250 to $650, or roughly $15 to $45 per step for carpet, padding, and labour combined. Simple waterfall installation (where carpet cascades over treads and risers) costs about $5 to $12 per step in labour, while tailored box / cap-and-band stairs cost $10 to $25 per step due to hand wrapping around spindles.`,
-  },
-  {
-    q: 'How much carpet do I need for my room, and why do I need extra?',
-    a: `You will almost always purchase 10% to 20% more square footage than your room's actual net floor area. Broadloom carpet comes in fixed roll widths (most commonly 12 feet, occasionally 13'6" or 15'). If your room is 14×16 feet, installers must cut two separate 12-foot strips and seam them together, paying for the unused roll remnants. Extra allowance is also required for trimming and pattern matching.`,
-  },
-  {
-    q: 'What is the difference between price per square yard and per square foot?',
-    a: `One square yard equals exactly 9 square feet (3 ft × 3 ft). Carpet retailers and commercial suppliers frequently quote prices per square yard, while residential installers and big-box stores quote per square foot. To convert, multiply a square foot price by 9 to get the square yard rate, or divide a square yard price by 9 (for example, $4.00/sq ft equals $36.00/sq yd).`,
-  },
-  {
     q: 'How much does carpet padding cost, and which pad should I choose?',
     a: `Carpet padding costs between $0.60 and $1.50 per square foot ($5.40 to $13.50 per square yard). For residential homes, an 8-pound density rebond foam cushion with a thickness of 7/16-inch is recommended by major manufacturers (such as Shaw and Mohawk). Going thicker than 1/2-inch or using soft 4-pound foam can void manufacturer wear warranties and cause carpet wrinkling.`,
   },
   {
-    q: 'Is Berber carpet cheaper than plush carpet?',
-    a: `Yes, Berber loop carpet is often 15% to 30% less expensive than plush or textured cut pile. Entry-level olefin (polypropylene) Berber costs around $1.50 to $3.00 per square foot for material, making it one of the most economical floor coverings. However, premium wool Berber is significantly more expensive, running $6.00 to $18.00+ per square foot.`,
-  },
-  {
-    q: 'How much do carpet removal and disposal cost?',
-    a: `Professional tear-out and removal costs $0.25 to $0.60 per square foot, and landfill disposal or dumpster haul-away adds another $0.15 to $0.40 per square foot. For a typical 500 sq ft project, expect removal and disposal to add $200 to $500 to your contractor invoice. DIY removal with a utility knife and pry bar is one of the easiest ways to save money on a flooring project.`,
-  },
-  {
     q: 'How much does carpet tile installation cost?',
     a: `Modular carpet tiles cost $2.00 to $5.00 per square foot for materials and $1.00 to $2.00 per square foot for installation labour. Unlike broadloom carpet rolls, carpet tiles produce only about 5% cutting waste, require no heavy roll power-stretching, and have attached backing cushions that eliminate separate underlayment costs. Damaged tiles can also be individually replaced without re-carpeting the entire room.`,
-  },
-  {
-    q: 'Is carpet cheaper than luxury vinyl plank (LVP) or laminate flooring?',
-    a: `Mid-grade carpet ($3.50 to $9.50/sq ft installed) is comparable to laminate ($3.50 to $8.00/sq ft) and slightly cheaper than luxury vinyl plank ($4.50 to $10.00/sq ft). While carpet has a lower initial entry price in builder-grade options, vinyl and laminate last 15 to 25 years with waterproof protection, whereas residential carpet typically requires replacement after 8 to 12 years.`,
-  },
-  {
-    q: 'Can carpet be repaired instead of replaced?',
-    a: `Yes. Minor issues such as small burns, pet tears, or permanent stains can often be fixed with a bonded carpet insert (patch) for $150 to $300 using leftover remnants from the original install. Loose wrinkles and ripples can be corrected with a power stretcher for $100 to $250. However, if the padding has degraded or the pile is heavily crushed across walkways, full replacement is more cost-effective.`,
   },
 ];
 

@@ -82,10 +82,6 @@ const segOf = (r: typeof ex) => [
 // ---------- FAQ ----------
 const faqs = [
   {
-    q: 'How much is a yard of concrete?',
-    a: `Ready-mix concrete cost about ${$(PSI_PRICES[0].low)}–${$(PSI_PRICES[4].high)} per cubic yard in the US in 2026, depending on strength (LawnStarter, Sep 2026), and the NRMCA national average for 2025 was ${$(NRMCA_AVG_2025, 2)} (reported by Concrete Network). Small orders add a short-load fee, and some suppliers charge delivery, so a partial load often works out nearer ${$(R.concretePerYd3 + R.shortLoadAmount)} per yard.`,
-  },
-  {
     q: 'How much does a concrete slab cost per square foot?',
     a: `Published 2026 averages for a plain installed slab run from ${$(PUBLISHED_INSTALLED.lawnStarter.low, 2)} to ${$(PUBLISHED_INSTALLED.lawnStarter.high, 2)} per square foot (LawnStarter, national average ${$(PUBLISHED_INSTALLED.lawnStarter.avg, 2)}) up to ${$(PUBLISHED_INSTALLED.concreteNetwork.low, 2)}–${$(PUBLISHED_INSTALLED.concreteNetwork.high, 2)} (Concrete Network). With this calculator’s default prices, a 20 × 20 ft, 4-inch slab comes to ${$(ex.perSqFt, 2)} per square foot.`,
   },
@@ -98,40 +94,12 @@ const faqs = [
     a: `Around ${$(ten.total)} installed at 4 inches (${$(ten.perSqFt, 2)} per square foot). Small slabs cost more per square foot because the short-load fee and forms are spread over less area. You would order ${n(ten.orderYd3, 2)} cubic yards or buy ${ten.bags} bags of 80 lb mix.`,
   },
   {
-    q: 'How much is a 10-yard truck of concrete?',
-    a: `At 2026 prices, 10 cubic yards of ${n(4000)} psi ready-mix comes to about ${$(truck(4000).typical * 10)} (${$(truck(4000).low * 10)}–${$(truck(4000).high * 10)}), and ${$(truck(3000).low * 10)}–${$(truck(5000).high * 10)} across 3,000–5,000 psi mixes. A full truck normally avoids the short-load fee; delivery, waiting time and a pump are extra.`,
-  },
-  {
-    q: 'What is a short-load fee?',
-    a: `A charge for ordering less than a full truck, because the truck and driver cost the same either way. LawnStarter lists about $${R.shortLoadAmount} per cubic yard for orders under a 10-yard truckload; other suppliers charge a flat fee. The calculator lets you choose either and set the threshold.`,
-  },
-  {
-    q: 'Is it cheaper to use bags or ready-mix concrete?',
-    a: `For most slabs, ready-mix. At ${$(R.bagPrice, 2)} per 80 lb bag (0.60 ft³ each), bagged concrete works out to about ${$(bagPerYd3)} per cubic yard, against ${$(R.concretePerYd3)} for ready-mix plus a short-load fee. On a tiny 6 × 4 ft pad the two come within a few dollars (${$(pad.compare[0].total)} with bags vs ${$(pad.compare[1].total)} with ready-mix), so bags win there on convenience.`,
-  },
-  {
-    q: 'Does the estimate include labour?',
-    a: `The contractor total does: placing and finishing labour is set to ${$(R.laborPerSqFt, 2)} per square foot by default, plus forms. The two DIY options leave labour out. Change the labour rate to your contractor’s quote, or set it to 0.`,
-  },
-  {
     q: 'How much does a concrete patio cost?',
     a: `A ${patio.p.lengthFt} × ${patio.p.widthFt} ft patio, 4 inches thick with mesh and a gravel base, comes to about ${$(patio.r.total)} (${$(patio.r.perSqFt, 2)} per square foot) at our default prices. A stamped finish adds about $${R.stampedPerSqFt} per square foot; colour or stain about ${$(R.coloredPerSqFt, 2)}.`,
   },
   {
     q: 'How much does a concrete driveway cost?',
     a: `A ${drive.p.lengthFt} × ${drive.p.widthFt} ft driveway at ${drive.p.thicknessIn} inches with a rebar grid comes to about ${$(drive.r.total)}, or ${$(drive.r.perSqFt, 2)} per square foot. Thicker concrete, rebar, removing an old driveway and a pump for a long carry all push the price up.`,
-  },
-  {
-    q: 'How much does it cost to remove and replace a concrete slab?',
-    a: `Removal and haul-away ran about $2–$6 per square foot in 2026 (Angi; LawnStarter). At the $${R.demoPerSqFt} default, removing a 20 × 20 ft slab adds ${$(line(demo, 'demo'))}, so a remove-and-replace job comes to about ${$(demo.total)}.`,
-  },
-  {
-    q: 'Does a thicker slab cost much more?',
-    a: `Less than you might think, because labour and prep stay the same. Going from 4 to 6 inches on a 20 × 20 ft slab raises the concrete from ${$(concretePerSqFt(4, R.concretePerYd3), 2)} to ${$(concretePerSqFt(6, R.concretePerYd3), 2)} per square foot and the total from ${$(ex.total)} to ${$(thick6.total)} (+${n(((thick6.total - ex.total) / ex.total) * 100)}%).`,
-  },
-  {
-    q: 'Do I need a permit for a concrete slab?',
-    a: 'It depends on where you live and what the slab is for. Driveways, garage floors and anything structural often need a permit and inspection; a small patio may not. Ask your local building department and enter the fee in the calculator.',
   },
 ];
 

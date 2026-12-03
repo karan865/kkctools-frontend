@@ -30,24 +30,8 @@ export const metadata: Metadata = buildMetadata({
 
 const FAQ_ITEMS = [
   {
-    q: 'What is the Pythagorean theorem (a² + b² = c²)?',
-    a: 'The Pythagorean theorem states that in any right triangle (a triangle with one 90° angle), the square of the length of the hypotenuse (c, the side opposite the right angle) is strictly equal to the sum of the squares of the lengths of the two shorter sides (legs a and b): a² + b² = c².',
-  },
-  {
-    q: 'How do I find the hypotenuse?',
-    a: 'To solve for the hypotenuse c given legs a and b, square both legs, add the results together, and take the positive square root: c = √(a² + b²). For example, with legs of 3 and 4: 3² + 4² = 9 + 16 = 25, and √25 = 5.',
-  },
-  {
-    q: 'How do I find a missing leg?',
-    a: 'To solve for leg a given hypotenuse c and leg b, square the hypotenuse, subtract the square of leg b, and take the square root: a = √(c² − b²). Similarly, b = √(c² − a²). The hypotenuse must always be longer than either leg.',
-  },
-  {
     q: 'How do I check whether a triangle is a right triangle?',
     a: 'Identify the longest side as c and test whether a² + b² = c² (the Pythagorean converse). If a² + b² = c², it is a right triangle (90°). If a² + b² > c², it is an acute triangle (all angles < 90°). If a² + b² < c², it is an obtuse triangle (one angle > 90°).',
-  },
-  {
-    q: 'What are Pythagorean triples?',
-    a: 'A Pythagorean triple consists of three positive integers (a, b, c) that satisfy a² + b² = c². The most famous primitive triples are (3, 4, 5), (5, 12, 13), (8, 15, 17), and (7, 24, 25). Any whole-number multiple (such as 6-8-10 or 9-12-15) also forms a valid right triangle.',
   },
   {
     q: 'How do I use 3-4-5 to square a corner for a slab, deck or wall?',
@@ -62,16 +46,8 @@ const FAQ_ITEMS = [
     a: 'No. The pure formula a² + b² = c² applies exclusively to right triangles (where the included angle is 90° and cos(90°) = 0). For non-right triangles, use the generalized Law of Cosines: c² = a² + b² − 2ab·cos(C).',
   },
   {
-    q: 'How do I find the angles of a right triangle?',
-    a: 'Using basic trigonometry: angle α (opposite leg a) equals arctan(a ÷ b) in degrees. Because the three angles of any planar triangle sum to 180° and one angle is 90°, the remaining acute angle β is simply 90° − α.',
-  },
-  {
     q: 'What is the diagonal of a square or an isosceles right triangle?',
     a: 'In a square of side length s, the two legs are equal (a = b = s). Applying the theorem yields c = √(s² + s²) = √(2s²) = s√2. Therefore, multiplying the side length of any square by √2 (≈ 1.41421) gives its diagonal.',
-  },
-  {
-    q: 'How do I write the answer in exact radical form?',
-    a: 'To simplify √n, factor out the largest perfect square factor k² such that n = k² × m. Then √n = √(k² × m) = k√m. For example, with legs 3 and 6: c² = 3² + 6² = 9 + 36 = 45. Because 45 = 9 × 5 and 9 is a square, c = √45 = 3√5.',
   },
 ];
 

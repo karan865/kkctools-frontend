@@ -57,36 +57,12 @@ const faqs = [
     a: `The gross profit margin formula is: Gross Margin (%) = ((Revenue − Cost of Goods Sold) ÷ Revenue) × 100. For example, if you sell an item for $100 and the direct inventory cost was $60, your gross profit is $40, yielding a gross profit margin of ($40 ÷ $100) × 100 = 40%.`,
   },
   {
-    q: 'What is the net profit margin formula?',
-    a: `The net profit margin formula is: Net Margin (%) = (Net Income ÷ Total Revenue) × 100. Net income represents the bottom line after subtracting all expenses: COGS, operating overhead (rent, salaries, marketing), depreciation, interest, and income taxes. For a company with $100,000 revenue and $13,500 net income, the net profit margin is 13.5%.`,
-  },
-  {
-    q: 'What is the operating profit margin formula?',
-    a: `The operating profit margin formula is: Operating Margin (%) = (Operating Profit (EBIT) ÷ Revenue) × 100, where Operating Profit equals Gross Profit minus Operating Expenses (OPEX). It measures how efficiently a company manages day-to-day business operations before accounting for financing debt costs or corporate taxes.`,
-  },
-  {
     q: 'How do you determine gross margin from price and cost?',
     a: `To determine gross margin from selling price and unit cost, subtract the unit cost from the selling price to find dollar gross profit, and divide that profit by the selling price. For example, if unit price is $50 and unit cost is $30: ($50 − $30) ÷ $50 = $20 ÷ $50 = 0.40, or 40% gross margin.`,
   },
   {
-    q: 'What is a good profit margin?',
-    a: `What qualifies as a "good" profit margin depends entirely on your industry and capital structure. In the NYU Stern (Damodaran) Margins by Sector dataset for US companies (January 2026), grocery and food retail shows a 26.31% gross margin and a 1.32% net margin, software shows 71.72% gross and 25.49% net, and the total market averages 37.76% gross and 9.74% net. Compare yourself with your own industry, not with the overall average.`,
-  },
-  {
-    q: "What's the difference between gross sales and net sales?",
-    a: `Gross sales represents the total unadjusted revenue from all customer invoices before any deductions. Net sales represents actual realized revenue after subtracting customer product returns, damaged item allowances, and early payment discounts: Net Sales = Gross Sales − (Returns + Allowances + Discounts). Profit margins should always be calculated against net sales.`,
-  },
-  {
     q: 'Is profit margin the same as markup?',
     a: `No. Profit margin and markup use the exact same dollar profit, but different denominators. Margin calculates profit as a percentage of the selling price (Profit ÷ Revenue), whereas markup calculates profit as a percentage of cost (Profit ÷ Cost). Because cost is lower than selling price, markup percentage is always higher than profit margin for any profitable transaction. A 50% markup produces a 33.33% margin, while a 50% margin requires a 100% markup (keystone pricing).`,
-  },
-  {
-    q: 'Can profit margin be negative?',
-    a: `Yes. When total costs exceed sales revenue, gross profit or net income becomes negative, resulting in a negative profit margin. A negative margin indicates that the business is losing money on every sale. For instance, selling an item that costs $100 for $80 results in a -$20 loss, which is a -25% gross margin.`,
-  },
-  {
-    q: 'How do I work out GP% in UK business accounting?',
-    a: `In British commerce and retail, "GP" stands for Gross Profit, and "GP%" stands for Gross Profit Percentage (Gross Margin). To work out a GP%, subtract your cost of sales (excluding VAT) from your turnover (excluding VAT), divide the result by the turnover, and multiply by 100: GP% = ((Turnover − Cost) ÷ Turnover) × 100.`,
   },
   {
     q: 'How do I find the price for a 30%, 40%, or 50% target margin?',

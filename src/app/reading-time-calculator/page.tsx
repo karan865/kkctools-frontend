@@ -38,14 +38,6 @@ const faqs = [
     a: 'At 238 words per minute (a published estimate, being verified), 500 words take about 2 minutes 6 seconds, and 1,000 words take 4 minutes 12 seconds. If you are asking how long is 2,000 words, it takes about 8 minutes 24 seconds to read silently, or 15 minutes 23 seconds to deliver at an example presentation pace of 130 words per minute. Both paces are editable.',
   },
   {
-    q: 'How many words for a 4-minute speech or 7-minute speech?',
-    a: 'If you want to know how many words for a 4-minute speech, it takes 520 words at an example presentation pace of 130 words per minute. For a 5-minute speech you need 650 words, and for a 7-minute speech you need about 910 words (or 770 words at a slower 110 wpm pace). Rehearse with our practice timer to calibrate your delivery.',
-  },
-  {
-    q: 'What is the average silent reading speed?',
-    a: 'A published meta-analysis (Brysbaert, 2019) is often cited for about 238 words per minute for non-fiction and 260 for fiction. We have not confirmed those figures from the paper yet, so the calculator labels them as estimates and lets you change them.',
-  },
-  {
     q: 'What is the average speaking rate for presentations?',
     a: 'We found no official source for one average, so our 110, 130 and 150 words per minute are labelled example paces. Use the Measure My Pace tab, read the passage aloud, and use your own number.',
   },
@@ -54,28 +46,12 @@ const faqs = [
     a: 'About 2 minutes 6 seconds to read at 238 words per minute (a published estimate, being verified) and 3 minutes 51 seconds to say at 130. On paper it is about 1 page single-spaced or 2 double-spaced, by the 500-words-per-page convention.',
   },
   {
-    q: 'How many printed pages is a 5-minute speech?',
-    a: 'At 130 words per minute a 5-minute speech is 650 words: about 1.3 pages single-spaced or 2.6 double-spaced, by the 500-words-per-page convention.',
-  },
-  {
-    q: 'How long does it take to read 50, 100, or 300 words?',
-    a: 'At 238 words per minute (a published estimate, being verified): 13 seconds, 25 seconds and 1 minute 16 seconds. Spoken at 130 words per minute: 23 seconds, 46 seconds and 2 minutes 18 seconds.',
-  },
-  {
     q: 'What is the difference between reading silently and reading aloud?',
     a: 'Reading aloud is slower for most people because every word has to be spoken. The calculator keeps separate, editable paces for each.',
   },
   {
     q: 'How do I accurately time my own speech rehearsal?',
     a: 'Use the Practice Timer tab in this tool. Set your target duration, press Start, and rehearse your speech aloud with normal vocal inflection and pauses. If your elapsed delivery overruns the target, our timer flags the exact excess so you know whether to trim sentences or adjust your pacing.',
-  },
-  {
-    q: 'How do pauses and slide transitions affect speech duration?',
-    a: 'They add to the base time: total = base × (1 + pause %) + slides × seconds per slide. Set both from your own rehearsal.',
-  },
-  {
-    q: 'Can this tool read my text aloud using text-to-speech audio?',
-    a: 'No. This tool calculates time estimates and provides a rehearsal stopwatch for human speakers and readers. It does not play synthesized computer audio or store your text.',
   },
 ];
 

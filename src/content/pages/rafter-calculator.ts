@@ -222,39 +222,27 @@ export const rafterPageContent: RafterContent = {
   ],
   pitchChart: PITCH_CHART_DATA,
   faqs: [
-    {
+  {
       q: 'How do you calculate rafter length?',
       a: 'Divide the building span by 2 to get the run, subtract half the ridge board thickness, multiply by the slope factor √(1 + (pitch ÷ 12)²), then add the overhang multiplied by the same slope factor. The result is the rafter length along its top edge.',
     },
-    {
+  {
       q: 'What is the rafter length for a 6/12 pitch?',
       a: 'Every 12 in of run adds 13.42 in of rafter length on a 6/12 roof (slope factor 1.118). A 12 ft run needs about 13.42 ft of rafter before the overhang and ridge deduction.',
     },
-    {
+  {
       q: 'How long are rafters for a 12-foot-wide building?',
       a: 'For a 12 ft wide gable roof at 6/12, the run is 6 ft, so each rafter is about 6 ft 8½ in before the overhang and ridge board deduction. Enter your own pitch and overhang above for an exact number.',
     },
-    {
+  {
       q: 'How do you convert roof pitch to degrees?',
       a: 'Angle = arctan(rise ÷ 12). For example, 4/12 is 18.43°, 6/12 is 26.57° and 12/12 is 45°. See the roof pitch chart above for more.',
     },
-    {
+  {
       q: 'How do you calculate the pitch of a roof?',
       a: 'Divide the rise by the run and multiply by 12. With a level, measure the vertical rise at the 12 in mark; that number is the pitch (for example, 6 in means 6/12).',
     },
-    {
-      q: 'Do I subtract the ridge board when calculating rafters?',
-      a: 'Yes, for a gable roof. Subtract half the ridge board thickness from the run so the rafter ends at the face of the ridge board. A 1½ in ridge means subtracting ¾ in from the run.',
-    },
-    {
-      q: 'How many rafters do I need?',
-      a: 'Rafters per side = (building length ÷ spacing, rounded down) + 1. Double it for a gable roof. A 30 ft long building with rafters 16 in on center needs 23 per side, or 46 in total. Add extras for doubled rafters at gable ends and openings.',
-    },
-    {
-      q: 'How far can a 2x8 rafter span?',
-      a: 'There is no single answer. It depends on species, grade, spacing, roof load and local code. Check the rafter span tables in your building code or the American Wood Council\'s span calculator, or ask a licensed professional.',
-    },
-  ],
+],
   relatedCalculators: [
     { label: 'Slope Calculator', href: '/slope-calculator/', live: true, desc: 'Convert roof pitch (x/12) to percentage grade, angle in degrees and rise over run.' },
     { label: 'Pythagorean Theorem Calculator', href: '/pythagorean-theorem-calculator/', live: true, desc: 'Find rafter hypotenuse length and square roof framing corners.' },

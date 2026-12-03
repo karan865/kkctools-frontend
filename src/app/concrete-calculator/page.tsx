@@ -26,7 +26,8 @@ import {
   yd3ToM3,
   type JobItem,
 } from '@/lib/concrete-engine';
-import styles from './page.module.css';
+import styles from './page.module.css';import MadeBy from '@/components/seo/MadeBy';
+
 
 export const dynamic = 'force-static';
 
@@ -106,40 +107,12 @@ const faqs = [
     a: 'Multiply length in feet by width in feet by thickness in feet (inches ÷ 12) to get cubic feet, then divide by 27. A 10 × 10 ft slab 4 inches thick is 10 × 10 × 0.333 = 33.3 cubic feet, and 33.3 ÷ 27 = 1.23 cubic yards before any extra.',
   },
   {
-    q: 'How much concrete do I need for a 10×10 slab that is 4 inches thick?',
-    a: `${n(exSlabNoWaste.netFt3, 1)} cubic feet, or ${n(exSlabNoWaste.netYd3)} cubic yards. With 10% extra that becomes ${n(exSlab.totalYd3)} cubic yards: ${exSlab.bag('lb80')} bags of 80 lb mix, ${exSlab.bag('lb60')} bags of 60 lb mix, or a ready-mix order of ${n(roundUpTo(exSlab.totalYd3, 0.25))} cubic yards.`,
-  },
-  {
-    q: 'How much extra concrete should I order?',
-    a: 'Add 5% when the forms are straight and the base is flat and compacted, 10% for most home projects, and 15–20% when the ground is uneven or the holes are dug by hand. Running short in the middle of a pour causes a weak cold joint, so a few spare bags are cheap insurance.',
-  },
-  {
     q: 'How many bags of concrete do I need for a fence post?',
     a: `A 10-inch-wide, 24-inch-deep hole around a 4×4 post holds about ${n(exOnePost.netFt3)} cubic feet of concrete. That is ${exOnePost.bag('lb80')} bags of 80 lb mix or ${exOnePost.bag('lb50')} bags of 50 lb mix per post. Bigger holes or longer posts need more — use the post-hole shape in the calculator, which subtracts the space the post takes up.`,
   },
   {
     q: 'How many yards of concrete are in a cement truck?',
     a: 'There is no single size. Many standard mixer trucks carry roughly 8 to 10 cubic yards per load, smaller trucks carry less, and local road weight limits can reduce a full load. Ask your supplier for their load size and enter it in the calculator’s advanced settings to get the number of truck loads.',
-  },
-  {
-    q: 'Should I use bagged concrete or order ready-mix?',
-    a: `As a rule of thumb, bags make sense up to about one cubic yard (${bagsPerYd80} × 80 lb bags) — fence posts, small pads, steps and repairs. Above that, mixing by hand gets slow and the first batches can start to set before the last ones are placed, so get a ready-mix quote. Ask about minimum orders and short-load fees.`,
-  },
-  {
-    q: 'How thick should a concrete slab be?',
-    a: 'Patios, walkways and shed bases are commonly poured 4 inches (10 cm) thick. Driveways for cars are often 4–5 inches and 6 inches where heavier vehicles park. Footings and structural slabs should follow your plans and local building code.',
-  },
-  {
-    q: 'Is concrete the same as cement?',
-    a: 'No. Cement is the fine grey powder that acts as the glue. Concrete is the finished material: cement mixed with sand, gravel or crushed stone, and water. A bag labelled “concrete mix” already contains all the dry ingredients — you only add water.',
-  },
-  {
-    q: 'How many cubic yards are in a cubic metre?',
-    a: 'One cubic metre equals about 1.31 cubic yards, and one cubic yard equals about 0.76 cubic metres (27 cubic feet). The calculator shows yd³, ft³ and m³ side by side, so you can order in whichever unit your supplier uses.',
-  },
-  {
-    q: 'How much water goes in an 80 lb bag of concrete?',
-    a: 'The QUIKRETE data sheet for its Concrete Mix suggests starting with about 6 pints (2.8 litres) of water per 80 lb bag and not going past about 9 pints (4.3 litres). Too much water makes the mix easier to pour but weaker once it cures.',
   },
   {
     q: 'Does the calculator include rebar or wire mesh?',
@@ -195,6 +168,7 @@ export default function ConcreteCalculatorPage() {
           >
             <ConcreteCalculator />
           </ToolShell>
+          <MadeBy />
         </section>
 
         <div className={styles.adBlock}>

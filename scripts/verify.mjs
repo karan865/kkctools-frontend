@@ -13,6 +13,7 @@ const steps = [
   { name: 'check:no-network', cmd: 'npm run check:no-network', file: 'check-no-network.txt' },
   { name: 'build', cmd: 'npm run build', file: 'build.txt' },
   { name: 'seo:audit', cmd: 'npm run seo:audit', file: 'seo-audit.txt' },
+  { name: 'seo:guard', cmd: 'npm run seo:guard', file: 'seo-guard.txt' },
   { name: 'docs:bundle', cmd: 'npm run docs:bundle', file: 'docs-bundle.txt' },
 ];
 

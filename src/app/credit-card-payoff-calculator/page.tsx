@@ -33,10 +33,6 @@ const FAQS = [
     a: 'It repeats your card’s minimum-payment rule month by month until the balance reaches zero. Because the minimum is tied to the balance, it shrinks as the debt falls, so payoff is slow. This calculator’s minimum mode uses 1% of the balance plus that month’s interest, with a $25 floor; your statement shows your issuer’s exact formula. In the page example ($5,000 at 22% APR) that takes about 19 years, versus 34 months at a fixed $200.',
   },
   {
-    q: 'What is APR on a credit card?',
-    a: 'Annual Percentage Rate (APR) represents the annualized cost of borrowing money on your credit card when you carry a revolving balance past your statement due date. Unlike simple installment loans, credit card APR typically compounds daily, meaning your effective annual yield (APY) is slightly higher than the stated nominal APR. If you pay your balance in full each month before the grace period ends, you are charged 0% interest regardless of your APR.',
-  },
-  {
     q: 'How is credit card interest calculated?',
     a: 'Card issuers calculate monthly interest using the Daily Periodic Rate (DPR) and your Average Daily Balance (ADB). First, DPR is derived by dividing your APR by 365 days (e.g., 22% ÷ 365 = 0.06027% per day). Next, each day’s ending balance during the 30-day billing cycle is multiplied by the DPR. Finally, all daily interest amounts are summed up and posted to your monthly statement. As an approximation, monthly interest is roughly balance × (APR ÷ 12).',
   },
@@ -49,32 +45,8 @@ const FAQS = [
     a: 'Most credit card agreements define the minimum payment as either: (1) a percentage of your balance plus that month’s interest and fees, or (2) a flat dollar floor, whichever is greater. Your card agreement or statement shows your issuer’s exact formula. To estimate your minimum, multiply your balance by your issuer’s percentage (e.g., $5,000 × 1% = $50), add the monthly interest ($5,000 × 22% ÷ 12 = $91.67) to get $141.67, and compare it against the $25 floor. In this case, your estimated minimum is $141.67.',
   },
   {
-    q: 'Why do minimum payments take so long?',
-    a: 'Minimum payments take decades because they decline every month as your balance shrinks. In the initial months, the 1% principal repayment makes very little dent in the principal balance. As the balance falls, the required minimum drops proportionally (e.g., from $142 down to $80, then $40, and finally stalling at the $25 floor). This dynamic prolongs amortization, keeping borrowers trapped in high-interest debt cycles for 15 to 25 years.',
-  },
-  {
-    q: 'How much do I need to pay each month to be debt-free in 2 years?',
-    a: 'To pay off a $5,000 credit card balance at 22% APR in exactly 24 months (2 years), you must pay $259.39 per month. Over the 2 years, you will pay a total of $6,225.36 ($5,000 principal plus $1,225.36 in interest). You can calculate custom targets instantly in our calculator by switching the calculation target to "Payoff Timeline" and setting the target months to 24.',
-  },
-  {
-    q: 'Avalanche or snowball: which saves more?',
-    a: 'The Debt Avalanche strategy mathematically saves the most money. In the avalanche method, you pay minimums on all accounts and direct all excess money to the card with the highest APR first. The Debt Snowball directs extra payments to the smallest balance first for psychological momentum. While both clear debt faster than unorganized payments, the avalanche method routinely saves hundreds or thousands of dollars in total interest charges.',
-  },
-  {
-    q: 'Is a balance transfer worth the fee?',
-    a: 'A 0% balance transfer is worthwhile when your total interest savings exceed the upfront transfer fee (a percentage of the transferred balance, shown in the card’s terms). For example, transferring $5,000 at a 3% fee costs $150 upfront. If you pay off that balance within an 18-month 0% promotional window, you pay $150 in total fees instead of over $1,200 in interest at 22% APR, producing net savings of more than $1,000. However, if you fail to clear the debt before the promo ends, the card’s regular APR applies to what’s left, which can erase your savings.',
-  },
-  {
     q: 'What is a daily periodic rate?',
     a: 'The Daily Periodic Rate (DPR) is your annual percentage rate divided by 365 (or 360 by a few commercial lenders). For a 22% APR card, the DPR is 22% ÷ 365 = 0.06027% per day. For every $1,000 of balance you carry on a given day, approximately $0.60 in finance charges accrue.',
-  },
-  {
-    q: 'Does the grace period save interest?',
-    a: 'Yes. If you pay your statement balance in full by the due date every month, most cards give you an interest-free grace period on new purchases (check your card agreement; the CFPB explains how grace periods work). During a grace period, you pay $0.00 in interest regardless of your card’s APR. However, once you carry a revolving balance past the due date, you lose the grace period, and interest begins accruing immediately from the date of each purchase.',
-  },
-  {
-    q: "APR vs APY: what's the difference?",
-    a: 'APR (Annual Percentage Rate) is the simple nominal annualized interest rate that does not account for intra-year compounding. APY (Annual Percentage Yield) or Effective APR includes the effect of interest compounding over 365 days. Because credit cards compound interest daily, a nominal 22.0% APR produces an effective annual cost of 24.57% APY: (1 + 0.22 ÷ 365)³⁶⁵ − 1 = 24.57%.',
   },
 ];
 

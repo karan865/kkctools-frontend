@@ -45,30 +45,6 @@ const faqs = [
     q: 'How are emoji counted in this character counter?',
     a: 'We count emoji according to user-perceived visual symbols (Unicode extended grapheme clusters). An emoji like a waving hand (👋), a skin-toned thumbs up (👍🏽), or even a multi-person family emoji (👨‍👩‍👧‍👦) counts as exactly 1 character, matching how human readers experience the text.',
   },
-  {
-    q: 'How do I count Chinese, Japanese, and Korean characters?',
-    a: 'Our counter identifies East Asian scripts automatically using Unicode script detection. Han ideographs (Chinese characters and Kanji), Japanese Hiragana and Katakana, and Korean Hangul are counted accurately. In the Details tab, you can also toggle an option to count each CJK ideograph as a separate word.',
-  },
-  {
-    q: 'Do line breaks count as characters?',
-    a: 'Yes, paragraph line breaks (LF on Unix/macOS or CRLF on Windows) are characters in digital text. In accordance with Unicode standard grapheme segmentation rules, each line break sequence counts as 1 character in your total character count.',
-  },
-  {
-    q: 'What is the difference between a character and a byte?',
-    a: 'A character is a perceived human writing symbol (such as the letter "a" or the emoji "🚀"). A byte is a unit of digital storage (8 bits). In UTF-8 encoding, standard ASCII characters use 1 byte, accented European letters use 2 bytes, East Asian symbols use 3 bytes, and emoji use 4 bytes. Some systems set their limit in bytes, so check which one yours uses.',
-  },
-  {
-    q: 'What do 100, 150, and 255 characters look like?',
-    a: 'See the three sample blocks on this page. They are exactly 100, 150 and 255 characters long, with 16, 23 and 36 words.',
-  },
-  {
-    q: 'Is my text stored or sent to a server?',
-    a: 'No. This character counter executes 100% client-side inside your web browser using JavaScript. No text is ever uploaded, cached, logged, or transmitted across a network, ensuring complete privacy for sensitive emails, legal briefs, and creative manuscripts.',
-  },
-  {
-    q: 'How do I build a character counter for a textarea in JavaScript?',
-    a: 'To build a responsive textarea counter for an HTML textarea, avoid using naive string.length, which splits emoji and complex diacritics into surrogate pairs. Instead, listen for the input event on your textarea and count grapheme clusters using Intl.Segmenter: "const count = [...new Intl.Segmenter(\'en\', { granularity: \'grapheme\' }).segment(textarea.value)].length;". This textarea counter snippet guarantees that multi-byte emoji and accented letters count as single visible characters.',
-  },
 ];
 
 export default function CharacterCounterPage() {

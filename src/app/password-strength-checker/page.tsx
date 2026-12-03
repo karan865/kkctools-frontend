@@ -49,30 +49,6 @@ const faqs = [
     q: 'What makes a password weak or strong?',
     a: 'Short length, dictionary words, predictable substitutions, and repeated sequences make a password weak regardless of special characters. High length (15+ characters) generated with true randomness makes a password strong.',
   },
-  {
-    q: 'Why is "123456" cracked instantly?',
-    a: '"123456" ranks #2 on the bundled common-password list. Attackers test the most common passwords first, so a guesser using that list reaches it on guess 2.',
-  },
-  {
-    q: 'What types of password attacks are there?',
-    a: 'Common attack models include rate-limited online guessing, unthrottled online guessing, credential stuffing (retrying leaked password pairs), dictionary/rule-based cracking, and offline brute-force against stolen password hashes.',
-  },
-  {
-    q: 'Do l33t swaps like "P@ssw0rd" help?',
-    a: 'Barely. Swapping "@" for "a" and "0" for "o" in a rank-#1 word like "password" only multiplies the guess count by 8 in our pattern model (3.00 bits), even though naive character counting claims 52.44 bits.',
-  },
-  {
-    q: 'What are the consequences of sharing passwords?',
-    a: 'Sharing passwords removes exclusive control over an account, increases exposure if the recipient reuses or stores the credential insecurely, and makes it impossible to distinguish who took an action in audit logs.',
-  },
-  {
-    q: 'Can you check if my password was in a breach?',
-    a: 'No. Checking live breach databases requires sending a prefix or hash over the network, which conflicts with our zero-network rule. If you want a breach check, use an established dedicated k-anonymity lookup service separately.',
-  },
-  {
-    q: 'What is a password guesser?',
-    a: 'A password guesser (or strength estimator) models how many attempts an automated search needs to find a credential based on its patterns and assumed guess rates. This tool estimates strength purely for defensive testing.',
-  },
 ];
 
 export default function PasswordStrengthCheckerPage() {

@@ -26,36 +26,16 @@ export const metadata: Metadata = buildMetadata({
 
 const faqs = [
   {
-    q: 'What is labor burden and what is a burdened labor rate?',
-    a: `Labor burden represents the indirect costs of employing a worker beyond their gross base wage or salary. This includes mandatory employer payroll taxes (Social Security, Medicare, FUTA, SUTA), workers' compensation insurance, general liability policies, paid time off (holidays, vacation, sick leave), and company-sponsored benefits such as health insurance and retirement plans. The burdened labor rate is the total annual cost of the employee divided by either their total paid hours or their actual productive (billable) hours.`,
-  },
-  {
     q: 'How do I calculate the true hourly cost of an employee?',
     a: `To calculate the true hourly cost of an employee: 1) Calculate total annual gross wages (hourly wage × paid hours + overtime); 2) Add mandatory employer payroll taxes (Social Security at 6.2% up to the wage base cap, Medicare at 1.45%, FUTA, and state SUTA); 3) Add workers' compensation insurance based on gross payroll; 4) Add employer-paid benefits (health insurance, 401k match); 5) Sum these to find the total annual employee cost; and 6) Divide the total cost by actual productive hours (paid hours minus paid holidays, vacation, and sick leave). For example, a $30/hour worker ($62,400 wages) costs $76,535.60 annually, or $39.86 per productive hour across 1,920 working hours.`,
-  },
-  {
-    q: 'What payroll taxes does an employer pay in the United States?',
-    a: `In the United States, employers pay matching FICA taxes and unemployment taxes under federal and state law: 1) Social Security (OASDI): 6.2% of wages up to the annual statutory wage base ($184,500 in 2026); 2) Medicare (Hospital Insurance): 1.45% of all wages with no wage base ceiling; 3) Federal unemployment tax (FUTA), paid on the first part of each employee’s wages, with an effective rate that depends on state credits (see the IRS FUTA guidance); and 4) State unemployment tax (SUTA), whose rate and taxable wage base are set by each state and your experience rating. Enter your FUTA and SUTA figures in the calculator.`,
   },
   {
     q: 'How do I estimate labor costs for construction projects?',
     a: `To estimate construction labor costs accurately: 1) Break the project into specific scopes of work (e.g., framing, drywall hanging, electrical rough-in); 2) Determine crew composition and labor hours needed per task based on historical production rates; 3) Multiply required hours by each crew member's fully burdened productive hourly rate (not their base take-home wage); 4) Add overtime allowances if the schedule requires weekend or 40+ hour weeks; 5) Combine direct labor with materials, equipment rentals, and subcontractor bids to find direct job costs; and 6) Apply company overhead markup (e.g., 10%–20%) and targeted profit margin (e.g., 10%–15%) to establish your final client quote.`,
   },
   {
-    q: 'How much should I charge per hour for contract labor?',
-    a: `What you charge per hour (your billing rate) must exceed your burdened labor cost to cover company overhead and generate a profit. The standard formula is: Hourly Billing Rate = (Burdened Productive Hourly Cost × (1 + Overhead Markup %)) ÷ (1 − Profit Margin %). For example, if your burdened productive cost is $39.86/hour, overhead is 15%, and your target profit margin is 10%, your baseline billing rate should be ($39.86 × 1.15) ÷ 0.90 = $50.93 per billable hour.`,
-  },
-  {
-    q: 'Is labor cost a fixed or variable cost?',
-    a: `Labor can be either fixed, variable, or semi-variable depending on employee classification and business model. Salaried administrative staff, estimators, and project managers represent fixed labor costs because their compensation remains constant regardless of production volume. Hourly field tradespeople, carpenters, and temporary labor are variable costs because total hours fluctuate directly with project workload. When evaluating project quotes, direct site labor is treated as a variable direct cost.`,
-  },
-  {
     q: 'How do overtime hours change labor cost under the FLSA?',
     a: `Under the Fair Labor Standards Act (FLSA), non-exempt employees must receive overtime pay at not less than 1.5 times their regular hourly rate for all hours worked over 40 in a workweek. Overtime increases direct hourly wages by 50%, which also increases wage-sensitive burden components such as Medicare (1.45%) and workers' compensation insurance. However, fixed annual benefits (such as health insurance) and capped taxes (Social Security once past the cap, FUTA) do not increase during overtime hours, creating a blended effective burden.`,
-  },
-  {
-    q: 'Employee vs. subcontractor: which is cheaper for a small business?',
-    a: `A 1099 subcontractor appears more expensive on an hourly basis (e.g., $50/hour vs. a $30/hour employee wage), but subcontractors cover their own payroll taxes (15.3% self-employment tax), workers' comp, health insurance, tools, and downtime. An employee carries a labor burden on top of the wage (in this calculator’s example, a $30/hour wage costs $39.86 per productive hour) and must be paid for non-billable downtime, holidays, and slow seasons. Compare the subcontractor’s hourly rate with your burdened cost per productive hour for the number of hours you actually need: occasional or specialised work often favours a sub, while steady full-time work often favours an employee. Note: Worker classification must adhere strictly to IRS Common Law Rules and DOL guidelines, not personal preference.`,
   },
   {
     q: 'How do I calculate labor cost as a percentage of sales?',

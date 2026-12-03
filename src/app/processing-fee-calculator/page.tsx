@@ -41,28 +41,8 @@ const FAQS = [
     a: 'For an in-person $100 swipe or chip sale on Square Free, Square charges 2.6% of $100 ($2.60) plus a $0.15 fixed fee, totaling $2.75. The merchant receives $97.25 net. For a $100 online sale, Square charges 3.3% ($3.30) plus $0.30, totaling $3.60, netting $96.40.',
   },
   {
-    q: 'What is the fee on a $100 sale?',
-    a: 'At an example flat rate of 2.9% + $0.30 (enter your own processor’s rate in the calculator), a $100 sale incurs $3.20 in processing fees ($2.90 percentage cut + $0.30 fixed fee). The merchant nets $96.80, representing an effective processing fee rate of 3.20%.',
-  },
-  {
-    q: 'How do I work out what to charge to receive a set amount?',
-    a: 'To receive a target net amount after processing fees, use the gross-up formula: Charge = (Target Net + Fixed Fee) ÷ (1 − Percentage Rate as a Decimal). For example, to net exactly $100 when your processor charges 2.9% + $0.30: ($100 + $0.30) ÷ (1 − 0.029) = $100.30 ÷ 0.971 = $103.30.',
-  },
-  {
     q: 'Are there extra fees for international cards?',
     a: 'Often, yes. Many processors add an extra percentage when the card was issued in another country, and another when a currency conversion is needed. The amounts differ by processor and plan, so check your provider’s pricing page and enter them in the International and Conversion fields.',
-  },
-  {
-    q: 'Is a monthly plan worth it? (break-even)',
-    a: 'A paid subscription plan (like Square Plus at $49/month) is worth it only when your monthly transaction savings exceed the fixed monthly fee. For instance, if an upgraded plan saves $0.05 per transaction on a $50 ticket, you need at least 980 transactions ($49,000 monthly sales volume) to break even.',
-  },
-  {
-    q: 'Can I add a surcharge to cover card fees?',
-    a: 'Sometimes. Whether you may add a surcharge, how much, and on which cards depends on the card networks’ rules, your processor’s terms and the laws where you sell, and these differ by state and country. The calculator shows the percentage that would cover your fee; check the current rules with your processor before adding one.',
-  },
-  {
-    q: 'Do I get the fee back on a refund?',
-    a: 'It depends on the processor. Some keep the original processing fee when you refund a sale, so a $100 refund on a sale that cost $3.20 in fees still costs you the $3.20. Check your provider’s refund policy before you assume the fee comes back.',
   },
   {
     q: 'What does Square POS pricing include?',

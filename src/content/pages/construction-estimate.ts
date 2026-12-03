@@ -193,15 +193,7 @@ export const CONSTRUCTION_ESTIMATE_COPY = {
     {
       q: 'What should always be included in a construction estimate?',
       a: 'Every reliable construction estimate should include contractor contact details and license number, client contact information, jobsite physical address, estimate reference number and issue date, validity timeframe, categorized line items with units and unit rates, subtotal, tax rate, profit markup percentage, total cost, payment terms, and scope exclusions.',
-    },
-    {
-      q: 'Is this construction estimate template really free to use?',
-      a: 'Yes, this construction estimate builder is completely free with no hidden charges, paywalls, watermarks, or user account requirements. You can calculate line items, customize currencies, save estimates in your local browser storage, and generate clean PDF or CSV files without entering a credit card.',
-    },
-    {
-      q: 'Can I download my construction estimate as a PDF?',
-      a: 'Yes. Simply click the "Print / Save PDF" button on the estimate builder. The application activates dedicated print stylesheets that strip out interactive browser buttons, navigation menus, and screen controls, leaving a clean, beautifully formatted, presentation-ready estimate document that can be printed or saved directly as a PDF.',
-    },
+    },
     {
       q: 'What is the key difference between a construction estimate and a quote?',
       a: 'An estimate provides an educated, non-binding projection of project costs that may adjust as physical site conditions are revealed or architectural blueprints evolve. A quote is a fixed, legally binding financial proposal that guarantees completion of specific deliverables at an exact price, provided the customer accepts within the stated expiration window.',
@@ -209,11 +201,7 @@ export const CONSTRUCTION_ESTIMATE_COPY = {
     {
       q: 'How accurate should an initial construction estimate be?',
       a: 'During conceptual or early schematic design phases, rough order-of-magnitude estimates typically target an accuracy range of ±15% to ±20%. Once final architectural blueprints, mechanical drawings, engineering reviews, and supplier price quotes are locked in, a definitive estimate should target an accuracy tolerance within ±5% of actual project expenditures.',
-    },
-    {
-      q: 'Do I need expensive construction estimating software?',
-      a: 'No. While enterprise commercial developers running multi-million dollar public tenders may utilize specialized enterprise platforms, independent contractors, residential builders, and specialty trades can easily manage projects using our fast, free, browser-based construction estimate builder without monthly recurring software overhead.',
-    },
+    },
   ],
 
   disclaimerText:

@@ -35,14 +35,6 @@ const FAQ_ITEMS = [
     a: 'For a vertical or full cylindrical tank, calculate volume in cubic feet using V = π × radius² × length (or height), then multiply by 7.48052 (the number of US gallons in one cubic foot). For example, a 4 ft diameter cylinder (radius = 2 ft) that is 6 ft tall has a volume of π × 4 × 6 = 75.398 cu ft, which equals 564.0 US gallons.',
   },
   {
-    q: 'How much liquid is in a horizontal tank at a given depth?',
-    a: 'In a horizontal cylinder, partial fill does not scale linearly because the tank curves. Liquid volume equals the circular cross-sectional segment area times the cylinder length: V = [r² × arccos((r − h) ÷ r) − (r − h) × √(2rh − h²)] × L. For example, a 6 × 12 ft horizontal tank (2,538.1 gal full) filled to a 2 ft depth holds 740.6 gallons (29.2% full).',
-  },
-  {
-    q: 'How do I make or read a dipstick chart?',
-    a: 'A dipstick chart (or strapping table) maps the vertical liquid depth in inches directly to gallons. Use our “Dipstick Chart” tab to generate a custom 1-inch or 2-inch increment table for your exact tank dimensions, which can be printed and mounted directly beside the tank gauge.',
-  },
-  {
     q: 'How do domed or elliptical ends change capacity?',
     a: 'Standard dished heads add volume beyond the straight cylinder shell. Hemispherical heads at both ends add the volume of one complete sphere: (4/3) × π × r³. 2:1 semi-elliptical heads (head depth = diameter ÷ 4) have half the depth of hemispherical heads and add (2/3) × π × r³ to total capacity.',
   },
@@ -51,24 +43,12 @@ const FAQ_ITEMS = [
     a: 'A cone-bottom tank combines an upper cylinder with a lower conical hopper. Total capacity is (π × r² × H_cylinder) + ((1/3) × π × r² × H_cone). If liquid depth is below the cone height, calculate volume using the cone formula with proportional radius rh = r × (depth ÷ H_cone). If depth exceeds cone height, add the full cone volume to the filled portion of the cylinder.',
   },
   {
-    q: 'Why isn’t a half-full gauge exactly half the gallons?',
-    a: 'In upright vertical tanks and rectangular cisterns, a half-height gauge is exactly half the gallons. In horizontal cylindrical tanks, however, the cross-section is widest in the middle. For flat ends, at 25% of the depth the tank holds about 19.6% of its capacity, and at 50% depth it holds exactly 50%.',
-  },
-  {
     q: 'What size tank do I need?',
     a: 'To size a tank, divide your target volume in US gallons by 7.48052 to find required cubic feet. Choose a practical diameter (e.g., 4 ft or 6 ft), determine the cross-sectional area (π × r²), and divide required cubic feet by area to get required cylinder length: Length = Target cu ft ÷ (π × r²).',
   },
   {
     q: 'How many gallons are in a cubic foot?',
     a: 'One cubic foot contains 1,728 ÷ 231 = 7.48052 US liquid gallons (or 6.22883 Imperial gallons and 28.31685 litres). To convert between cubic measurements and liquid volume, use our Gallons to Cubic Feet Converter.',
-  },
-  {
-    q: 'How much does the liquid in my tank weigh?',
-    a: 'Liquid weight equals filled gallons multiplied by density. Fresh water is about 8.34 lb per US gallon. For any other liquid, choose “Other liquid” and enter its density from the product’s safety data sheet or your supplier, because fuels and oils vary by grade and temperature.',
-  },
-  {
-    q: 'What is ullage in tank measurement?',
-    a: 'Ullage (also called outage) is the empty air space between the top of the liquid surface and the top interior of the tank. Ullage equals the full height of the tank (the diameter for a horizontal tank) minus the liquid depth, so you can measure from the top instead of the bottom.',
   },
 ];
 

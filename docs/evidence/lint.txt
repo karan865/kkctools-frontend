@@ -3,11 +3,28 @@
 > eslint src
 
 
+D:\1_programmins\5.kkctools\src\app\bathroom-remodel-cost-calculator\page.tsx
+  36:7  warning  'primary' is assigned a value but never used   @typescript-eslint/no-unused-vars
+  40:7  warning  'shower40' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
 D:\1_programmins\5.kkctools\src\app\binomial-probability-calculator\page.tsx
   3:8  warning  'JsonLd' is defined but never used  @typescript-eslint/no-unused-vars
 
 D:\1_programmins\5.kkctools\src\app\budget-calculator\page.tsx
   3:8  warning  'JsonLd' is defined but never used  @typescript-eslint/no-unused-vars
+
+D:\1_programmins\5.kkctools\src\app\concrete-calculator\page.tsx
+  68:7  warning  'exSlabNoWaste' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+D:\1_programmins\5.kkctools\src\app\concrete-slab-cost-calculator\page.tsx
+  48:7  warning  'thick6' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  75:7  warning  'truck' is assigned a value but never used   @typescript-eslint/no-unused-vars
+
+D:\1_programmins\5.kkctools\src\app\cubic-inch-calculator\page.tsx
+  70:7  warning  'stroker' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+D:\1_programmins\5.kkctools\src\app\deck-stain-calculator\page.tsx
+  53:7  warning  'spray' is assigned a value but never used  @typescript-eslint/no-unused-vars
 
 D:\1_programmins\5.kkctools\src\app\discount-calculator\page.tsx
   38:7  warning  'exBogoFree' is assigned a value but never used  @typescript-eslint/no-unused-vars
@@ -15,14 +32,31 @@ D:\1_programmins\5.kkctools\src\app\discount-calculator\page.tsx
   40:7  warning  'exBuy2Get1' is assigned a value but never used  @typescript-eslint/no-unused-vars
   41:7  warning  'ex30off50' is assigned a value but never used   @typescript-eslint/no-unused-vars
 
+D:\1_programmins\5.kkctools\src\app\drywall-calculator\page.tsx
+  115:7  warning  'bed12WallsOnly' is assigned a value but never used     @typescript-eslint/no-unused-vars
+  116:7  warning  'bed12WithCeiling' is assigned a value but never used   @typescript-eslint/no-unused-vars
+  149:7  warning  'wallScrewsPer1000' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  150:7  warning  'ceilScrewsPer1000' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  152:7  warning  'weight48' is assigned a value but never used           @typescript-eslint/no-unused-vars
+  153:7  warning  'sqftPerPail' is assigned a value but never used        @typescript-eslint/no-unused-vars
+
 D:\1_programmins\5.kkctools\src\app\final-grade-calculator\page.tsx
   3:8  warning  'JsonLd' is defined but never used  @typescript-eslint/no-unused-vars
+
+D:\1_programmins\5.kkctools\src\app\floor-refinishing-cost-calculator\page.tsx
+  56:7  warning  'homeRecoat' is assigned a value but never used  @typescript-eslint/no-unused-vars
 
 D:\1_programmins\5.kkctools\src\app\guides\page.tsx
   12:74  warning  'LD_ORG_ID' is defined but never used  @typescript-eslint/no-unused-vars
 
+D:\1_programmins\5.kkctools\src\app\lawn-mowing-cost-calculator\page.tsx
+  71:7  warning  'pushRate' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
 D:\1_programmins\5.kkctools\src\app\layout.tsx
   120:13  warning  Prefer `GoogleTagManager` component from `@next/third-parties/google` when using the inline script for Google Tag Manager. See: https://nextjs.org/docs/messages/next-script-for-ga  @next/next/next-script-for-ga
+
+D:\1_programmins\5.kkctools\src\app\metal-roof-cost-calculator\page.tsx
+  40:7  warning  'noTear' is assigned a value but never used  @typescript-eslint/no-unused-vars
 
 D:\1_programmins\5.kkctools\src\app\numbers-to-words\page.tsx
   17:3  warning  'bigIntToIndianWords' is defined but never used  @typescript-eslint/no-unused-vars
@@ -33,10 +67,16 @@ D:\1_programmins\5.kkctools\src\app\page.tsx
   114:10  warning  'Band' is defined but never used                              @typescript-eslint/no-unused-vars
 
 D:\1_programmins\5.kkctools\src\app\percentage-change-calculator\page.tsx
+  38:7  warning  'ex80to100' is assigned a value but never used    @typescript-eslint/no-unused-vars
+  39:7  warning  'ex100to80' is assigned a value but never used    @typescript-eslint/no-unused-vars
   57:7  warning  'ex10PctOf50' is assigned a value but never used  @typescript-eslint/no-unused-vars
 
 D:\1_programmins\5.kkctools\src\app\pythagorean-theorem-calculator\page.tsx
   3:8  warning  'JsonLd' is defined but never used  @typescript-eslint/no-unused-vars
+
+D:\1_programmins\5.kkctools\src\app\rebar-calculator\page.tsx
+   60:7  warning  'exPatioNoWaste' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  100:7  warning  'b12' is assigned a value but never used             @typescript-eslint/no-unused-vars
 
 D:\1_programmins\5.kkctools\src\app\roi-calculator\page.tsx
   3:8  warning  'JsonLd' is defined but never used  @typescript-eslint/no-unused-vars
@@ -46,6 +86,14 @@ D:\1_programmins\5.kkctools\src\app\slope-calculator\page.tsx
 
 D:\1_programmins\5.kkctools\src\app\tank-volume-calculator\page.tsx
   3:8  warning  'JsonLd' is defined but never used  @typescript-eslint/no-unused-vars
+
+D:\1_programmins\5.kkctools\src\app\wire-gauge-calculator\page.tsx
+  60:7  warning  'exDc' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  63:7  warning  'exAl' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  64:7  warning  'exCu' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  92:7  warning  'a14' is assigned a value but never used   @typescript-eslint/no-unused-vars
+  93:7  warning  'a12' is assigned a value but never used   @typescript-eslint/no-unused-vars
+  94:7  warning  'a10' is assigned a value but never used   @typescript-eslint/no-unused-vars
 
 D:\1_programmins\5.kkctools\src\components\tool\3d-print-cost-calculator\PrintCostCalculator.tsx
   11:3   warning  'filamentLengthFromGrams' is defined but never used         @typescript-eslint/no-unused-vars
@@ -197,5 +245,5 @@ D:\1_programmins\5.kkctools\src\lib\tvm-engine.test.ts
 D:\1_programmins\5.kkctools\src\lib\volume-units-engine.test.ts
   5:3  warning  'calculateCylinderVolume' is defined but never used  @typescript-eslint/no-unused-vars
 
-✖ 94 problems (0 errors, 94 warnings)
+✖ 120 problems (0 errors, 120 warnings)
 

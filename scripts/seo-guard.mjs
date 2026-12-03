@@ -162,8 +162,8 @@ for (const file of htmlFiles) {
   }
   if (faqCount > 5) {
     const msg = `[G1] ${routePath}: FAQ count ${faqCount} > 5`;
-    warnings.push(msg);
-    pageWarnings.push(`G1(FAQ:${faqCount})`);
+    errors.push(msg);
+    pageErrors.push(`G1(FAQ:${faqCount})`);
   }
   if (invisibleFaqCount > 0) {
     const msg = `[G2] ${routePath}: ${invisibleFaqCount} invisible FAQ answer(s) in schema`;

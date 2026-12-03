@@ -34,32 +34,8 @@ const faqs = [
     a: 'Amortization is the theoretical timeframe over which principal and interest payments are calculated to reach a zero balance (commonly 20, 25, or 30 years). The loan term is the actual duration of the legal loan contract before the entire remaining balance becomes due (typically 5, 7, or 10 years). When the term is shorter than the amortization, the unpaid balance must be paid in full at maturity as a balloon payment.',
   },
   {
-    q: 'What is a balloon payment?',
-    a: 'A balloon payment is the remaining unpaid principal balance due in a single lump sum at the end of a commercial loan term. For example, a $1,500,000 loan amortized over 25 years at 7% interest with a 10-year term leaves an unpaid balloon balance of approximately $1,179,501 when the loan contract matures.',
-  },
-  {
-    q: 'What does LTV mean?',
-    a: 'LTV stands for Loan-to-Value ratio. It measures the proportion of a commercial property’s appraised market value or purchase price financed through debt: LTV (%) = (Loan Amount ÷ Property Value) × 100. If you acquire a $2,000,000 retail building with a $1,500,000 mortgage, your LTV is exactly 75%. Each lender sets its own maximum LTV, so ask yours and enter it in the Max loan tab.',
-  },
-  {
     q: 'How much down payment do I need for a commercial property?',
     a: 'Down payment requirements equal 100% minus the lender’s maximum approved LTV. For a property with a 75% maximum LTV, a borrower must provide a 25% cash equity down payment. On a $2,000,000 asset, this requires $500,000 in equity plus additional capital for lender points, appraisal, environmental reports, and closing costs.',
-  },
-  {
-    q: 'What is DSCR and what do lenders look for?',
-    a: 'Debt Service Coverage Ratio (DSCR) measures the property’s ability to cover its annual mortgage debt service from Net Operating Income (NOI): DSCR = Annual NOI ÷ Annual Debt Service. Lenders set their own minimum DSCR; the higher the ratio above 1.00×, the bigger the buffer against vacancies or revenue drops.',
-  },
-  {
-    q: 'What is debt yield?',
-    a: 'Debt yield is the ratio of annual Net Operating Income (NOI) to total loan principal, expressed as a percentage: Debt Yield = (Annual NOI ÷ Loan Amount) × 100. Unlike DSCR, debt yield is independent of interest rates and amortization schedules. It tells the lender what their annual cash-on-cash return would be if they foreclosed on the property on day one. Lenders that use it set their own minimum.',
-  },
-  {
-    q: 'How much can I borrow for a commercial property?',
-    a: 'Your maximum commercial borrowing capacity is governed by the &ldquo;Underwriting Triad&rdquo;: 1) Max LTV limit; 2) Min DSCR requirement; and 3) Min Debt Yield hurdle. Lenders calculate your loan capacity under all three constraints, and whichever yields the lowest dollar figure is your binding maximum approved loan amount.',
-  },
-  {
-    q: 'What is an interest-only period?',
-    a: 'An interest-only (IO) period is a designated timeframe (often 12 to 36 months) during which borrower monthly payments cover accrued interest only, with zero reduction in loan principal. IO structures are standard in commercial construction loans and value-add bridge financing while properties undergo renovation or tenant stabilization.',
   },
   {
     q: 'Can I use this as a land payment calculator?',

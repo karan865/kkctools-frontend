@@ -26,36 +26,12 @@ export const metadata: Metadata = buildMetadata({
 
 const faqs = [
   {
-    q: 'How much epoxy resin do I need?',
-    a: 'Multiply length × width × coat thickness (all in inches) to get cubic inches. Divide by 1.8047 for US fluid ounces or by 231 for US gallons. Then add a waste allowance for what stays in the cups and runs off the edges; the calculator uses 10% by default, and you can change it.',
-  },
-  {
     q: 'What is the epoxy volume formula?',
     a: 'Rectangles: length × width × thickness. Circles: π × (diameter ÷ 2)² × thickness. Cylindrical molds: π × (diameter ÷ 2)² × height. One US fluid ounce is exactly 1.8046875 in³ (231 ÷ 128) and one cubic inch is exactly 16.387064 mL.',
   },
   {
-    q: 'How much epoxy do I need for a river table?',
-    a: 'Measure the river width at several points along its length and average them, multiply by the river length and the depth, then add any flood coat over the whole top. Our Epoxy River Table Calculator does this with multiple width readings and plans the pours.',
-  },
-  {
-    q: 'How thick should epoxy be, and do I need a seal coat?',
-    a: 'Follow your product’s label: it states the coat thickness it is made for and whether a seal coat is needed. Porous surfaces such as raw wood are often sealed first with a thin coat so air escaping from the pores doesn’t make bubbles in the main pour. Enter the thickness you plan to pour; the calculator works for any value.',
-  },
-  {
-    q: 'How much epoxy for a 24 × 24 in table?',
-    a: 'At 1/8 inch thick: 24 × 24 × 0.125 = 72 cubic inches = 39.9 US fluid ounces. With a 10% waste allowance that is 43.9 fl oz (about 1.30 liters), or about 22 fl oz each of resin and hardener for a 1:1 by-volume product.',
-  },
-  {
-    q: 'How many pours do I need for a deep project?',
-    a: 'Divide the total depth by the maximum pour depth on your resin’s technical data sheet and round up. Example: 2 inches deep with a product rated for 0.5-inch layers needs 4 pours. Don’t exceed the maker’s layer limit; thick pours of fast resin can overheat as they cure.',
-  },
-  {
     q: 'Can I measure epoxy by weight instead of volume?',
     a: 'Only if your product gives a weight ratio, or gives the density of each part so you can convert. Resin and hardener usually have different densities, so a 1:1 by-volume product is not 1:1 by weight. Enter both densities from the data sheet and the calculator gives the weights for you.',
-  },
-  {
-    q: 'How much extra epoxy should I add for waste?',
-    a: 'It depends on your setup: open edges that drip and lots of small mixing batches lose more than a sealed mold. The calculator starts at 10% and lets you add a separate edge-drip allowance; adjust both to match your past projects.',
   },
   {
     q: 'I know the area: how much resin do I need?',
@@ -64,10 +40,6 @@ const faqs = [
   {
     q: 'How do I calculate a 2:1 or 3:1 mix?',
     a: 'Add the ratio numbers to get the total parts. For 2:1 there are 3 parts: resin is 2/3 and hardener 1/3. For 3:1 there are 4 parts: resin 3/4, hardener 1/4. Example: 60 fl oz of a 2:1 mix is 40 fl oz of resin and 20 fl oz of hardener.',
-  },
-  {
-    q: 'How do I measure an irregular mold?',
-    a: 'Put the empty mold on a kitchen scale, zero it, fill the cavity with water to the depth you want and read the grams. One gram of water is about one milliliter, so the reading is the cavity volume in mL. Dry the mold completely before pouring resin.',
   },
   {
     q: 'How long does epoxy take to dry, and is it food safe?',

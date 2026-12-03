@@ -13,7 +13,8 @@ import JsonLd from '@/components/seo/JsonLd';
 import { buildMetadata } from '@/components/seo/buildMetadata';
 import { ROUTES } from '@/lib/routes';
 import { SITE_URL } from '@/config/site';
-import { GENRE_SLUGS, getGenreConfig } from '@/content/genres';
+import { GENRE_SLUGS, getGenreConfig } from '@/content/genres';import MadeBy from '@/components/seo/MadeBy';
+
 
 export const dynamicParams = false;
 
@@ -182,6 +183,7 @@ export default async function GenrePage({ params }: PageProps) {
       {/* FAQ Section */}
       <Section variant="surface">
         <Container size="prose">
+          <MadeBy />
           <Faq items={config.faq} title={`${config.h1.replace(' Band Name Generator', '')} Naming FAQ`} withSchema={true} />
         </Container>
       </Section>

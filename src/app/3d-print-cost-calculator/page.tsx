@@ -35,40 +35,12 @@ const faqs = [
     a: 'Divide the spool price by its weight in grams. A $20 spool of 1,000 g is 2¢ per gram; a $30 spool of 750 g is 4¢ per gram. Prices vary by brand, material and where you buy, so enter the price you actually paid rather than an average.',
   },
   {
-    q: 'How much electricity does a 3D printer use?',
-    a: 'It depends on the printer, the bed and nozzle temperatures, the room and whether it has an enclosure. The most reliable way is a plug-in power meter over a whole print: it gives kWh directly. Otherwise use the average watts from your printer’s spec sheet. Example: 120 W for 5 hours = 0.6 kWh; at $0.15 per kWh that is $0.09.',
-  },
-  {
-    q: 'How much should I charge for 3D printing services?',
-    a: 'Start from your full cost (material, power, machine wear, failures, labor, packaging), then add the markup your market will bear. There’s no single correct markup; check what comparable sellers charge for similar parts and lead times. The calculator shows your cost and the price at any markup you choose.',
-  },
-  {
     q: 'How do I calculate cost per hour for a 3D printer?',
     a: 'Divide the printer’s price by the hours you expect it to run before it needs replacing, then add any regular maintenance cost per hour. Example: a $300 printer expected to run 2,000 hours is $0.15 per hour; add your own figure for nozzles, belts and build plates.',
   },
   {
     q: 'What markup should I use for 3D prints?',
     a: 'It depends on your costs, your customers and your competition. Batch work for one client usually carries a lower markup than one-off custom parts that need design or finishing time. Use the calculator to see the price and profit at different markups, and remember markup is not margin: a 50% markup is a 33.3% margin.',
-  },
-  {
-    q: 'Is resin 3D printing more expensive than filament?',
-    a: 'Compare them per part with your own prices. Resin printing adds costs filament doesn’t have: wash liquid (for example isopropyl alcohol), vat film replacements, gloves and curing. Enter a wash-and-cure cost per print in Resin mode so the comparison is fair.',
-  },
-  {
-    q: 'How do I factor failed prints into pricing?',
-    a: 'Enter your own failure rate (the share of prints that fail). The calculator divides consumables by (1 − failure rate), so successful prints pay for the failed ones. Example: $1.50 of consumables with a 5% failure rate becomes $1.50 ÷ 0.95 = $1.58.',
-  },
-  {
-    q: 'How much does 1 kg of filament make?',
-    a: 'Divide the spool weight by the weight of one part as reported by your slicer, then allow for supports, purge and failed prints. Example: parts of 50 g each give at most 20 parts from 1,000 g, before any waste.',
-  },
-  {
-    q: 'How do I convert filament length in meters to grams?',
-    a: 'Grams = length × cross-section area × density. For 1.75 mm filament the area is π × (1.75 ÷ 2)² = 2.405 mm², so 1 meter is 2.405 cm³. Multiply by your filament’s density from the spool label or data sheet. Example: at 1.24 g/cm³ that is about 2.98 g per meter.',
-  },
-  {
-    q: 'Should I charge for labor when 3D printing?',
-    a: 'Yes. Slicing, bed preparation, removing parts and supports, finishing and packing all take your time. Time a few typical jobs and enter that labor time with your hourly rate.',
   },
   {
     q: 'What are the operating costs of running a 3D print farm?',

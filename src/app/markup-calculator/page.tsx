@@ -88,32 +88,8 @@ const faqs = [
     a: `To convert gross margin percentage (g) to markup percentage (m): Markup = (Margin ÷ (100 − Margin)) × 100. For example, a 50% margin equals (50 ÷ 50) × 100 = 100% markup. To convert markup (m) to gross margin (g): Margin = (Markup ÷ (100 + Markup)) × 100. For example, a 50% markup equals (50 ÷ 150) × 100 = 33.33% margin.`,
   },
   {
-    q: 'What does a 100% markup mean?',
-    a: `A 100% markup means you add 100% of the cost as profit, which exactly doubles the cost of the item. An item purchased for $50 with a 100% markup sells for $100. In retail terminology, this is known as keystone pricing, yielding an exact 50% gross margin and a 2.0× pricing multiplier.`,
-  },
-  {
-    q: 'What is keystone pricing?',
-    a: `Keystone pricing is a traditional retail pricing method where merchandise is priced at double the wholesale purchase price (a 100% markup, or a 2.0× multiplier). When a retailer buys a shirt at wholesale for $25 and prices it at $50, they are using keystone pricing. This 50% gross margin provides an operating cushion to cover store overhead, employee wages, and occasional clearance markdowns.`,
-  },
-  {
-    q: 'How much should I sell my product for?',
-    a: `To determine how much to sell your product for, first calculate your complete landed cost per unit (materials, manufacturing, packaging, inbound freight, and customs). Next, factor in platform or credit card transaction fees (e.g., 3% for payment processing or 15% for marketplaces). Finally, apply your target gross margin or markup: Selling Price = (Landed Cost × (1 + Markup% ÷ 100)) ÷ (1 − Platform Fee% ÷ 100). For example, a $40 landed product with a 50% markup on a platform with 10% transaction fees must sell for $66.67 to protect your target margin.`,
-  },
-  {
-    q: 'What is retail price?',
-    a: `Retail price (also called the selling price, sticker price, or MSRP) is the final price that an end-consumer pays when purchasing goods or services. It covers the retailer's wholesale inventory cost, shipping and operational overhead, and profit margin. Retail prices are usually quoted exclusive of sales tax in North America and inclusive of VAT or GST in the UK, Europe, Australia, and New Zealand.`,
-  },
-  {
-    q: 'Is markup calculated before or after VAT or sales tax?',
-    a: `Markup must always be calculated before VAT, GST, or sales tax (on the ex-tax price). Taxes belong to the government and do not represent business revenue or cost. Applying markup to tax-inclusive amounts inflates your cost basis and distorts profit reporting. Calculate your selling price ex-tax first: Price (ex-tax) = Cost × (1 + Markup%), and then append sales tax: Consumer Price (inc-tax) = Price (ex-tax) × (1 + Tax Rate%).`,
-  },
-  {
     q: 'How do card or marketplace fees change my price?',
     a: `Because payment processors (like Stripe or PayPal) and marketplaces (like Amazon or eBay) charge a percentage of the total final transaction value, subtracting fees after using a basic markup formula erodes your net profit. To maintain your desired markup on a product with landed cost C, target markup m, and fee rate f, use the gross-up formula: Price = (C × (1 + m)) ÷ (1 − f). For example, on a $40 cost with 50% target markup and a 10% fee, pricing at $66.67 ensures you receive exactly $60 after the $6.67 fee is deducted.`,
-  },
-  {
-    q: 'How do wholesale and retail markups stack?',
-    a: `In multi-tier distribution, markups compound sequentially along the supply chain. If a factory makes an item for $10 and applies a 100% markup, it sells to a wholesaler for $20. If the wholesaler applies a 50% markup, it sells to a retailer for $30. If the retailer applies a 100% keystone markup, the consumer pays $60. The total multiplier from factory cost to consumer price is 6.0× ($60 ÷ $10), because each tier calculates markup on its own acquisition cost.`,
   },
   {
     q: 'Can a service business or contractor use markup?',

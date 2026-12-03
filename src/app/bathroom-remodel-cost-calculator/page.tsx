@@ -58,28 +58,8 @@ const faqs = [
     a: `About ${$(half.total)} at mid-range for a 5 × 5 ft room with new plumbing. Half baths cost less mainly because there is no tub or shower; if the pipes stay where they are, plumbing — ${$(plumbing)} on average — can be much lower, so adjust that line.`,
   },
   {
-    q: 'How much does a primary (master) bathroom remodel cost?',
-    a: `A 10 × 13 ft primary bath with a freestanding tub and a separate shower comes to about ${$(primary.total)} at mid-range (${$(primary.budget)} with contingency). This Old House lists $22,370–$24,715 for primary baths of 130 sq ft and up before tub and shower upgrades.`,
-  },
-  {
-    q: 'How much does a tub-to-shower conversion cost?',
-    a: `On a 40 sq ft bathroom, choosing a walk-in shower instead of a tub/shower combo raises the estimate from ${$(ex.total)} to ${$(shower40)}, because This Old House’s average complete shower remodel is ${$(BATHING.shower.average)} against ${$(BATHING.combo.average)} for a combo unit.`,
-  },
-  {
-    q: 'What can I get for $5,000, $10,000 or $20,000?',
-    a: `Roughly: $5,000 covers a budget cosmetic refresh of a small bathroom (${$(cosmeticBasic)} for 40 sq ft); $10,000 covers a budget full remodel (${$(basicFull)}) or a mid-range refresh (${$(cosmetic)}); $20,000 covers a mid-range full remodel of most bathrooms up to about 100 sq ft (${$(quickRemodel(100).total)}).`,
-  },
-  {
-    q: 'How much contingency should I add?',
-    a: `This Old House recommends setting aside 20% for surprises such as rot under the floor, old wiring or pipes that must move. The calculator adds ${CONTINGENCY_PCT}% by default and shows the budget with and without it.`,
-  },
-  {
     q: 'What costs the most in a bathroom remodel?',
     a: `Plumbing (${$(plumbing)} on average) and a new walk-in shower (${$(BATHING.shower.average)}) are the biggest single lines, followed by cabinetry and drywall. Moving the toilet, shower or sink drain is what pushes plumbing up most.`,
-  },
-  {
-    q: 'Is a bathroom remodel worth it when selling?',
-    a: 'This Old House reports that a mid-range bathroom remodel recoups about 80% of its cost in resale value. The rest of the value is in your own use and comfort while you live there.',
   },
   {
     q: 'How accurate is a bathroom remodel calculator?',

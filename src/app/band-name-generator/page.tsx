@@ -13,7 +13,8 @@ import { buildMetadata } from '@/components/seo/buildMetadata';
 import { ROUTES } from '@/lib/routes';
 import { SITE_NAME, SITE_URL } from '@/config/site';
 import { BAND_NAME_IDEAS } from '@/content/pages/band-name-ideas';
-import styles from './page.module.css';
+import styles from './page.module.css';import MadeBy from '@/components/seo/MadeBy';
+
 
 export const metadata: Metadata = buildMetadata({
   title: ROUTES.bandNameGenerator.title,
@@ -44,26 +45,6 @@ const MAIN_FAQ_ITEMS: FaqItem[] = [
   {
     q: 'How do I check if a generated band name is already taken?',
     a: 'Click the availability search icon next to any generated name in our results table. This opens quick-launch lookup links for Google, Spotify, Bandcamp, and YouTube. In addition, search global social media handles on platforms like Instagram and TikTok, search domain registries for available web addresses, and consult your country trademark database.',
-  },
-  {
-    q: 'Can I legally use these names for my band or commercial release?',
-    a: 'You are welcome to use any name produced by this tool for your musical projects, album titles, or touring acts. However, this website does not provide legal advice. It remains your sole legal responsibility to ensure your selected moniker does not infringe on existing trademarks, copyrights, or registered business names in the territories where you perform and distribute music.',
-  },
-  {
-    q: 'Does this band name generator use AI or external server APIs?',
-    a: 'No, this tool does not use artificial intelligence, large language models, or remote API endpoints. Instead, it combines hand-picked word lists with genre-specific name patterns and picks them at random inside your browser, so nothing you type leaves your device.',
-  },
-  {
-    q: 'Where are my saved favorite band names stored?',
-    a: 'When you click the heart icon on any generated result, that name is stored privately in your browser local storage. We do not track or transmit your saved favorites to any server or third party. You can view, copy, or export your entire saved collection as a text file at any time from the Saved Favorites drawer below the tool.',
-  },
-  {
-    q: 'Can I generate names specifically tailored to my musical genre?',
-    a: 'Yes. Our generator features dedicated genre modes for Rock, Metal, Heavy Metal, Punk, Pop, K-pop, Boy Bands, and Indie. Each genre uses distinct vocabulary pools, thematic adjectives, rhythmic conventions, and syntax structures designed to match the authentic sonic identity of that musical tradition.',
-  },
-  {
-    q: 'How many names can I generate at once?',
-    a: 'You can choose to generate batches of 5, 10, or 20 names in a single click. The tool tracks names produced during your current session history to avoid repeating recent names, allowing you to cycle through dozens of fresh brainstorm batches in seconds.',
   },
 ];
 
@@ -417,6 +398,7 @@ export default function BandNameGeneratorPage() {
       {/* Structured FAQ Section */}
       <Section variant="surface">
         <Container size="prose">
+          <MadeBy />
           <Faq items={MAIN_FAQ_ITEMS} title="Band Name Generator FAQ" withSchema={true} />
         </Container>
       </Section>

@@ -26,47 +26,27 @@ export const metadata: Metadata = buildMetadata({
 
 export default function MetricConversionCalculatorPage() {
   const faqs = [
-    {
+  {
       q: 'How do I convert cm to inches (and back)?',
       a: 'To convert centimetres to inches, divide by 2.54 (or multiply by 0.393701). To convert inches to centimetres, multiply by exactly 2.54, as established by the 1959 International Yard and Pound Agreement.',
     },
-    {
-      q: 'How do I convert kg to pounds (and stone)?',
-      a: 'To convert kilograms to avoirdupois pounds, multiply by 2.20462 (or divide by the exact international factor 0.45359237). In the UK, 1 stone equals exactly 14 pounds (approx. 6.35029 kg).',
-    },
-    {
-      q: 'How do I convert Celsius to Fahrenheit?',
-      a: 'For absolute temperature points: °F = (°C × 9/5) + 32, and °C = (°F − 32) × 5/9. For example, 20 °C equals 68 °F, and 100 °C equals 212 °F (standard boiling point of water at 1 atm).',
-    },
-    {
-      q: 'What are the metric prefixes (kilo, centi, milli)?',
-      a: 'Standard SI metric prefixes are decimal powers of 10: kilo (k = 10³, 1,000×), hecto (h = 10², 100×), deka (da = 10¹, 10×), deci (d = 10⁻¹, 0.1×), centi (c = 10⁻², 0.01×), and milli (m = 10⁻³, 0.001×).',
-    },
-    {
-      q: 'US gallon vs imperial gallon: what’s the difference?',
-      a: 'A US liquid gallon is legally defined as exactly 231 cubic inches (approx. 3.78541 litres). An Imperial gallon is legally defined as exactly 4.54609 litres (approx. 277.42 cubic inches). Consequently, a US gallon is approximately 16.65% smaller than an Imperial gallon.',
-    },
-    {
+  {
       q: 'Why do area and volume conversions use squared or cubed factors?',
       a: 'Because area represents a two-dimensional quantity (length × width), its conversion factor is the square of the linear factor: (0.3048 m/ft)² = 0.09290304 m²/ft². Volume represents three dimensions, so its factor is cubed: (0.3048 m/ft)³ = 0.028316846592 m³/ft³.',
     },
-    {
+  {
       q: 'Fluid ounces vs ounces: what’s the difference?',
       a: 'A fluid ounce (fl oz) is a measure of liquid volume, whereas an avoirdupois ounce (oz) is a measure of weight/mass (28.3495 grams). In the US system, 1 fluid ounce of water weighs approximately 1.043 dry ounces.',
     },
-    {
+  {
       q: 'How do I convert feet and inches to metres?',
       a: 'Convert the feet and inches into total inches (feet × 12 + inches), then multiply by 0.0254 to obtain metres. For example, 5 ft 10 in equals 70 inches × 0.0254 = 1.778 metres.',
     },
-    {
-      q: 'Short ton vs long ton vs tonne?',
-      a: 'A US short ton equals 2,000 pounds (907.185 kg). A UK/Imperial long ton equals 2,240 pounds (1,016.047 kg). A metric tonne (symbol t) equals 1,000 kilograms (approx. 2,204.62 pounds).',
-    },
-    {
+  {
       q: 'Which conversion factors are exact?',
       a: 'Under the 1959 treaty and NIST standards, 1 inch = 25.4 mm (exact), 1 foot = 0.3048 m (exact), 1 yard = 0.9144 m (exact), 1 pound = 0.45359237 kg (exact), 1 US gallon = 231 in³ (exact), and 1 Imperial gallon = 4.54609 L (exact).',
     },
-  ];
+];
 
   return (
     <main className={`${styles.main} ${toolDisplayFont.variable} ${typo.scope}`}>

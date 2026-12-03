@@ -45,26 +45,6 @@ const faqs = [
     q: 'How many characters is 250, 500 or 1,000 words?',
     a: 'Under standard English averages (4.7 letters plus 1 space = 5.7 characters per word): 250 words yields approximately 1,425 characters with spaces (1,175 without spaces); 500 words yields approximately 2,850 characters with spaces (2,350 without spaces); and 1,000 words yields approximately 5,700 characters with spaces (4,700 without spaces).',
   },
-  {
-    q: 'Why do different tools give different answers?',
-    a: 'They assume different average word lengths, and some leave spaces out. Our formula is on the page (4.7 letters + 1 space by default), the result comes with a range, and you can measure your own writing instead.',
-  },
-  {
-    q: 'Do emoji count as one character or two?',
-    a: 'In our human-centric character counter, each visible emoji symbol (such as 👋 or 🚀) counts as exactly 1 character, matching Unicode extended grapheme cluster specifications. Keep in mind that specialized platforms (such as X/Twitter) weight emoji as 2 characters, while backend databases count the underlying UTF-8 storage bytes (often 4 bytes per emoji).',
-  },
-  {
-    q: 'How do I fit an application’s strict character limit?',
-    a: 'Cut filler first: change in order to into to, and due to the fact that into because. Then replace phrases with single verbs (make a decision becomes decide) and drop adverbs that add nothing. Paste the draft into Check My Text to see the characters left; anything past the limit is highlighted.',
-  },
-  {
-    q: 'Is the average word length different in other languages?',
-    a: 'Yes. Set the average yourself, or paste a sample in the language you write in and let the tool measure it.',
-  },
-  {
-    q: 'How long is 3,000 characters?',
-    a: 'About 526 words with spaces, which is about 1.05 pages single-spaced or 2.1 double-spaced at 500 words per page.',
-  },
 ];
 
 const sample500 =

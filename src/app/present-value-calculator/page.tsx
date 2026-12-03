@@ -33,10 +33,6 @@ const FAQS = [
     a: 'The Effective Annual Rate (EAR) formula converts a nominal APR with intra-year compounding into its true effective annualized rate: EAR = (1 + r/m)^m − 1, where r is nominal APR and m is compounding cycles per year. For example, 6% compounded monthly yields EAR = (1 + 0.06/12)¹² − 1 = 6.168%. To convert between APR and EAR/APY automatically, use our Compound Interest Calculator.',
   },
   {
-    q: 'What is the PV formula?',
-    a: 'The standard Present Value formula for a single future sum is PV = FV ÷ (1 + r)ⁿ, where PV is present value, FV is future value, r is the discount rate per period (as a decimal), and n is the total number of discounting periods. If compounding occurs m times per year, the formula becomes PV = FV ÷ (1 + r/m)^(m×t).',
-  },
-  {
     q: 'How do I calculate present value by hand?',
     a: 'To calculate present value manually: 1) Express your annual discount rate as a decimal (e.g. 6% = 0.06). 2) Add 1 to the discount rate (1 + 0.06 = 1.06). 3) Raise that sum to the power of the number of years (1.06¹⁰ ≈ 1.7908). 4) Divide your future cash receipt by that result ($10,000 ÷ 1.7908 = $5,583.95).',
   },
@@ -45,32 +41,8 @@ const FAQS = [
     a: 'A present value table (also known as a discount table) lists pre-calculated discount factors [1 ÷ (1 + r)ⁿ] across a grid of interest rates (columns) and time periods (rows). To find the present value of any future sum, locate the intersection of your interest rate and period, then multiply that 4-decimal factor by your future dollar amount.',
   },
   {
-    q: 'How do I calculate the PV of an annuity?',
-    a: 'The present value of an ordinary annuity is calculated as PV = PMT × [(1 − (1 + r)⁻ⁿ) ÷ r], where PMT is the regular periodic cash payment, r is the discount rate per period, and n is the number of payments. For an annuity due (where payments occur at the beginning of each period), multiply the final result by (1 + r).',
-  },
-  {
     q: 'What is the difference between an ordinary annuity and an annuity due?',
     a: 'In an ordinary annuity, payments occur at the end of each period (common for bonds, bank loans, and traditional mortgages). In an annuity due, payments occur at the start of each period (common for apartment rent, leases, and insurance premiums). Because annuity due payments are received earlier, each payment is discounted one period less, making an annuity due worth (1 + r) times more than an equivalent ordinary annuity.',
-  },
-  {
-    q: 'How do I calculate NPV?',
-    a: 'Net Present Value (NPV) is calculated by summing the discounted present values of all expected future cash inflows and subtracting the initial investment outlay: NPV = ∑ [CFₜ ÷ (1 + r)ᵗ] − Initial Outlay. A positive NPV indicates that the investment generates a return exceeding the hurdle rate, creating net economic value for the business.',
-  },
-  {
-    q: 'PV vs NPV: what is the difference?',
-    a: 'Present Value (PV) measures the current discounted worth of incoming future cash flows without accounting for what you paid to acquire them. Net Present Value (NPV) takes that PV and explicitly subtracts the initial cash cost (outlay). While PV is always positive for positive cash inflows, NPV can be positive, zero, or negative.',
-  },
-  {
-    q: 'Can NPV be negative? What does it mean?',
-    a: 'Yes, NPV is negative whenever the discounted present value of future cash inflows is less than the initial cash required to launch the project. A negative NPV does not necessarily mean the project loses money in absolute accounting terms; rather, it means the project fails to deliver your required minimum hurdle rate of return.',
-  },
-  {
-    q: 'NPV vs IRR: which metric should I use?',
-    a: 'NPV measures the absolute dollar value created by an investment, while IRR measures the percentage rate of return at which NPV equals zero. Corporate finance standards prioritize NPV when evaluating mutually exclusive projects because IRR assumes cash inflows can be reinvested at the IRR itself (which is often unrealistic) and can produce distorted rankings for projects of different sizes.',
-  },
-  {
-    q: 'Why is my Excel NPV formula giving the wrong number?',
-    a: 'The most common mistake in spreadsheets is including Year 0 (the initial outflow) inside Excel’s =NPV() function. Excel’s NPV formula treats the very first argument as Period 1, meaning it mistakenly discounts your immediate initial investment by one year. The correct formula is always: =NPV(rate, inflows_range) − initial_outlay, keeping the initial cost outside the function.',
   },
   {
     q: 'What discount rate should I choose (WACC)?',

@@ -33,16 +33,8 @@ const FAQS = [
     a: 'Investment returns are calculated using compound interest formulas combining initial principal and regular contributions: FV = PV × (1 + r/m)^(m×t) + PMT × [((1 + r/m)^(m×t) − 1) ÷ (r/m)]. For example, investing a $10,000 lump sum plus $300 per month for 20 years at an assumed 7.0% nominal return compounded monthly yields approximately $196,665 total accumulated capital from $82,000 in total out-of-pocket contributions.',
   },
   {
-    q: 'What return should I use for the S&P 500?',
-    a: 'There is no correct number: future returns are unknown, and this page doesn’t quote historical averages it can’t compute from a dated dataset. Choose an assumption you can defend, then test a lower one with the Compare tab or the quick-rate chips. Past performance does not guarantee future results, and this is not investment advice.',
-  },
-  {
     q: 'How do I calculate money market interest?',
     a: 'To calculate money market interest, convert the stated Annual Percentage Yield (APY) into an effective monthly compounding rate using: r_monthly = (1 + APY)^(1/12) − 1. For example, a $25,000 balance in a money market account paying a 4.50% APY generates exactly $1,125.00 in total interest over 12 months with no additional deposits, resulting in an ending cash balance of $26,125.00.',
-  },
-  {
-    q: 'How do T-bill yields work?',
-    a: 'U.S. Treasury bills (T-bills) do not pay regular coupon interest; instead, they are sold at a discount to their face (par) value and mature at full face value. The Treasury Discount Rate is calculated on a 360-day bank basis: Discount Rate = [(Face − Price) ÷ Face] × (360 ÷ Days). The Investment Yield (Coupon Equivalent Yield) standardizes returns on a 365-day basis: Investment Yield = [(Face − Price) ÷ Price] × (365 ÷ Days). For a 26-week ($10,000 par) bill purchased for $9,750 with 182 days to maturity, the discount rate is 4.945% and the investment yield is 5.142%.',
   },
   {
     q: 'Do investment fees really make a big difference?',
@@ -53,20 +45,8 @@ const FAQS = [
     a: 'An inflation-adjusted (real) return reflects the true purchasing power of your future wealth by discounting future dollars against consumer price increases: Real FV = Nominal FV ÷ (1 + Inflation Rate)^Years. If a $20,000 investment grows nominally to $36,388 over 10 years at a 6.0% return, 3.0% annual inflation reduces its purchasing power in today’s dollars to $27,076.',
   },
   {
-    q: 'Lump sum or monthly investing: which grows more?',
-    a: 'With a steady positive assumed return, investing a lump sum earlier grows more than spreading the same money out, because it is invested for longer (the calculator shows the difference). However, monthly dollar-cost averaging minimizes the psychological regret of investing immediately prior to a market correction and provides disciplined savings habits.',
-  },
-  {
     q: 'Can I use this as a Roth IRA return calculator?',
     a: 'Yes. You can use the Projection tab to model Roth IRA portfolio growth by setting your starting balance, annual contributions (up to IRS statutory limits), assumed return, and years to retirement. Because qualified Roth IRA distributions are completely tax-free in retirement, set the Tax Drag field to 0% to reflect pure tax-sheltered compounding.',
-  },
-  {
-    q: 'Can I model regular withdrawals?',
-    a: 'Yes. The Projection tab includes an optional monthly withdrawal field to simulate portfolio decumulation, supplemental retirement income, or periodic distributions. If your monthly withdrawals exceed investment growth plus contributions, your ending balance will decline over time.',
-  },
-  {
-    q: 'Is this tool providing financial or investment advice?',
-    a: 'No. This calculator is strictly an educational tool provided for illustrative scenario planning. It does not provide personalized investment advice, tax counseling, or endorse specific securities. Equity investments involve risk of loss, including loss of principal capital. Consult a qualified, fiduciary financial advisor or tax specialist before making investment decisions.',
   },
 ];
 

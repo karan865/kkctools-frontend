@@ -96,28 +96,8 @@ const faqs = [
     a: `At ${cov1} sq ft per gallon, 5 gallons covers about ${n(pailOne)} sq ft in one coat, or about ${n(pailTwo)} sq ft in two coats (with the second coat going ${DEFAULT_STAIN.secondCoatFactor}× further), after a 10% allowance for waste.`,
   },
   {
-    q: 'Do I need two coats of deck stain?',
-    a: 'Many semi-transparent and solid stains are made to go on as two thin coats — BEHR asks for two thin coats on its stain-and-sealer products — while some penetrating oils are one-coat products. Follow your can. Two thin coats look more even than one heavy coat that stays tacky.',
-  },
-  {
-    q: 'How much stain do I need for deck railings?',
-    a: `More than most people expect, because every post, rail and baluster has four sides. A 40 ft railing, 36 in high, with 4×4 posts every 6 ft, two rails and 2×2 balusters has about ${n(rail40.total)} sq ft of wood (${rail40.postCount} posts and ${rail40.balusterCount} balusters) — two coats of semi-transparent stain need about ${n(railRows[1].gal, 2)} gallons.`,
-  },
-  {
     q: 'How much does it cost to stain a deck?',
     a: `Doing it yourself, a 20 × 20 ft deck costs about ${$(d20.diyTotal)} in stain and cleaner at $${C.pricePerGal} a gallon. Hiring a pro adds labour — Angi’s 2026 data puts it at about $1–$2.50 per sq ft — so the same deck comes to roughly ${$(d20.proTotal)} with washing at our default rates.`,
-  },
-  {
-    q: 'Does old or rough wood need more stain?',
-    a: `Yes. Grey, weathered wood and rough-sawn boards soak up stain. The calculator multiplies the label coverage by ${CONDITION_FACTOR.weathered} for weathered wood and ${CONDITION_FACTOR.rough} for rough-sawn — the second figure comes from a brand that lists rough and smooth coverage separately (Duckback SuperDeck).`,
-  },
-  {
-    q: 'Does spraying use more stain than brushing?',
-    a: `Usually, because of overspray and the stain you back-brush into the boards. The calculator adds ${METHOD_WASTE.spray}% for a sprayer and ${METHOD_WASTE.brush}% for a brush, roller or pad — on the example deck that is ${n(spray.needGal, 2)} gallons instead of ${n(ex.needGal, 2)}.`,
-  },
-  {
-    q: 'How much deck cleaner do I need?',
-    a: `Olympic lists about 250–350 sq ft per gallon for its ready-to-use deck cleaner. At ${C.cleanerCoverage} sq ft per gallon the example deck needs ${ex.cleanerGal} gallons. Concentrates go much further once mixed — read the dilution on the label.`,
   },
 ];
 

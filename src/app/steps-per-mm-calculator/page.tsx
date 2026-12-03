@@ -26,36 +26,8 @@ export const metadata: Metadata = buildMetadata({
 
 const faqs = [
   {
-    q: 'How do I calculate steps per mm for a GT2 belt with a 20-tooth pulley?',
-    a: 'For a standard 1.8° stepper motor (200 full steps/rev) running at 16 microsteps with a GT2 belt (2 mm pitch) and 20-tooth pulley: Steps/mm = (200 × 16) ÷ (2 × 20) = 3,200 ÷ 40 = 80.00 steps per mm.',
-  },
-  {
-    q: 'How do I calculate steps per mm for a lead screw (T8, multi-start)?',
-    a: 'For a standard T8x8 lead screw (8 mm linear lead per revolution) with a 1.8° motor at 16 microsteps: Steps/mm = (200 × 16) ÷ 8 = 3,200 ÷ 8 = 400.00 steps per mm. For a T8x4 screw (4 mm lead), steps/mm is 800.00.',
-  },
-  {
     q: 'How do I calibrate extruder e-steps?',
     a: 'Measure and mark 120 mm on your filament from the extruder entrance. Command the printer to extrude 100 mm (G1 E100 F100). Measure the remaining distance from the entrance to your mark. If 25 mm remains, the printer extruded 95 mm (120 − 25). Calculate: New E-steps = Current E-steps × (100 ÷ Actual Extruded).',
-  },
-  {
-    q: 'What is microstepping, and which setting should I use?',
-    a: 'Microstepping electronically divides full mechanical motor steps by varying coil current sine waves, increasing positioning resolution and reducing mechanical vibration and noise. 1/16 microstepping is the industry standard for 8-bit and 32-bit motion boards. Higher microstepping (1/32, 1/64) runs quieter but increases step pulse frequency on your microcontroller.',
-  },
-  {
-    q: 'How do I convert steps/mm to Klipper rotation_distance?',
-    a: 'In Klipper firmware: rotation_distance = (full_steps_per_rotation × microsteps) ÷ steps_per_mm. For an 80 steps/mm axis with a 200-step motor and 16 microsteps: rotation_distance = (200 × 16) ÷ 80 = 40.000.',
-  },
-  {
-    q: 'How do I save new values (M92, M500, M503)?',
-    a: 'In Marlin or RepRapFirmware, send M92 followed by the axis letter and value (e.g. M92 E97.89), then send M500 to save the values to non-volatile EEPROM memory. Send M503 to verify that the stored settings loaded properly.',
-  },
-  {
-    q: 'My parts are too big or too small: should I raise or lower steps/mm?',
-    a: 'If a printed 20 mm test cube measures too small (e.g. 19.8 mm), you must RAISE your steps per mm so the axis moves further. If the cube measures too large (e.g. 20.2 mm), LOWER your steps per mm: New Steps = Current Steps × (Commanded ÷ Measured). Always check belt tension and eliminate mechanical backlash before altering linear axis steps.',
-  },
-  {
-    q: 'What are the default e-steps for my printer?',
-    a: 'Read the value your printer actually uses: send M503 (Marlin) and look for the E value on the M92 line, or check printer.cfg (Klipper). Defaults differ between printers, extruders and firmware builds, so don’t copy a number from another machine. If you know your extruder’s gear ratio and drive-gear diameter, the From hardware tab works out a starting value.',
   },
   {
     q: 'Should I calibrate e-steps hot or cold?',

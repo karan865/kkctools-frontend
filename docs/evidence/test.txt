@@ -8,6 +8,6 @@
 
  Test Files  115 passed (115)
       Tests  1387 passed (1387)
-   Start at  14:11:35
-   Duration  6.56s (transform 11.35s, setup 0ms, import 17.28s, tests 8.43s, environment 27ms)
+   Start at  14:32:52
+   Duration  6.64s (transform 13.04s, setup 0ms, import 19.88s, tests 8.57s, environment 32ms)
 

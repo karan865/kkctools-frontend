@@ -77,31 +77,7 @@ const jsonLd = [
           '@type': 'Answer',
           text: 'A cubic yard of typical finished organic compost weighs between 1,200 and 1,600 pounds (0.60 to 0.80 US short tons), with an average density of roughly 1,300 lbs per cubic yard (approx. 48 lbs per cubic foot), depending on moisture level.',
         },
-      },
-      {
-        '@type': 'Question',
-        name: 'Can I plant directly in 100% pure compost?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'While seeds will sprout and grow in pure compost, plants perform substantially better in a balanced soil blend. Pure compost can hold excessive moisture, shrink over time, and lacks structural mineral anchor particles. For raised beds, use 33% compost blended with 33% peat moss (or coconut coir) and 33% coarse horticultural vermiculite.',
-        },
-      },
-      {
-        '@type': 'Question',
-        name: 'When is the best time of year to apply compost?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'The two premier seasons for applying compost are early Spring (2 to 3 weeks before planting spring seeds and transplants) and mid-Autumn (after clearing out summer crops), allowing winter moisture to incorporate nutrients deep into root zones.',
-        },
-      },
-      {
-        '@type': 'Question',
-        name: 'Is mushroom compost safe for all garden plants?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'Mushroom compost is an outstanding, calcium-rich soil amendment for heavy clay soils and vegetable crops. However, because it contains higher levels of soluble salts and has a slightly alkaline pH (7.2 to 7.8), you should avoid using it around acid-loving plants such as blueberries, azaleas, and rhododendrons.',
-        },
-      },
+      },
       {
         '@type': 'Question',
         name: 'What is the difference between compost and mulch?',

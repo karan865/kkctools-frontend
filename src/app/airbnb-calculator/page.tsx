@@ -26,14 +26,6 @@ export const metadata: Metadata = buildMetadata({
 
 const faqs = [
   {
-    q: 'How do I calculate Airbnb profit?',
-    a: `To calculate short-term rental profit accurately, subtract all platform fees, direct turnover expenses, fixed monthly overhead, and financing debt from gross guest revenue. The core formula is: Net Cash Flow = (Booked Nights × Average Daily Rate + Cleaning Fees Collected + Other Income) − Platform Host Fees − Turnover Cleanings & Supplies − Maintenance Reserve − Fixed Bills (Utilities, Wi-Fi, STR Insurance, Permits) − Mortgage Debt Service or Master Lease Rent. In our verified benchmark, a property at $180/night and 65% occupancy generates $49,822.50 in gross revenue, pays $16,623.30 in total operating costs, and yields $11,599.20 in annual cash flow ($966.60/month) after an $1,800/month mortgage payment.`,
-  },
-  {
-    q: 'How much can I make on Airbnb?',
-    a: `Your actual Airbnb earnings depend strictly on three variables: your Average Daily Rate (ADR), your annual occupancy percentage, and your total operating expense structure. Rather than relying on generic national averages that obscure local market realities, research live comparable listings on Airbnb or Vrbo in your immediate sub-market across both peak season and off-season. Multiply your realistic expected occupancy by 365 to determine booked nights, multiply by ADR, and subtract true operating expenses. Enter every running cost in the calculator, because they take a large share of revenue before the mortgage is paid.`,
-  },
-  {
     q: 'How do I estimate vacation rental income?',
     a: `To estimate vacation rental revenue: 1) Identify 3 to 5 active competitor listings with identical bedroom counts, bathroom counts, and amenity quality within 0.5 miles of your property; 2) Review their public booking calendars to observe weekend versus weekday pricing and minimum stay requirements; 3) Estimate occupancy for peak and off-peak seasons from those calendars; 4) Calculate gross nightly revenue; 5) Add cleaning fees charged to guests; and 6) Deduct your platform’s current host fee (check the platform’s fee page).`,
   },
@@ -42,28 +34,8 @@ const faqs = [
     a: `Yes. Unlike many promotional short-term rental calculators that only display gross booking volume or omit recurring operational expenses, this calculator models the full institutional profit waterfall: platform host fees (enter your platform’s current fee), actual turnover cleaner fees, guest supplies (coffee, toiletries, paper products), a 5% ongoing maintenance reserve, fixed monthly utilities (power, natural gas, water, trash), high-speed Wi-Fi, commercial STR liability insurance, municipal permit fees, and financing debt service or master lease arbitrage rent.`,
   },
   {
-    q: 'Is Airbnb more profitable than a long-term rental?',
-    a: `Short-term rentals frequently generate 1.5× to 2.5× the gross top-line revenue of a traditional 12-month residential lease on the same property. However, STRs incur significantly higher operating costs—including full utility bills, frequent turnover cleaning, consumables restocking, commercial insurance premiums, and platform commissions. In our verified comparison, a property generating $4,151/month gross on Airbnb netting $966.60/month cash flow compares to the same home generating $2,400/month long-term rent netting $183.60/month after standard management and vacancy reserves—delivering an extra $783/month in cash flow for the active host.`,
-  },
-  {
-    q: 'What is break-even occupancy?',
-    a: `Break-even occupancy is the minimum percentage of calendar nights you must book each year to generate enough contribution margin to cover 100% of your fixed operating expenses and debt service, resulting in exactly zero cash flow. In our standard benchmark ($5,520 in fixed bills plus $21,600 in annual mortgage debt), the property requires a 45.53% break-even occupancy (166 booked nights). Any booking beyond the 167th night generates pure net profit.`,
-  },
-  {
-    q: 'What is a good occupancy rate for a short-term rental?',
-    a: `There is no single good occupancy rate: it depends on the market, the season and your pricing, and we don’t print averages we can’t cite. Compare your result with the break-even occupancy shown by the calculator and with the booked calendars of comparable listings. Leisure markets tend to be more seasonal than city or business-travel markets. Pricing strategy should dynamically balance ADR against occupancy to maximize RevPAR (Revenue Per Available Night).`,
-  },
-  {
-    q: 'How does Airbnb rental arbitrage work?',
-    a: `Rental arbitrage is an investment strategy where an operator signs a long-term commercial or residential lease with a property owner (with explicit written contractual permission to sublease) and furnishes the space to host short-term or mid-term guests. The operator does not purchase real estate or take on a mortgage; instead, they invest $5,000 to $12,000 in furnishings, decor, and security deposits. Profit equals gross guest revenue minus operating expenses and the monthly fixed rent paid to the landlord.`,
-  },
-  {
     q: 'Does this calculator work for Vrbo and other booking platforms?',
     a: `Yes. The underlying mathematical model applies universally to Airbnb, Vrbo, Booking.com, and direct booking websites. Simply adjust the platform host fee percentage input: standard Airbnb host split-fee is typically 3%, Airbnb host-only fee is 14% to 16%, and Vrbo charges approximately 5% plus 3% credit card processing for pay-per-booking listings. Enter your specific platform fee to see exact net proceeds.`,
-  },
-  {
-    q: 'Do I have to collect and remit occupancy tax?',
-    a: `In many jurisdictions, major platforms like Airbnb and Vrbo automatically collect state and municipal Transient Occupancy Tax (TOT), lodging taxes, or sales taxes from the guest at checkout and remit them directly to state and local tax authorities on your behalf. However, in certain cities, counties, or unincorporated areas, hosts are required to register for an STR tax certificate and manually collect and remit local lodging taxes. Check your municipal code; our calculator provides an occupancy tax input for hosts who remit directly.`,
   },
   {
     q: 'How much does it cost to furnish a short-term rental, and when does it pay back?',

@@ -24,48 +24,16 @@ export const metadata: Metadata = buildMetadata({
 
 const FAQ_ITEMS = [
   {
-    q: 'What is standard deviation, and what does it measure?',
-    a: 'Standard deviation is a fundamental statistical metric that quantifies the dispersion or spread of data points around their arithmetic mean. A low standard deviation indicates that values cluster tightly near the mean, while a high standard deviation reveals greater dispersion and variability across the dataset.',
-  },
-  {
     q: 'What is the difference between sample and population standard deviation?',
     a: 'Population standard deviation (σ) is used when you possess the complete dataset for an entire group, dividing the sum of squared deviations by N. Sample standard deviation (s) applies when your data is a random subset of a larger population, dividing by n − 1 (Bessel’s correction). That makes the sample variance an unbiased estimate of the population variance; the sample SD is still very slightly low on average.',
-  },
-  {
-    q: 'What is Bessel’s correction, and why do we divide by n − 1?',
-    a: 'When estimating population variance from a sample, the sample mean naturally sits closer to sample observations than the true population mean does. Dividing by n would systematically underestimate variance. Dividing by n − 1 (the degrees of freedom) expands the calculated variance slightly, correcting this negative bias.',
-  },
-  {
-    q: 'What is variance, and how does it relate to standard deviation?',
-    a: 'Variance is the average of squared deviations from the mean (s² or σ²). Standard deviation is simply the positive square root of variance: s = √s². While variance measures dispersion in squared units (e.g., dollars squared), standard deviation restores the measurement to the original unit (e.g., dollars), making it directly interpretable.',
-  },
-  {
-    q: 'What is standard error of the mean (SE)?',
-    a: 'Standard error of the mean (SE = s ÷ √n) measures the precision of the sample mean as an estimate of the true population mean. It reflects how much the sample mean would vary if you repeatedly drew new random samples of size n from the population.',
-  },
-  {
-    q: 'What is the empirical rule (68-95-99.7 rule)?',
-    a: 'For data that follows an approximately bell-shaped normal distribution, approximately 68.27% of observations fall within one standard deviation of the mean (μ ± 1σ), approximately 95.45% fall within two standard deviations (μ ± 2σ), and approximately 99.73% fall within three standard deviations (μ ± 3σ).',
   },
   {
     q: 'What is a z-score, and how is it calculated?',
     a: 'A z-score (standard score) indicates how many standard deviations an individual observation lies above or below the mean: z = (x − x̄) ÷ s. A z-score of 0 is exactly at the mean, +2.0 indicates two standard deviations above the mean, and −1.5 indicates 1.5 standard deviations below the mean.',
   },
   {
-    q: 'Can standard deviation ever be negative or zero?',
-    a: 'Standard deviation can never be negative because squared deviations and square roots are non-negative in real numbers. Standard deviation is zero if and only if all numbers in the dataset are completely identical (e.g., 7, 7, 7, 7), representing zero dispersion.',
-  },
-  {
     q: 'What is the coefficient of variation (CV)?',
     a: 'The coefficient of variation (CV = (s ÷ x̄) × 100%) expresses standard deviation as a percentage of the mean. It allows researchers to compare relative variability between datasets with vastly different scales or measurement units.',
-  },
-  {
-    q: 'How do I calculate standard deviation by hand?',
-    a: 'First calculate the arithmetic mean (x̄). Subtract the mean from each data point to get its deviation, square every deviation, and sum all squared deviations (SS). Divide SS by n − 1 for a sample (or N for a population) to get the variance, then take the square root of the variance.',
-  },
-  {
-    q: 'How do I find mean, median, and mode?',
-    a: 'To find the mean, sum all values and divide by the count n. To find the median, sort the values from lowest to highest and take the middle value (or the average of the two middle values when n is even). The mode is the value that appears most frequently; a dataset can have one mode, multiple modes, or no mode if every value appears equally often.',
   },
   {
     q: 'How do I calculate standard deviation from a frequency table or grouped data?',

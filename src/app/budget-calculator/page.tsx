@@ -31,18 +31,6 @@ export const metadata: Metadata = buildMetadata({
 
 const FAQ_ITEMS = [
   {
-    q: 'What is the 50/30/20 rule?',
-    a: 'The 50/30/20 rule is a popular budgeting framework that allocates after-tax income into three broad buckets: 50% for essential needs (housing, utilities, groceries), 30% for discretionary wants (dining out, entertainment), and 20% for financial goals (emergency savings, debt elimination).',
-  },
-  {
-    q: 'How do I make a budget step by step?',
-    a: 'Calculate your total monthly take-home pay, list all fixed and variable monthly expenses, tag each expense into needs, wants, or savings, compare your percentages against a benchmark rule like 50/30/20, and adjust discretionary spending to eliminate shortfalls.',
-  },
-  {
-    q: 'What counts as a need vs. a want?',
-    a: 'Needs represent non-negotiable living obligations required to maintain employment and basic health: rent/mortgage, minimum debt payments, utilities, basic groceries, and insurance. Wants represent optional choices: streaming subscriptions, dining out, recreation, and vacations.',
-  },
-  {
     q: 'How do I budget with irregular or freelance income?',
     a: 'Base your baseline monthly spending plan on your lowest-earning month from the prior year. When higher-earning months occur, route all surplus earnings into a dedicated buffer account or sinking fund to smooth lean periods.',
   },
@@ -59,20 +47,8 @@ const FAQ_ITEMS = [
     a: 'Then the 50/30/20 split will show a gap on Needs. You can compare another split in the Compare tab (for example 60/20/20 or 70/20/10), trim wants, or work on lowering fixed costs over time. These splits are planning guides, not rules.',
   },
   {
-    q: 'What is the 70/20/10 rule?',
-    a: 'The 70/20/10 rule allocates 70% to daily living expenses (needs plus basic wants), 20% to savings and debt reduction, and 10% to donations or investments. It is one alternative to 50/30/20; use whichever split fits your plan.',
-  },
-  {
-    q: 'Is there a free budget worksheet I can print?',
-    a: 'Yes. Use our Print Budget Worksheet button to generate a clean, printer-optimized physical ledger sheet formatted for standard Letter and A4 paper.',
-  },
-  {
     q: 'Can I use this calculator as an Excel budget template?',
     a: 'Yes. Click Download Spreadsheet (.CSV) to export your exact income sources, itemized bills, and 50/30/20 variance calculations into a universal CSV spreadsheet compatible with Microsoft Excel, Google Sheets, and Apple Numbers.',
-  },
-  {
-    q: 'How often should I review and update my monthly budget?',
-    a: 'Review your budget at the start of each month to reconcile actual spending against your targets and account for seasonal expenses, insurance renewals, or changes in pay frequency.',
   },
 ];
 

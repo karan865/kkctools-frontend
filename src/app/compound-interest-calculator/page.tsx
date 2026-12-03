@@ -45,36 +45,8 @@ const FAQS = [
     a: 'To calculate interest compounded monthly, set n = 12 in the compounding formula: A = P × (1 + r/12)^(12×t). For example, $10,000 at 5% compounded monthly for 10 years equals $10,000 × (1 + 0.05/12)^120 = $16,470.09. If you also make monthly contributions PMT, multiply PMT by [((1 + r/12)^120 − 1) ÷ (r/12)].',
   },
   {
-    q: 'Is daily compounding much better than monthly?',
-    a: 'Daily compounding produces higher returns than monthly compounding, but the dollar difference is surprisingly modest. For example, $10,000 invested at 5% for 10 years yields $16,470.09 compounded monthly versus $16,486.65 compounded daily (365 days)—an advantage of only $16.56 over an entire decade. Compounding frequency cannot compensate for a low interest rate.',
-  },
-  {
-    q: 'What does compounded continuously mean?',
-    a: 'Continuous compounding represents the mathematical upper bound where interest compounds every infinitesimal fraction of a second. It is calculated using Euler’s constant e (approx. 2.71828): A = P × e^(r×t). Even with infinite compounding cycles, the final return is only marginally higher than daily compounding (e.g. $16,487.21 vs $16,486.65 on $10,000 over 10 years).',
-  },
-  {
     q: "What's the difference between simple and compound interest?",
     a: 'Simple interest pays returns exclusively on the original principal: Total = P × (1 + r×t). Compound interest pays returns on both the principal and all previously accumulated interest. Over short horizons (e.g. 1 year), the difference is negligible, but over 10 to 30 years, compound interest generates vastly superior total wealth.',
-  },
-  {
-    q: 'APR vs APY: which should I enter?',
-    a: 'Enter APR (Annual Percentage Rate) when quoting nominal contractual interest before compounding, common for bank certificates and loans. Enter APY (Annual Percentage Yield) when using the effective annual return that already accounts for compounding. If your bank states an APY of 5.12%, our calculator lets you toggle "Quoted as APY" to prevent double-counting compounding.',
-  },
-  {
-    q: 'How long does it take money to double? (Rule of 72 vs exact)',
-    a: 'The Rule of 72 provides a quick mental estimate: Years ≈ 72 ÷ Interest Rate (e.g., 72 ÷ 5 = 14.4 years). The mathematically exact doubling time is calculated as ln(2) ÷ ln(1 + APY). At 5% APR compounded monthly (5.116% APY), exact doubling takes 13.89 years, showing that the Rule of 72 is accurate within a few months.',
-  },
-  {
-    q: 'How much do I need to save each month to reach $X?',
-    a: 'To find your required monthly savings, switch to the "Savings Goal Solver" tab. The calculator inverts the future value annuity formula: PMT = (Target − P×(1+r/n)^(nt)) ÷ [((1+i)^(mt) − 1) ÷ i]. For instance, starting with $10,000, you need to save $450.81 per month at 7% return to reach $100,000 in 10 years.',
-  },
-  {
-    q: 'How does inflation affect my savings?',
-    a: 'Inflation diminishes the future purchasing power of your money. While your nominal dollar balance may grow to $47,526.55, a 2.5% annual inflation rate reduces the real purchasing power of that money to approximately $37,128.53 in today’s dollars. Our calculator includes an optional inflation input so you can track real, inflation-adjusted wealth.',
-  },
-  {
-    q: 'Does deposit timing (start vs end of month) matter?',
-    a: 'Yes. In an annuity due (deposits made at the beginning of each month), every contribution earns an extra month of compound interest compared to an ordinary annuity (deposits made at the end of each month). Over 10 years with $200 monthly contributions at 5%, beginning-of-month timing adds approximately $140 extra in interest.',
   },
 ];
 

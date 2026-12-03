@@ -129,31 +129,27 @@ export const fillDirtPageContent: FillDirtContent = {
     },
   ],
   faqs: [
-    {
+  {
       q: 'How do I calculate how much fill dirt I need?',
       a: 'Multiply the area in square feet by the depth in inches divided by 12 to get cubic feet, then divide by 27 to get cubic yards. Add 10–20% for settling.',
     },
-    {
+  {
       q: 'How many cubic yards of dirt do I need to cover 1,000 square feet with 1 inch?',
       a: 'About 3.1 cubic yards before extra: 1,000 × 1 ÷ 12 = 83.3 ft³, and 83.3 ÷ 27 = 3.09 yd³.',
     },
-    {
-      q: 'How much extra fill dirt should I order?',
-      a: 'A common allowance is 10–20% extra to cover settling and compaction. The calculator uses 10% by default, and you can change it.',
-    },
-    {
+  {
       q: 'How much does a cubic yard of fill dirt weigh?',
       a: 'Roughly 2,000 to 3,000 lb (1 to 1.5 tons), depending on soil type, moisture and compaction. Confirm with your supplier.',
     },
-    {
+  {
       q: 'Is fill dirt the same as topsoil?',
       a: 'No. Fill dirt is used to fill and level, while topsoil is richer in organic matter and is used for planting. See the section above for the difference.',
     },
-    {
+  {
       q: 'Can I use this dirt fill calculator for a sloped area?',
       a: 'Yes. Choose Sloped for that area, enter the shallow and deep depths, and the calculator uses the average depth. This assumes an even slope.',
     },
-  ],
+],
   relatedCalculators: [
     { label: 'Cubic Yard Calculator', href: '/cubic-yard-calculator/', live: true },
     { label: 'Sand Calculator', href: '/sand-calculator/', live: true },

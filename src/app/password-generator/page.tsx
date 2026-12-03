@@ -49,30 +49,6 @@ const faqs = [
     q: 'Should I change my password regularly?',
     a: 'No. NIST SP 800-63B rev 4 (§3.1.1.2) states that verifiers shall not require subscribers to change passwords periodically. Change a password only if there is evidence of compromise or unauthorized access.',
   },
-  {
-    q: 'Do I need upper and lower case letters?',
-    a: 'NIST SP 800-63B rev 4 states that verifiers shall not impose composition rules requiring specific mixtures of character types. However, including uppercase, lowercase, digits, and symbols increases the character pool from 26 to 94, raising entropy from 4.70 bits per character to 6.55 bits per character.',
-  },
-  {
-    q: 'What is an example of an 8-character password?',
-    a: 'Never copy a fixed password example from a webpage, because public strings can appear on wordlists. Use the generator above with Length set to 8 to create fresh 8-character examples (about 51.32 bits across all 94 characters with at least one of each). Note that NIST recommends at least 15 characters when no MFA is present.',
-  },
-  {
-    q: 'How do I create a strong Wi-Fi password?',
-    a: 'Select the Wi-Fi tab above to generate a 20-character WPA2 passphrase (8–63 printable ASCII characters per IEEE 802.11i). By default, look-alike characters (O, 0, I, l, 1) are excluded so the key is easy to type on smart TVs and phones while still providing 116.66 bits of entropy without symbols.',
-  },
-  {
-    q: 'What is a good phone PIN?',
-    a: 'Use the PIN tab to generate a random 6-digit (19.93 bits, 1,000,000 combinations) or longer numeric PIN rather than 4 digits (10,000 combinations). Avoid sequential digits like 1234, repeated digits like 0000, or birth dates.',
-  },
-  {
-    q: 'What are the best password practices?',
-    a: 'Use a unique, randomly generated password of 15 to 16+ characters for every account, store passwords in a reputable password manager so you do not reuse them, enable multi-factor authentication (MFA) wherever supported, and only rotate passwords if a breach or compromise occurs (NIST SP 800-63B rev 4; CISA archived guidance).',
-  },
-  {
-    q: 'Should I use a password manager?',
-    a: 'Yes. Using unique, long random passwords across dozens of accounts is impractical to memorize. A password manager generates, stores, and autofills unique credentials for each site so a leak on one service cannot compromise your other accounts.',
-  },
 ];
 
 export default function PasswordGeneratorPage() {

@@ -78,26 +78,6 @@ const faqs = [
     q: 'How many square feet does 1 cubic foot cover?',
     a: `It depends on the depth: ${n(ft2PerFt3AtInches(1))} sq ft at 1 inch, ${n(ft2PerFt3AtInches(2))} at 2 inches, ${n(ft2PerFt3AtInches(3))} at 3 inches and ${n(ft2PerFt3AtInches(4))} at 4 inches. The rule is 12 ÷ depth in inches.`,
   },
-  {
-    q: 'How many square feet does a 2 cubic foot bag of mulch cover?',
-    a: `About ${n(mulchBag)} square feet at 3 inches deep, or ${n(coverageFt2(2, inch(2)))} square feet at 2 inches. Ten bags at 3 inches cover about ${n(tenBags)} square feet.`,
-  },
-  {
-    q: 'How many cubic feet is 100 square feet at 4 inches?',
-    a: `${n(ft3Per100Ft2(4))} cubic feet (100 × 4 ÷ 12), which is ${n(ft3To(slab, 'yd3'))} cubic yards or ${n(ft3To(slab, 'm3'))} cubic metres.`,
-  },
-  {
-    q: 'What is cft and how do I convert cft to square feet?',
-    a: `cft is short for cubic feet, the unit often used in India for sand, aggregate and concrete. Convert it exactly as above: square feet = cft ÷ thickness in feet. For example, ${n(cft1000at4, 0)} cft laid 4 inches thick covers 1,000 sq ft. One cubic metre is ${n(FT3_PER_M3)} cft.`,
-  },
-  {
-    q: 'How do I convert square metres to cubic metres?',
-    a: `Multiply by the depth in metres: m³ = m² × depth. 1 m³ spread 10 cm (0.1 m) deep covers ${n(m3at10cm)} m². To go back, divide: m² = m³ ÷ depth in metres.`,
-  },
-  {
-    q: 'How many cubic yards do I need for 1,000 square feet?',
-    a: `At 6 inches deep, ${n(ft3To(lawn, 'yd3'))} cubic yards (${n(lawn, 0)} ft³) — Purdue Extension rounds this to about 19 cubic yards for 6 inches of topsoil over 1,000 sq ft. At 3 inches, half that.`,
-  },
 ];
 
 const webAppSchema = buildWebApplicationSchema({

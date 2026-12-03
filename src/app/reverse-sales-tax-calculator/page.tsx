@@ -28,10 +28,6 @@ const FAQ_ITEMS = [
     a: 'To calculate the price before tax, divide the total tax-inclusive amount by 1 plus the decimal tax rate: Pre-Tax Price = Total Paid ÷ (1 + Tax Rate ÷ 100). For example, if you paid $107.25 with a 7.25% tax rate, calculate $107.25 ÷ 1.0725 = $100.00 before tax, meaning the sales tax was $7.25.',
   },
   {
-    q: 'What is the reverse sales tax formula?',
-    a: 'The reverse sales tax formula is: Pre-Tax Price = Total ÷ (1 + r), and Sales Tax Amount = Total − Pre-Tax Price, where r is the sales tax rate expressed as a decimal (e.g., 0.0725 for 7.25%).',
-  },
-  {
     q: 'Why can I not simply multiply the total by the tax rate and subtract it?',
     a: 'Multiplying the total by the tax rate calculates tax on the tax itself, yielding an incorrect, overly high tax amount and an artificially low pre-tax price. For example, 7.25% of $107.25 is $7.78, which would suggest a pre-tax price of $99.47. But adding 7.25% back to $99.47 only gives $106.68, not $107.25. Tax is charged exclusively on the original pre-tax base, so you must divide by (1 + rate).',
   },
@@ -40,28 +36,12 @@ const FAQ_ITEMS = [
     a: 'If you know the pre-tax price and the final total paid, find the tax rate by dividing total by pre-tax and subtracting 1: Tax Rate = (Total ÷ Pre-Tax − 1) × 100. For example, if an item was $100.00 before tax and $108.875 total, the tax rate was ($108.875 ÷ $100.00 − 1) × 100 = 8.875%.',
   },
   {
-    q: 'How do I back out sales tax from a receipt with multiple items?',
-    a: 'Calculate the pre-tax price for each item individually, especially if some items are taxed at different rates or are exempt (which items are exempt depends on where you buy). Then sum the pre-tax prices and the tax amounts. Individual rounding on each line may occasionally cause a one-cent variance compared to calculating tax on the receipt total.',
-  },
-  {
     q: 'How do I combine state, county, and city sales tax rates?',
     a: 'In the United States, sales tax rates are additive. To find your combined rate, add together the state statutory rate, the county rate, the municipal city rate, and any special district transit or school levies: Combined Rate = State + County + City + District. Look up your exact local rate on your state department of revenue website.',
   },
   {
     q: 'How do I remove VAT or GST from a gross price?',
     a: 'The mathematical formula for removing VAT (Value Added Tax) or GST (Goods and Services Tax) is identical to reverse sales tax: Net Price = Gross Price ÷ (1 + VAT Rate ÷ 100). For standard 20% VAT, a convenient shortcut is dividing the gross total by 6: 20% ÷ 120% = 1/6, so the VAT paid is exactly one-sixth of the total price.',
-  },
-  {
-    q: 'How do I calculate reverse sales tax in Excel or Google Sheets?',
-    a: 'If your total price is in cell B2 and your tax rate is in cell C2 (formatted as a percentage), use: =ROUND(B2 / (1 + C2), 2) for the pre-tax price, and =B2 - ROUND(B2 / (1 + C2), 2) for the exact sales tax amount.',
-  },
-  {
-    q: 'Why is my calculated tax result sometimes off by one cent?',
-    a: 'One-cent differences come from rounding. Some systems round the tax on each item and add the rounded amounts, while others add the pre-tax amounts first and round the tax once on the subtotal. The two methods can differ by a cent; your state’s rules say which one applies.',
-  },
-  {
-    q: 'Is sales tax charged on delivery fees, shipping, or restaurant tips?',
-    a: 'It depends on where you are: states and cities treat tips, service charges, shipping and delivery fees differently. Check your state revenue agency’s guidance, then mark each line as taxable or exempt in the Receipt tab.',
   },
 ];
 

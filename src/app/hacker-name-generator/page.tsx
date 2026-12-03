@@ -30,10 +30,6 @@ const faqs = [
     a: 'A memorable handle is short (under 16 characters), easy to pronounce out loud, free of personal details like birth years or legal names, and distinct enough not to collide with common dictionary words.',
   },
   {
-    q: 'What is leet speak (1337)?',
-    a: 'Leet speak (written 1337) is an internet typing style from early bulletin boards that swaps letters for visually similar numbers—such as o→0, e→3, a→4, i→1, s→5, and t→7. Our generator lets you toggle between None, Light, and Heavy leet density.',
-  },
-  {
     q: 'Is this free, and can I use the names anywhere?',
     a: 'Yes, the hacker name generator is completely free with no account required. Before registering a handle publicly, always verify that it is not already claimed by another user or protected as someone else’s trademark.',
   },
@@ -44,14 +40,6 @@ const faqs = [
   {
     q: 'Will the names work as a gamer tag or username?',
     a: 'Use the Length (min–max), Underscore, Spaces, and Case controls to match common username style constraints. Because every game and social platform enforces its own rules, double-check the target platform’s signup requirements.',
-  },
-  {
-    q: 'Are these real hacker aliases?',
-    a: 'No. Every name is synthesized from our original fictional word bank of tech nouns, adjectives, prefixes, and terminal tokens, and screened against a blocklist that covers offensive terms and some well-known aliases and brands. The list is not complete.',
-  },
-  {
-    q: 'Is this related to real hacking?',
-    a: 'No. This page is strictly for entertainment, gaming handles, tabletop RPGs, and creative writing. Nothing on this site teaches or involves real-world hacking.',
   },
   {
     q: 'Can I use these names for games or stories?',

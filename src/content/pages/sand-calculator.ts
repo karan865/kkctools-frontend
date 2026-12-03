@@ -140,31 +140,27 @@ export const sandCalculatorPageContent: SandCalculatorContent = {
     },
   ],
   faqs: [
-    {
+  {
       q: 'How much does a yard of sand weigh?',
       a: 'It depends on how wet the sand is. This calculator uses about 2,600 lb (1.3 tons) per cubic yard for dry sand, 2,900 lb for damp and 3,200 lb (1.6 tons) for wet sand; water adds weight but no extra sand. These defaults are editable, so use your supplier’s figure if it differs.',
     },
-    {
+  {
       q: 'How do I calculate how much sand I need?',
       a: 'Multiply length × width × depth to get volume, convert it to cubic yards by dividing cubic feet by 27, then add 5–10% for waste. To order by weight, multiply cubic yards by the sand’s density (about 2,600 lb per cubic yard for dry sand) and divide by 2,000 to get tons.',
     },
-    {
+  {
       q: 'How many bags of sand are in a cubic yard?',
       a: 'About 52 bags of 50 lb dry sand, or 54 bags if each bag holds 0.5 cubic feet (27 ÷ 0.5). Bag sizes vary, so check the label.',
     },
-    {
+  {
       q: 'How much sand do I need for pavers?',
       a: 'For bedding, multiply the paved area by about 1 inch of depth. Joint sand depends on paver size, joint width and joint depth. Use the Paver Sand and Polymeric Sand tabs above.',
     },
-    {
-      q: 'Should I add extra sand for waste?',
-      a: 'Yes. A 5–10% allowance covers spillage, settling and uneven ground. The calculator uses 10% by default, and you can change it.',
-    },
-    {
+  {
       q: 'Can I use this sand calculator for gravel or crushed stone?',
       a: 'Not accurately. Gravel and stone have different densities. Use our upcoming Stone Calculator for those materials.',
     },
-  ],
+],
   relatedCalculators: [
     { label: 'Cubic Yard Calculator', href: '/cubic-yard-calculator/', live: true },
     { label: 'Asphalt Calculator', href: '/asphalt-calculator/', live: true },

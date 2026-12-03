@@ -100,15 +100,7 @@ const jsonLd = [
           '@type': 'Answer',
           text: 'A double top plate ties wall sections together, interlocks intersecting partition walls and corners, and distributes concentrated weight from roof trusses or floor joists evenly across adjacent studs. A single top plate is allowed in some cases (in-line framing with approved plate ties). Check local code.',
         },
-      },
-      {
-        '@type': 'Question',
-        name: 'Do I need a pressure-treated bottom plate?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'Most building codes require pressure-treated lumber where a plate sits on concrete in contact with the ground, unless separated by an approved moisture barrier or sill gasket.',
-        },
-      },
+      },
       {
         '@type': 'Question',
         name: 'Should I use 2x4 or 2x6 lumber for framing?',
@@ -481,16 +473,7 @@ export default function StudCalculatorPage() {
                 <p style={{ margin: 0, color: '#475569' }}>
                   A double top plate ties wall sections together, interlocks intersecting partition walls and corners, and distributes concentrated weight from roof trusses or floor joists evenly across adjacent studs. A single top plate is allowed in some cases (in-line framing with approved plate ties). Check local code.
                 </p>
-              </div>
-
-              <div style={{ background: '#F8FAFC', padding: '16px 20px', borderRadius: '8px', border: '1px solid #E2E8F0' }}>
-                <h3 style={{ fontSize: '1.05rem', fontWeight: 600, color: '#0F172A', marginBottom: '6px' }}>
-                  Do I need a pressure-treated bottom plate?
-                </h3>
-                <p style={{ margin: 0, color: '#475569' }}>
-                  Most building codes require pressure-treated lumber where a plate sits on concrete in contact with the ground, unless separated by an approved moisture barrier or sill gasket.
-                </p>
-              </div>
+              </div>
 
               <div style={{ background: '#F8FAFC', padding: '16px 20px', borderRadius: '8px', border: '1px solid #E2E8F0' }}>
                 <h3 style={{ fontSize: '1.05rem', fontWeight: 600, color: '#0F172A', marginBottom: '6px' }}>

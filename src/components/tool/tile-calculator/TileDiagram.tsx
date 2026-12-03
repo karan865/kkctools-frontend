@@ -36,22 +36,41 @@ export default function TileDiagram({ lengthFt, widthFt, tileLIn, tileWIn, grout
   const clamped = tl > tlTrue + 0.5 || tw > twTrue + 0.5;
   const art = (suffix: string) => {
     const clip = `tile-c${suffix}`;
-    const tiles: React.ReactNode[] = [];
-    const rows = Math.ceil((h * 1.6) / tw) + 6;
-    const cols = Math.ceil((w * 1.6) / tl) + 6;
+    const pat = `tile-p${suffix}`;
+    let tiles: React.ReactNode;
+    let tileDefs: React.ReactNode = null;
     if (pattern === 'herringbone') {
+      // Herringbone has no axis-aligned repeat for every tile ratio, so it is drawn tile by tile.
+      const list: React.ReactNode[] = [];
+      const rows = Math.ceil((h * 1.6) / tw) + 6;
+      const cols = Math.ceil((w * 1.6) / tl) + 6;
       for (let r = -rows; r < rows; r++)
         for (let c = -cols; c < cols; c++) {
           const bx = x0 + c * tl + r * tw;
           const by = y0 + r * tw - c * tw;
-          tiles.push(<rect key={`a${r}-${c}`} x={bx} y={by} width={tl - g} height={tw - g} fill={TILE} stroke={TILE_EDGE} strokeWidth={0.4} />);
-          tiles.push(<rect key={`b${r}-${c}`} x={bx + tl - tw} y={by - tl + tw} width={tw - g} height={tl - g} fill="#D6D3D1" stroke={TILE_EDGE} strokeWidth={0.4} />);
+          list.push(<rect key={`a${r}-${c}`} x={bx} y={by} width={tl - g} height={tw - g} fill={TILE} stroke={TILE_EDGE} strokeWidth={0.4} />);
+          list.push(<rect key={`b${r}-${c}`} x={bx + tl - tw} y={by - tl + tw} width={tw - g} height={tl - g} fill="#D6D3D1" stroke={TILE_EDGE} strokeWidth={0.4} />);
         }
+      tiles = list;
     } else {
-      for (let r = -rows; r < rows; r++) {
-        const off = pattern === 'running-bond' && r % 2 !== 0 ? tl / 2 : 0;
-        for (let c = -cols; c < cols; c++) tiles.push(<rect key={`${r}-${c}`} x={x0 + c * tl + off} y={y0 + r * tw} width={tl - g} height={tw - g} fill={TILE} stroke={TILE_EDGE} strokeWidth={0.4} />);
-      }
+      // Grid, running bond and diagonal repeat regularly: one <pattern> instead of thousands of <rect>s
+      // (this diagram used to add ~240 KB of HTML per copy).
+      const bond = pattern === 'running-bond';
+      const tileRect = (x: number, y: number) => (
+        <rect x={x} y={y} width={tl - g} height={tw - g} fill={TILE} stroke={TILE_EDGE} strokeWidth={0.4} />
+      );
+      tileDefs = (
+        <pattern id={pat} patternUnits="userSpaceOnUse" x={x0} y={y0} width={tl} height={bond ? tw * 2 : tw}>
+          {tileRect(0, 0)}
+          {bond && (
+            <>
+              {tileRect(tl / 2, tw)}
+              {tileRect(-tl / 2, tw)}
+            </>
+          )}
+        </pattern>
+      );
+      tiles = <rect x={x0 - w} y={y0 - h} width={w * 3} height={h * 3} fill={`url(#${pat})`} />;
     }
     const rot = pattern === 'diagonal' ? `rotate(45 ${x0 + w / 2} ${y0 + h / 2})` : undefined;
     return (
@@ -60,6 +79,7 @@ export default function TileDiagram({ lengthFt, widthFt, tileLIn, tileWIn, grout
           <clipPath id={clip}>
             <rect x={x0} y={y0} width={w} height={h} />
           </clipPath>
+          {tileDefs}
         </defs>
         <g clipPath={`url(#${clip})`}>
           <rect x={x0} y={y0} width={w} height={h} fill={GROUT} />

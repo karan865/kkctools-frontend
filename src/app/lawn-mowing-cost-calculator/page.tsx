@@ -82,44 +82,16 @@ const faqs = [
     a: `About ${usd(exAcre.r.pricePerVisit)} per weekly visit at an average rate (range ${usd(exAcre.range.low)}–${usd(exAcre.range.high)}), assuming a 48 in zero-turn mower on flat, open grass. Per acre gets cheaper on bigger properties: 5 acres works out to about ${usd(acreRows[4].r.pricePerAcre)} per acre.`,
   },
   {
-    q: 'How much should I charge to mow a lawn?',
-    a: 'Work out how long the job takes — mowing time from your mower’s width and speed, plus trimming, setup and drive time — and multiply by an hourly rate that covers your wages, fuel, equipment, insurance and profit. Set a minimum charge so small lawns still pay for the stop. Switch the calculator to “What should I charge?” to do this for any lawn.',
-  },
-  {
     q: 'How much does lawn mowing cost per square foot?',
     a: `For a typical yard it is about ${usd(exQuarter.r.pricePer1000, 2)} per 1,000 sq ft (¼ acre, weekly, average rate) — roughly ${usd(exQuarter.r.pricePer1000 / 1000, 4)} per sq ft. Small lawns cost more per square foot because the minimum charge, drive and setup time are the same whatever the size.`,
-  },
-  {
-    q: 'Is bi-weekly mowing cheaper than weekly?',
-    a: `Per season, yes; per visit, no. Grass is longer after two weeks, so each cut takes longer. For a ¼-acre lawn the calculator gives ${usd(freqRows[0].r.pricePerVisit)} a visit weekly (${usd(freqRows[0].r.pricePerSeason)} a season) versus ${usd(freqRows[2].r.pricePerVisit)} a visit every two weeks (${usd(freqRows[2].r.pricePerSeason)} a season).`,
-  },
-  {
-    q: 'Do lawn services charge more for overgrown grass?',
-    a: `Usually, yes. Tall grass is slower to cut and often needs bagging. The calculator adds 50% mowing time for overgrown grass; a one-time cut of an overgrown ¼-acre lawn with bagging comes to about ${usd(exOvergrown.r.pricePerVisit)} at the average rate.`,
   },
   {
     q: 'How much does lawn care cost per month?',
     a: `For weekly mowing over a 30-week season, a ¼-acre lawn averages about ${usd(exQuarter.r.pricePerMonth)} a month and a ½-acre lawn about ${usd(exHalf.r.pricePerMonth)}. That is mowing only — fertilizing, weed control and aeration are separate services.`,
   },
   {
-    q: 'How long does it take to mow an acre?',
-    a: `It depends on the mower. On flat, open grass a 21 in push mower covers about ${n(pushRate, 2)} acres an hour (over 2 hours per acre), while a 48 in zero-turn covers about ${n(zt48Rate, 1)} acres an hour (under 30 minutes). Slopes, obstacles and long grass slow every mower down.`,
-  },
-  {
-    q: 'How do I measure my lawn size?',
-    a: 'Split the lawn into rectangles, measure or pace the length and width of each, multiply, and add them up. Take away beds, patios or a pool inside those rectangles. The “Measure in rectangles” option in the calculator does the adding for you. Your lot size is not your lawn size — the house and driveway take a big share.',
-  },
-  {
     q: 'How accurate is this lawn mowing cost estimate?',
     a: 'It is a planning estimate. The time model is based on mower width and speed, and the hourly presets come from published 2026 industry ranges, but local prices, crew equipment and how your lawn is laid out all change the real quote. Treat the range as a guide and compare two or three local quotes.',
-  },
-  {
-    q: 'Is it cheaper to mow my own lawn?',
-    a: 'In cash, usually yes — you pay for the mower, fuel, upkeep and your own time instead of a service. Whether it is worth it depends on how much your time is worth to you, the size of the lawn and whether you already own a mower.',
-  },
-  {
-    q: 'Should I tip my lawn mowing crew?',
-    a: 'Tipping is optional and varies by area. Many people tip at the end of the season or the holidays rather than at every visit. The calculator does not include tips.',
   },
 ];
 

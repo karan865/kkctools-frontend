@@ -56,10 +56,6 @@ const ex = calculateRentalProperty({
 
 const faqs = [
   {
-    q: 'How do you calculate cash-on-cash return?',
-    a: `To calculate cash-on-cash (CoC) return, divide your net annual pre-tax cash flow by the total initial cash capital invested, then multiply by 100. The equation is: Cash-on-Cash Return % = (Annual Net Cash Flow ÷ Total Cash Invested) × 100. For example, if you invest $75,000 cash into down payment, closing costs, and upfront repairs on a $250,000 property, and it generates $2,922 in annual cash flow after all operating expenses and mortgage payments, your cash-on-cash return is ($2,922 ÷ $75,000) × 100 = 3.90%.`,
-  },
-  {
     q: 'What is a good cash-on-cash return for a rental property?',
     a: `There is no single universal "good" cash-on-cash return percentage because acceptable yields depend entirely on your local real estate market, cost of debt, and alternative opportunity costs (such as Treasury yields, index funds, or high-yield savings). Investors in high-appreciation markets often accept a lower starting cash-on-cash return in exchange for expected equity growth, while investors in slower-growing markets usually want more cash flow up front. Set your own target by comparing the result with what the same cash could earn elsewhere at a risk you are comfortable with.`,
   },
@@ -68,36 +64,12 @@ const faqs = [
     a: `Cap rate evaluates the property's intrinsic operational earning power as if bought for 100% cash (NOI ÷ Purchase Price), completely ignoring mortgage financing. Cash-on-cash return measures the actual cash yield specifically on the cash equity you personally wired at closing after deducting mortgage debt service (Net Cash Flow ÷ Cash Invested). Total ROI (Return on Investment) encompasses all wealth pillars: annual cash flow, principal loan paydown, property appreciation, and tax benefits over time.`,
   },
   {
-    q: 'Does cash-on-cash return include property appreciation or principal paydown?',
-    a: `No. Cash-on-cash return strictly measures immediate spendable cash in pocket relative to the physical cash invested. It does not account for unrealized equity growth through home price appreciation or the wealth accumulated as tenants pay down your mortgage principal balance. To evaluate equity growth and amortization alongside cash distributions, look at the multi-year Pro Forma total return and Internal Rate of Return (IRR).`,
-  },
-  {
-    q: 'Can cash-on-cash return be negative?',
-    a: `Yes. If a rental property's operating expenses and debt service exceed its collected rental income, the property produces negative cash flow, resulting in a negative cash-on-cash return. When this happens, the property owner must inject out-of-pocket personal funds each month to cover mortgage payments, property taxes, or emergency repairs (often called "feeding the beast").`,
-  },
-  {
     q: 'How do I calculate ROI on a rental property?',
     a: `To calculate comprehensive rental property ROI across a given holding period, sum your cumulative net cash flows plus total principal amortization paydown plus net capital appreciation upon sale (after deducting selling transaction costs), then divide by your initial cash outlay. Expressed as an annualized compound figure, this is evaluated using the Internal Rate of Return (IRR) calculation.`,
   },
   {
     q: 'What is the difference between gross rental yield and net rental yield?',
     a: `Gross rental yield divides annual gross scheduled rent by the property purchase price without deducting any expenses (Annual Rent ÷ Price × 100). Net rental yield divides Net Operating Income (NOI)—which subtracts vacancy, property taxes, insurance, repairs, and management fees—by the purchase price. In the UK, Australia, and New Zealand, gross and net rental yield are the primary metrics used instead of capitalization rate.`,
-  },
-  {
-    q: 'What is the 1% rule in real estate investing?',
-    a: `The 1% rule is a rapid preliminary screening guideline stating that a residential rental property should generate gross monthly rent equal to at least 1% of its total acquisition cost (Rent ÷ Purchase Price ≥ 0.01). On a $250,000 home, the 1% rule suggests a target rent of $2,500/month. While useful for filtering out properties in seconds, it does not replace a comprehensive pro forma analysis because it ignores property taxes, insurance, and maintenance variations.`,
-  },
-  {
-    q: 'What is DSCR and why do mortgage lenders require it?',
-    a: `Debt Service Coverage Ratio (DSCR) measures a rental property's ability to cover its annual mortgage obligations from its Net Operating Income: DSCR = Net Operating Income (NOI) ÷ Annual Debt Service. Lenders set their own minimum DSCR. A DSCR above 1.00× means NOI covers the mortgage; the higher it is, the bigger the buffer against vacancy or repair spikes. Ask your lender for their minimum and compare it with the calculator’s result.`,
-  },
-  {
-    q: 'How much should I budget for property management?',
-    a: `Property managers usually charge a percentage of collected rent, and some add leasing or tenant-placement fees. Get quotes from local managers and enter their rate. If you self-manage you can enter 0%, but testing the deal with a manager’s fee shows whether it still works as a passive investment.`,
-  },
-  {
-    q: 'What is a real estate pro forma?',
-    a: `A real estate pro forma is a forward-looking financial statement projecting a property's future revenues, expenses, debt obligations, equity accumulation, and net cash flows over a multi-year investment horizon (typically 5 to 10 years). Pro formas incorporate realistic assumptions for annual rent growth, expense inflation, vacancy rates, and market appreciation.`,
   },
   {
     q: 'How do you make money investing in rental real estate?',

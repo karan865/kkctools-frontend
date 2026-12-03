@@ -122,14 +122,6 @@ export default function PercentageChangePage() {
         </div>
       </header>
 
-      {/* BLUF Box (Bottom Line Up Front) */}
-      <div className={styles.blufBox}>
-        <strong>Quick Answer:</strong> To find percent change, subtract the old value from the new value, divide by the
-        old value, and multiply by 100. From 80 to 100, the calculation is (100 − 80) ÷ 80 × 100 = 20 ÷ 80 × 100 ={' '}
-        <strong>{formatPct(ex80to100)} increase</strong>. If the new value is smaller (e.g. from 100 to 80), the result is{' '}
-        <strong>{formatPct(ex100to80)} decrease</strong>. Order matters because the initial number is the baseline.
-      </div>
-
       <AdSlot slotId="before-calculator" />
 
       {/* Interactive Tool Component */}

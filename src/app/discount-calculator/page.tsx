@@ -93,10 +93,6 @@ export default function DiscountCalculatorPage() {
           <p className={styles.subtitle}>
             Calculate your final sale price, dollar savings, and effective percentage off. Supports stacked clearance discounts, dollar coupons, sales tax, and retail promotions like BOGO and 3-for-2.
           </p>
-
-          <div className={styles.blufBox}>
-            <strong>Bottom Line Up Front:</strong> To calculate a discount, multiply the original price by the discount percentage divided by 100 to get your dollar savings, then subtract that amount from the original price: <code>Sale Price = Original Price × (1 − Discount% ÷ 100)</code>. For example, a 20% discount on a $100 item saves ${ex100at20.totalSavings.toFixed(2)}, leaving a final sale price of ${ex100at20.salePrice.toFixed(2)}. Use our interactive calculator below to stack promotional codes, deduct coupons, and calculate sales tax.
-          </div>
         </header>
 
         {/* Primary Interactive Tool Component */}

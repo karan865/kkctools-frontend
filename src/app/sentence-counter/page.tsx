@@ -51,26 +51,6 @@ const faqs = [
     q: 'What counts as a paragraph?',
     a: 'By default, our tool defines a paragraph as a block of text separated by a blank line (two line breaks: \\n\\s*\\n). If your text uses single line returns for each new paragraph (common in poem stanzas, dialogue, or spreadsheet data), you can switch the mode to every line in the Paragraphs tab.',
   },
-  {
-    q: 'How long is 20 sentences in words and pages?',
-    a: 'At an assumed 20 words per sentence, 20 sentences are 400 words: about 0.8 pages single-spaced or 1.6 double-spaced, by the 500-words-per-page convention. Change the assumption to your own average.',
-  },
-  {
-    q: 'How long is an average sentence, in words?',
-    a: 'It depends on the writer and the text, so we don’t quote one figure. Paste your text and read your own average and median from the tiles.',
-  },
-  {
-    q: 'What is the difference between average and median sentence length?',
-    a: 'The average (mean) sentence length is calculated by dividing total words by total sentences. However, a single 60-word run-on sentence can artificially inflate your mean. The median represents the middle sentence length when all sentences are sorted from shortest to longest. If your mean is substantially higher than your median, you have a few unusually long sentences skewing your document.',
-  },
-  {
-    q: 'What is a run-on sentence, and how does this tool find them?',
-    a: 'A run-on sentence occurs grammatically when two or more independent clauses are joined without appropriate punctuation or coordinating conjunctions. While an automated tool cannot judge your grammatical intent, our sentence counter highlights all sentences exceeding your custom word threshold (default 25 words). This lets you immediately spot wordy passages and split them.',
-  },
-  {
-    q: 'How do I count lines in my text?',
-    a: 'Our built-in lines counter calculates line counts based on physical newline characters (both Unix \\n and Windows \\r\\n). In the Paragraphs tab and the top stat tiles, you can see total physical lines alongside your paragraph and sentence counts.',
-  },
 ];
 
 export default function SentenceCounterPage() {

@@ -57,32 +57,12 @@ const faqs = [
     a: `About $${ss.range[0]}–$${ss.range[1]} per sq ft installed (HomeGuide, 2026). For a 2,000 sq ft roof that is about ${$(r2000.metals[0])} at the ${$(ss.price, 2)} midpoint including tear-off; copper or zinc standing seam costs much more.`,
   },
   {
-    q: 'Is a metal roof cheaper than shingles?',
-    a: `Not up front: on the example roof, standing seam costs ${n(ex.ratio, 1)}× as much as architectural shingles (${$(ex.metal.total)} vs ${$(ex.asphalt.total)}). Spread over its longer life it costs ${$(ex.metal.perYear)} a year against ${$(ex.asphalt.perYear)} for shingles, and corrugated metal comes close to shingles at ${$(corr.r.metal.perYear)} a year.`,
-  },
-  {
     q: 'What is the cost of a metal roof vs shingles on a 2,000 sq ft roof?',
     a: `About ${$(r2000.metals[1])} for corrugated, ${$(r2000.metals[2])} for metal shingles and ${$(r2000.metals[0])} for standing seam (all with tear-off), against about ${$(r2000.asphalt)} for an architectural shingle tear-off and replacement at HomeGuide’s 2026 midpoints.`,
   },
   {
-    q: 'How long does a metal roof last?',
-    a: `This Old House puts metal roofs at ${METAL_LIFE[0]}–${METAL_LIFE[1]} years, against 15–30 years for asphalt; Fixr gives architectural shingles 25–30 years and 3-tab 15–20. Over one metal roof’s life you would replace a shingle roof about ${ex.asphaltOverMetalLife.roofs} times.`,
-  },
-  {
-    q: 'Can a metal roof go over shingles?',
-    a: `Often, if there is only one layer of shingles and the deck is sound — but it depends on your local code and the panel maker’s instructions. Skipping the tear-off on the example roof saves ${$(ex.metal.total - noTear.metal.total)}. Untick “remove the old roof” in the calculator to see the difference.`,
-  },
-  {
-    q: 'How many metal roof panels do I need?',
-    a: `Divide each slope’s eave length by the panel’s coverage width and round up. A 42 ft eave with 16-inch standing seam panels needs ${ex.panels.panels / 2} panels per slope (${ex.panels.panels} for a gable roof), each about ${n(ex.panels.panelLengthsFt[0], 1)} ft long on a 6/12 pitch with a 30 ft wide building.`,
-  },
-  {
     q: 'What is a square in roofing?',
     a: 'A roofing square is 100 square feet of roof surface. Roofers price and order by the square, so a 2,000 sq ft roof is 20 squares.',
-  },
-  {
-    q: 'How do I work out my roof area from the house footprint?',
-    a: `Multiply the footprint (including overhangs) by the pitch factor √(1 + (rise ÷ 12)²). For a 6/12 roof the factor is ${n(f6, 3)}, so a 42 × 30 ft footprint has ${n(42 * 30 * f6)} sq ft of roof.`,
   },
 ];
 

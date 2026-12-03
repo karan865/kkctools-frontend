@@ -4,6 +4,7 @@ import { CALCULATION_METHODS } from '@/content/calculation-methods';
 import { INDEXABLE_ROUTES } from '@/lib/routes';
 import { TOOLS_CATALOG } from '@/lib/tools-catalog';
 import { OWNER_EMAIL } from '@/config/site';
+import { MadeBy } from './MadeBy';
 
 /**
  * Standard "How this calculator works" block (SEO audit 2026-11-14, M5):
@@ -36,7 +37,9 @@ export default function HowWeCalculate({ slug }: { slug: string }) {
   const h3: React.CSSProperties = { fontSize: '1.05rem', fontWeight: 700, margin: '18px 0 8px' };
 
   return (
-    <section style={box} id="how-we-calculate" aria-labelledby="how-we-calculate-title">
+    <>
+      <MadeBy />
+      <section style={box} id="how-we-calculate" aria-labelledby="how-we-calculate-title">
       <h2 id="how-we-calculate-title" style={{ fontSize: '1.3rem', fontWeight: 700, margin: 0 }}>
         How This Calculator Works: Formula, Defaults &amp; Sources
       </h2>
@@ -86,5 +89,6 @@ export default function HowWeCalculate({ slug }: { slug: string }) {
         <Link href="/contact/">contact page</Link>.
       </p>
     </section>
+    </>
   );
 }

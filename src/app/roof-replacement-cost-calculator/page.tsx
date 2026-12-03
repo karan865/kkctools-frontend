@@ -72,44 +72,12 @@ const faqs = [
     )}/sq), representing roughly 45% to 60% of your total invoice. Labor costs increase by 15% to 25% for two-story homes, 20% for steep slopes (8/12 pitch and greater) requiring safety harnesses, and 15% to 20% for complex roof geometries with multiple valleys and dormers.`,
   },
   {
-    q: 'Can I layer new shingles over old shingles (reroof / overlay)?',
-    a: 'An overlay (reroofing without tearing off the old layer) is only legal if the roof currently has exactly ONE layer of asphalt shingles. Under International Residential Code (IRC) Section R908.3.1.1, roofs with two or more existing layers cannot be overlaid and must be stripped down to the decking. While an overlay saves $1,000 to $2,500 in tear-off costs, it prevents inspection of rotted wood decking, voids some manufacturer warranties, and traps heat.',
-  },
-  {
     q: 'How much does it cost to replace plywood roof decking?',
     a: 'Replacing damaged or water-rotted roof decking typically costs $70 to $110 per 4×8 ft sheet of 7/16-inch OSB or CDX plywood installed, including labor and materials. On a typical 20-year-old roof, contractors anticipate replacing 10% to 20% of the decking sheets (typically 2 to 6 sheets, costing $170 to $510). If an entire 2,000 sq ft roof deck requires replacement, expect an additional $5,000 to $7,000.',
   },
   {
     q: 'How does roof pitch affect replacement cost?',
     a: 'Roof pitch affects replacement cost in two major ways: surface area and labor rates. First, steep slopes increase surface area: a 12/12 pitch has 41.4% more square footage than a flat footprint. Second, pitches of 8/12 or steeper trigger steep-slope safety surcharges (+20% labor) because roofers must use toe boards, safety harnesses, and ropes, significantly slowing installation speed.',
-  },
-  {
-    q: 'How do I know if my roof needs replacement or just repair?',
-    a: 'Spot repair is appropriate if the roof is under 15 years old, leaks are localized to a single flashing penetration or a few missing shingles, and surrounding shingles remain supple. Full replacement is necessary if shingles are curling, cupping, or losing excessive granules, multiple leaks occur in valleys or living areas, or the roof has reached 80% to 100% of its rated lifespan (20–25 years for 3-tab, 25–30 years for architectural).',
-  },
-  {
-    q: 'Does homeowners insurance cover roof replacement?',
-    a: 'Homeowners insurance policies typically cover sudden, accidental damage caused by unpreventable perils like wind, fallen trees, tornado, or hail storms. Insurance does NOT cover general wear and tear, age-related deterioration, rot, or maintenance neglect. Depending on your policy, you may be reimbursed for Replacement Cost Value (RCV) or Actual Cash Value (ACV, which deducts depreciation based on age).',
-  },
-  {
-    q: 'What roofing material has the best return on investment?',
-    a: 'Architectural asphalt shingles offer the best balance of upfront affordability and resale ROI (recouping 60% to 68% of cost at sale according to Remodeling Magazine). Standing seam metal provides the lowest annualized lifecycle cost because it lasts 50+ years and requires virtually zero maintenance, though its upfront cost is roughly 2.5× higher than asphalt.',
-  },
-  {
-    q: 'How long does a roof replacement take?',
-    a: 'A standard single-family residential roof replacement (1,500 to 2,500 sq ft) takes 1 to 2 days for an experienced crew of 5 to 7 roofers working in favorable weather. Complex roofs with multiple dormers, steep pitches, slate, or tile installations can take 3 to 7 days. Tear-off typically finishes on day one, followed by decking inspection, dry-in underlayment, and shingle installation.',
-  },
-  {
-    q: 'What is the difference between synthetic underlayment and felt?',
-    a: 'Traditional #15 or #30 asphalt-saturated organic felt absorbs moisture, wrinkles when wet, and tears easily during foot traffic. Modern synthetic underlayment (woven polypropylene) is 4× lighter, 20× more tear-resistant, impervious to water pooling, and UV-resistant for up to 6 months of outdoor exposure. Synthetic costs only $30 to $50 more per roll and is now industry standard.',
-  },
-  {
-    q: 'How do I know if a contractor roof replacement quote is fair?',
-    a: `A fair quote should fall within 10% to 15% of regional averages (${$(
-      home2000.low
-    )} to ${$(
-      home2000.high
-    )} for a 2,000 sq ft home) and contain itemized line items specifying shingle brand, underlayment type, ice & water shield footage, drip edge, ridge ventilation, per-sheet decking replacement rates, permit fees, and disposal. Bids significantly below this range frequently indicate unlicensed labor, omitted permits, or missing liability insurance.`,
   },
 ];
 

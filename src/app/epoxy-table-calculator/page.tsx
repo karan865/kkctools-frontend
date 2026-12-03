@@ -31,18 +31,6 @@ const faqs = [
     a: 'River volume = length × average river width × depth. If you also flood-coat the whole top, add table length × width × coat thickness. Then add a waste allowance (10% by default). Example: a 48 × 6 × 1 in river plus a 1/8 in flood coat on a 48 × 24 in table is 432 in³; with 10% waste that is 475.2 in³ = 2.06 US gallons (7.79 liters) of mixed epoxy.',
   },
   {
-    q: 'How do I measure an irregular river?',
-    a: 'Live edges curve, so one width reading can be far off. Measure the river width at regular points along its whole length (for example every 6 to 12 inches), add the readings and divide by how many you took. Enter the readings and the calculator averages them for you.',
-  },
-  {
-    q: 'How much extra epoxy should I add for waste and seepage?',
-    a: 'The calculator starts with a 10% waste allowance; raise it if your past pours used more. If epoxy can creep under the slabs, enter an estimated gap in the seepage field, or clamp and seal the slabs to the mold so the gap is zero.',
-  },
-  {
-    q: 'How deep can I pour epoxy in one layer?',
-    a: 'Only your product’s technical data sheet can tell you. Coating resins are made for thin layers and deep-pour casting resins for thicker ones, and the limits differ between brands. Enter the maximum layer depth from the data sheet and the calculator plans the number of pours.',
-  },
-  {
     q: 'How much does an epoxy river table cost to make?',
     a: 'Add up your own prices: the slabs, the epoxy (use the calculator’s gallon total × your price per gallon), the mold materials and the finishing supplies. Prices vary so much by wood species, region and brand that we don’t publish an average.',
   },
@@ -53,22 +41,6 @@ const faqs = [
   {
     q: 'How much epoxy for a table-top flood coat?',
     a: 'Multiply the top area by the coat thickness. A 48 × 24 in top at 1/8 inch is 144 in³ = 0.62 US gallons (79.8 fl oz) before waste, or about 88 fl oz with 10% waste. Use the thickness your product label recommends.',
-  },
-  {
-    q: 'Do I need a seal coat on the wood first?',
-    a: 'Often, yes: raw wood and live edges release air as epoxy flows into the pores, which can leave bubbles in a clear pour. Many makers brush a thin seal coat first. Follow your resin maker’s instructions for whether to seal and how long to wait before the main pour.',
-  },
-  {
-    q: 'What mold should I use, and how big?',
-    a: 'Use a rigid, flat mold with a surface epoxy won’t stick to (for example a release-taped or waxed board, or a plastic sheet sold for epoxy molds), and seal the inside corners. Making the mold a little longer and wider than the finished top leaves room to trim the ends square; enter the mold size you actually build.',
-  },
-  {
-    q: 'Deep-pour vs table-top epoxy: which one?',
-    a: 'Many builders use a deep-pour casting resin for the thick river and a coating (table-top) resin for the thin flood coat, because each is formulated for that layer thickness. Check both products’ data sheets for layer limits, recoat windows and cure times.',
-  },
-  {
-    q: 'How many liters or gallons is a river table?',
-    a: 'There’s no typical figure: it depends on the river width, depth and whether you flood-coat the top. The two examples above come to about 7.8 liters and 24 liters. Enter your measurements for your table’s number.',
   },
   {
     q: 'What size epoxy table kit should I buy?',

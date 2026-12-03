@@ -26,32 +26,8 @@ export const metadata: Metadata = buildMetadata({
 
 const faqs = [
   {
-    q: 'How do I convert SFM to RPM?',
-    a: 'Multiply Surface Feet per Minute (SFM) by 12, then divide by (π × Diameter in inches). The mathematical formula is RPM = (12 × SFM) ÷ (π × D). A common workshop approximation is RPM ≈ (SFM × 3.82) ÷ D.',
-  },
-  {
-    q: 'How do I calculate RPM (revolutions per minute)?',
-    a: 'In imperial machining: RPM = (12 × SFM) ÷ (π × D_inches). In metric machining: Spindle RPM = (1,000 × Vc in m/min) ÷ (π × D_mm). For pulleys and gears: RPM_driven = RPM_driver × (Driver_diameter ÷ Driven_diameter).',
-  },
-  {
-    q: 'What does SFM (SFPM) mean?',
-    a: 'SFM stands for Surface Feet per Minute (also abbreviated SFPM). It measures the linear distance in feet that a point on the outer perimeter of a rotating tool or workpiece travels in one minute.',
-  },
-  {
     q: 'How do I convert RPM to feet per minute?',
     a: 'Multiply spindle RPM by the circumference of the rotating cylinder in feet: Feet per Minute (SFM) = (π × Diameter in inches × RPM) ÷ 12. Alternatively, multiply RPM by diameter and 0.2618.',
-  },
-  {
-    q: 'How do I convert m/min to SFM?',
-    a: 'Multiply cutting speed in meters per minute (m/min or Vc) by 3.28084 to obtain SFM. Conversely, multiply SFM by 0.3048 to obtain m/min.',
-  },
-  {
-    q: 'Why is the constant 3.82 (or 0.262)?',
-    a: 'The number 12 divided by π (3.14159...) equals approximately 3.8197, rounded to 3.82 for mental shop math: RPM ≈ 3.82 × SFM ÷ D. In reverse, π divided by 12 is approximately 0.2618 (rounded to 0.262): SFM ≈ D × RPM × 0.262.',
-  },
-  {
-    q: 'Which diameter do I use: tool or workpiece?',
-    a: 'In milling and routing operations where the cutter spins, use the cutting tool diameter. In lathe turning operations where the raw stock spins against a stationary bit, use the workpiece outside diameter at the cut line.',
   },
   {
     q: 'How do I calculate conveyor or line speed from roller RPM?',
@@ -64,10 +40,6 @@ const faqs = [
   {
     q: 'What SFM should I use for aluminum, steel or stainless?',
     a: 'Use the surface speed from your cutting tool maker’s chart for that tool and material. It depends on the tool material, coating, coolant and the exact alloy, so this calculator doesn’t assume a value: enter the maker’s figure and it converts it to RPM for your diameter. Start at the conservative end and make a test cut.',
-  },
-  {
-    q: "What if the RPM is above my machine's maximum?",
-    a: 'When the theoretical RPM exceeds your spindle limits, cap your spindle at its physical maximum speed and reduce your axis feed rate proportionally to maintain proper chip load and prevent tool rubbing.',
   },
   {
     q: 'What is the difference between SFM and SCFM?',

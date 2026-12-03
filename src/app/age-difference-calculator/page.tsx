@@ -30,32 +30,12 @@ const faqs = [
     a: 'To calculate the exact age difference, count the number of full calendar years between the earlier birthdate and the later birthdate, then count the remaining full months, and finally count the remaining calendar days. For example, between 15 March 1990 and 2 July 1994, the gap is 4 years, 3 months, and 17 days (1,570 total days).',
   },
   {
-    q: 'How much older is one person than another?',
-    a: 'Subtract the earlier date of birth from the later date of birth using calendar month-stepping. The person with the earlier calendar birthdate is older by the resulting years, months, and days. The calculator automatically identifies who is older and prints a direct comparison sentence.',
-  },
-  {
     q: 'What date of birth do you need to be 21 (or 18) today?',
     a: 'Subtract the required number of years from today’s date. For example, as of 22 November 2026, a person must have been born on or before 22 November 2005 to be at least 21 years old. For non-leap years, February 29 birthdays clamp to February 28.',
   },
   {
-    q: 'How are leap years and February 29 birthdays handled?',
-    a: 'In leap years, February has 29 days. When stepping across common years that only have 28 days in February, the calendar clamps to 28 February so that calculation dates remain strictly valid without introducing artificial negative days.',
-  },
-  {
-    q: 'How many days or weeks apart are two birthdays?',
-    a: 'Total days are calculated by taking the absolute mathematical difference between the two dates expressed in UTC epoch days. Divide total days by 7 to find total full weeks and remaining days. For example, 1,570 days equals 224 full weeks plus 2 days.',
-  },
-  {
     q: 'Can I find the age gap from birth years only?',
     a: 'Subtracting birth years alone (e.g. 1994 − 1990 = 4) gives the difference in calendar years. However, depending on whether the birthday has already passed in the current year, the true chronological age gap can be 3, 4, or 5 years. Exact age difference calculations require day and month inputs.',
-  },
-  {
-    q: 'Does the order of the dates matter?',
-    a: 'No. The calculator automatically checks which date is earlier, designates that individual as the older person, and calculates the absolute difference so the order of entry does not affect the mathematical result.',
-  },
-  {
-    q: 'Can I compare more than two people, like siblings?',
-    a: 'Yes. Switch to the Family & Group List tab to enter up to 10 family members or friends. The calculator sorts everyone from oldest to youngest, displays pairwise gaps between consecutive siblings, and determines the total age spread from oldest to youngest.',
   },
   {
     q: 'Why do some calculators give a different number of days?',

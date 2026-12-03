@@ -92,15 +92,7 @@ const jsonLd = [
           '@type': 'Answer',
           text: 'One US short ton of typical crushed gravel or road base equals approximately 0.71 to 0.74 cubic yards. Conversely, one cubic yard of gravel weighs about 1.35 to 1.40 tons (2,700 to 2,800 pounds).',
         },
-      },
-      {
-        '@type': 'Question',
-        name: 'How many cubic yards in a ton of rock?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'Cubic yards = 2,000 lb ÷ the rock’s density in lb per cubic yard. With this converter’s editable material defaults, one US ton of crushed stone (2,800 lb/yd³) is 0.71 cubic yards and one ton of river rock (2,700 lb/yd³) is 0.74 cubic yards. Use your supplier’s density if it differs.',
-        },
-      },
+      },
       {
         '@type': 'Question',
         name: 'How many tons are in a yard?',
@@ -116,23 +108,7 @@ const jsonLd = [
           '@type': 'Answer',
           text: 'One cubic yard of dry concrete sand weighs 1.35 tons (2,700 lb), wet packed sand weighs 1.60 tons (3,200 lb), screened topsoil weighs 1.10 tons (2,200 lb), and shredded hardwood mulch weighs 0.40 tons (800 lb).',
         },
-      },
-      {
-        '@type': 'Question',
-        name: 'Do metric tonnes change the answer?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'Yes: one metric tonne equals 1,000 kilograms or 2,204.62 pounds, which is approximately 10.2% heavier than a standard US short ton (2,000 pounds). Our calculator features a dedicated metric unit toggle so you can convert directly from metric tonnes to cubic yards.',
-        },
-      },
-      {
-        '@type': 'Question',
-        name: 'How many square feet does 1 ton of gravel cover?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: '1 ton of gravel covers about 231-240 sq ft at 1 inch, 116-120 sq ft at 2 inches, 77-80 sq ft at 3 inches, 58-60 sq ft at 4 inches and 39-40 sq ft at 6 inches (theoretical, from 1.40 to 1.35 tons/yd3). Add about 10% for compaction and waste. For an area x depth quantity use our stone calculator.',
-        },
-      },
+      },
     ],
   },
 ];
@@ -553,16 +529,7 @@ export default function TonsToCubicYardsPage() {
                 <p style={{ margin: 0, color: '#475569' }}>
                   One US short ton of typical crushed gravel or road base equals approximately 0.71 to 0.74 cubic yards. Conversely, one cubic yard of gravel weighs about 1.35 to 1.40 tons (2,700 to 2,800 pounds).
                 </p>
-              </div>
-
-              <div style={{ background: '#F8FAFC', padding: '16px 20px', borderRadius: '8px', border: '1px solid #E2E8F0' }}>
-                <h3 style={{ fontSize: '1.05rem', fontWeight: 600, color: '#0F172A', marginBottom: '6px' }}>
-                  How many cubic yards in a ton of rock?
-                </h3>
-                <p style={{ margin: 0, color: '#475569' }}>
-                  Cubic yards = 2,000 lb ÷ the rock’s density in lb per cubic yard. With this converter’s editable material defaults, one US ton of crushed stone (2,800 lb/yd³) is 0.71 cubic yards and one ton of river rock (2,700 lb/yd³) is 0.74 cubic yards. Use your supplier’s density if it differs.
-                </p>
-              </div>
+              </div>
 
               <div style={{ background: '#F8FAFC', padding: '16px 20px', borderRadius: '8px', border: '1px solid #E2E8F0' }}>
                 <h3 style={{ fontSize: '1.05rem', fontWeight: 600, color: '#0F172A', marginBottom: '6px' }}>
@@ -580,25 +547,7 @@ export default function TonsToCubicYardsPage() {
                 <p style={{ margin: 0, color: '#475569' }}>
                   One cubic yard of dry concrete sand weighs 1.35 tons (2,700 lb), wet packed sand weighs 1.60 tons (3,200 lb), screened topsoil weighs 1.10 tons (2,200 lb), and shredded hardwood mulch weighs 0.40 tons (800 lb).
                 </p>
-              </div>
-
-              <div style={{ background: '#F8FAFC', padding: '16px 20px', borderRadius: '8px', border: '1px solid #E2E8F0' }}>
-                <h3 style={{ fontSize: '1.05rem', fontWeight: 600, color: '#0F172A', marginBottom: '6px' }}>
-                  Do metric tonnes change the answer?
-                </h3>
-                <p style={{ margin: 0, color: '#475569' }}>
-                  Yes: one metric tonne equals 1,000 kilograms or 2,204.62 pounds, which is approximately 10.2% heavier than a standard US short ton (2,000 pounds). Our calculator features a dedicated metric unit toggle so you can convert directly from metric tonnes to cubic yards.
-                </p>
-              </div>
-
-              <div style={{ background: '#F8FAFC', padding: '16px 20px', borderRadius: '8px', border: '1px solid #E2E8F0' }}>
-                <h3 style={{ fontSize: '1.05rem', fontWeight: 600, color: '#0F172A', marginBottom: '6px' }}>
-                  How many square feet does 1 ton of gravel cover?
-                </h3>
-                <p style={{ margin: 0, color: '#475569' }}>
-                  1 ton of gravel covers about 231-240 sq ft at 1 inch, 116-120 sq ft at 2 inches, 77-80 sq ft at 3 inches, 58-60 sq ft at 4 inches and 39-40 sq ft at 6 inches (theoretical, from 1.40 to 1.35 tons/yd3). Add about 10% for compaction and waste. For an area x depth quantity use our <Link href="/stone-calculator/" style={{ color: '#0369A1' }}>stone calculator</Link>.
-                </p>
-              </div>
+              </div>
             </div>
           </section>
 

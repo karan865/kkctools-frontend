@@ -31,18 +31,6 @@ export const LAMINATE_FAQS: FaqItem[] = [
     q: 'Do I need underlayment under laminate flooring?',
     a: 'It depends on your specific product and subfloor. If your laminate planks come with a pre-attached acoustic pad, you do not need—and should not install—a separate foam underlayment (doing so can cause plank bounce and void your locking mechanism warranty). However, when installing over a concrete slab or crawlspace, a 6-mil polyethylene moisture/vapor barrier is virtually always required underneath.',
   },
-  {
-    q: 'How much does it cost to install laminate flooring?',
-    a: 'Laminate flooring material generally costs $1.00 to $4.00 per square foot. Professional contractor installation labor in the mid-range typically runs $2.00 to $5.00 per square foot for basic rooms (with full industry ranges spanning $1.50 to $8.00 depending on subfloor prep and transitions). In total, turnkey installed projects average $3.00 to $12.00 per square foot. DIY installers save the entire labor charge, paying only for planks, underlayment, and moldings.',
-  },
-  {
-    q: 'How big should the expansion gap be?',
-    a: 'Laminate is a floating floor that expands and contracts with changes in seasonal indoor temperature and humidity. Always leave a 1/4-inch to 1/2-inch perimeter expansion gap (3/8-inch is most common) against all exterior and interior walls, pipes, and fixed cabinetry. This perimeter gap is completely concealed by baseboards or quarter-round shoe molding after installation.',
-  },
-  {
-    q: 'Can I use this laminate flooring calculator for more than one room?',
-    a: 'Yes. Our laminate flooring calculator supports multi-room takeoffs with up to 12 individual areas. You can use "+ Add another room" to include connected living rooms, hallways, and bedrooms, and use "− Subtract an area" to deduct kitchen islands, floor registers, stair openings, and hearths from your net order.',
-  },
 ];
 
 export const RELATED_LAMINATE_TOOLS: RelatedCalculatorLink[] = [

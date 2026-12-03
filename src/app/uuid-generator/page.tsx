@@ -42,40 +42,8 @@ const faqs = [
     a: 'Use v7 for new database primary keys and event logs because its leading 48-bit Unix millisecond timestamp keeps B-tree inserts sequential. Use v4 when you want pure randomness with no embedded timestamp. Use v5 (SHA-1) when you need the exact same deterministic UUID every time for a given namespace and input name.',
   },
   {
-    q: 'Why is UUIDv7 better for database primary keys than v4?',
-    a: 'Random v4 UUIDs scatter inserts across the entire B-tree index, causing frequent page splits and cache misses on large tables. UUIDv7 places a monotonically increasing 48-bit millisecond timestamp in the most significant bits, so new rows append near the end of the index like an auto-increment integer while remaining globally unique.',
-  },
-  {
-    q: 'What is the difference between UUIDv3 and UUIDv5?',
-    a: 'Both are deterministic name-based versions that hash a 16-byte namespace UUID and a UTF-8 name string. Version 3 uses MD5 and version 5 uses SHA-1 cut to 128 bits. Both then replace 6 bits with the version and variant. RFC 9562 recommends v5 over v3 for new systems unless legacy compatibility requires MD5.',
-  },
-  {
-    q: 'What is an empty (nil) GUID, and what is the Max UUID?',
-    a: `The Nil UUID (${NIL_UUID}) has all 128 bits set to zero and represents a null or unset identifier. RFC 9562 also defines the Max UUID (${MAX_UUID}) with all 128 bits set to one as an upper sentinel value for range queries.`,
-  },
-  {
-    q: 'How long is a UUID or GUID?',
-    a: 'It is 128 bits (16 bytes): 32 hex digits, or 36 characters with the four hyphens. In Base64 it is 24 characters with padding, and 22 in base64url without it.',
-  },
-  {
-    q: 'How do I generate a UUID in C#, Python, Java, SQL or PowerShell?',
-    a: 'C#: Guid.NewGuid(). Python: uuid.uuid4(). Java: UUID.randomUUID(). PostgreSQL 13+: gen_random_uuid(). PowerShell: [guid]::NewGuid(). Each is shown as a code block in the section above.',
-  },
-  {
-    q: 'How do I validate a UUID?',
-    a: 'Check the 8-4-4-4-12 canonical layout with the version nibble (13th hex digit) in [1-8] and the variant nibble (17th hex digit) in [89ab]: ^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$ (case-insensitive), plus optional special checks for Nil and Max UUIDs. Paste any string into the Validate tab above to inspect its exact version, variant, and embedded v7 timestamp.',
-  },
-  {
-    q: 'Can I generate UUIDs offline or in bulk?',
-    a: 'Yes. Every generation mode (v4, v7, v5, v3, Nil/Max) and the validator run strictly inside your browser using Web Crypto (crypto.getRandomValues and crypto.subtle.digest). Generate up to 1,000 UUIDs in one click and copy or download them as .txt or .json without sending anything over the network.',
-  },
-  {
     q: 'Are UUIDs secure as passwords or API tokens?',
     a: 'Standard v7, v5, v3, and v1 UUIDs are not secret—they leak timestamps or deterministic inputs and should never be used as bearer tokens or passwords. Even v4 (122 random bits) relies on a cryptographic CSPRNG; if you need an authentication secret, generate a dedicated high-entropy token or password instead.',
-  },
-  {
-    q: 'What changed in RFC 9562 compared to RFC 4122?',
-    a: 'Published in May 2024, RFC 9562 obsoleted RFC 4122. It kept v1 through v5 unchanged, standardized time-ordered UUIDv6, epoch-ms UUIDv7, and custom/experimental UUIDv8, formalized the Max UUID (all F), and documented monotonic sub-millisecond counter methods for v7.',
   },
 ];
 

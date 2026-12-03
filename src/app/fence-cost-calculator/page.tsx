@@ -84,34 +84,6 @@ const faqs = [
     q: 'How much does it cost to install a vinyl fence?',
     a: `Vinyl (PVC) picket fencing runs about $${vinylPk.m.range[0]}–$${vinylPk.m.range[1]} per foot installed and vinyl privacy $${vinylP.m.range[0]}–$${vinylP.m.range[1]}. Roughly half of that is labour, so a 100 ft vinyl privacy fence at ${$(vinylP.r100.total)} installed is about ${$(vinylP.r100.diyTotal)} in materials if you install it yourself.`,
   },
-  {
-    q: 'How much does it cost to replace a fence?',
-    a: `Add removal to the new fence. Angi’s 2026 data puts tearing out and hauling away an old fence at about $3–$5 per linear foot. For a ${n(ex.totalLengthFt)} ft backyard in wood privacy that is ${$(replace.removalCost)} on top of ${$(ex.total)}, or ${$(replace.total)} in total.`,
-  },
-  {
-    q: 'How many fence posts do I need?',
-    a: `Divide each straight run by the post spacing, round up, and add one post. A 100 ft run with posts every 8 ft needs ${woodP.r100.posts} posts. Corners share a post, and each gate adds a post because it splits the run. The calculator counts all of this, including the extra terminal posts chain link needs.`,
-  },
-  {
-    q: 'How much concrete do I need per fence post?',
-    a: `A common rule (Quikrete) is a hole three times the post’s width and about a third of the fence height deep. A 4×4 post in a ${holeD} in × ${holeH} in hole takes about ${n(woodP.r100.concretePerPostFt3, 2)} cubic feet of concrete — ${n(perPostBags, 1)} bags of 80 lb mix, so buy 2 per post. A chain link line post needs about ${n(chainPerPostBags, 1)} bags.`,
-  },
-  {
-    q: 'Which is cheapest: chain link, wood or vinyl?',
-    a: `Chain link is the cheapest to install, then wood picket, vinyl picket and wood privacy, with vinyl privacy and aluminium at the top. At the midpoints, 100 ft costs about ${$(chain.r100.total)} in chain link, ${$(woodP.r100.total)} in wood privacy and ${$(vinylP.r100.total)} in vinyl privacy. Vinyl costs more up front but needs no staining.`,
-  },
-  {
-    q: 'How much does a fence gate cost?',
-    a: `Angi’s 2026 data puts a chain link walk gate at about $${G.chain.walkRange[0]}–$${G.chain.walkRange[1]} and a double gate at $${G.chain.doubleRange[0]}–$${G.chain.doubleRange[1]}. HomeGuide lists wood or vinyl garden gates at $${G.wood.walkRange[0]}–$${G.wood.walkRange[1]} and manual driveway gates at $${G.wood.doubleRange[0]}–$${n(G.wood.doubleRange[1])}. Automatic gates cost much more.`,
-  },
-  {
-    q: 'Can I install a fence myself to save money?',
-    a: `Yes — labour is about half the cost of a professional install (This Old House). A 150 ft wood privacy fence at ${$(woodP.r150.total)} installed is about ${$(woodP.r150.diyTotal)} in materials. It is heavy work: digging ${woodP.r150.posts} post holes and setting them plumb in ${woodP.r150.bags} bags of concrete.`,
-  },
-  {
-    q: 'Do I need a permit to build a fence?',
-    a: 'Often, yes — many cities and counties require a permit or set height limits and setbacks, and HOAs may need to approve the style. Check your property line, and call 811 a few days before you dig so buried utility lines are marked for free.',
-  },
 ];
 
 const webAppSchema = buildWebApplicationSchema({

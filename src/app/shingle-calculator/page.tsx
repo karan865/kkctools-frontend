@@ -72,10 +72,6 @@ const faqs = [
     a: 'Most asphalt shingles — both 3-tab and architectural — come 3 bundles to a square, so one bundle covers about 33⅓ sq ft. Some heavier designer and premium lines need 4 or more bundles per square. The number is printed on every bundle wrapper; the calculator lets you change it.',
   },
   {
-    q: 'How many shingles are in a bundle?',
-    a: `It depends on the shingle size. A 12 × 36 in 3-tab shingle laid at a 5 in exposure needs ${threeTab.shinglesPerSquare} per square, so about ${n(threeTab.shinglesPerSquare / 3)} per bundle. A 13¼ × 39⅜ in architectural shingle at a 5⅝ in exposure needs ${arch.shinglesPerSquare} per square, about ${n(arch.shinglesPerSquare / 3)} per bundle. Check the wrapper — counts vary by brand.`,
-  },
-  {
     q: 'How do you calculate shingles for a roof?',
     a: `Measure the building’s length and width, add the overhang, multiply to get the footprint, then multiply by the slope factor for your pitch to get the real roof area. Divide by 100 for squares, add waste, and multiply by bundles per square. For a 40 × 28 ft ranch with a 1 ft overhang and a 6/12 pitch that is ${n(exRanch.roofArea)} sq ft, ${n(exRanch.squares, 2)} squares and ${exRanch.bundles} bundles with 10% waste.`,
   },
@@ -88,24 +84,8 @@ const faqs = [
     a: 'Measure the house’s outside walls from the ground, add the overhang on each side, and find the pitch (from the plans, a pitch gauge in the attic, or by counting siding courses on a gable end). The calculator turns the footprint and pitch into roof area. If you can safely measure each roof face, use “Measured area” instead.',
   },
   {
-    q: 'How much waste should I add for shingles?',
-    a: `A common allowance is about 10% for a simple gable roof and 15% or more for hip roofs and roofs with valleys and dormers, because more shingles are cut at every angle. For the same 40 × 28 ft house, a gable needs ${exRanch.bundles} bundles at 10% while a hip roof needs ${exHip.bundles} at 15%.`,
-  },
-  {
-    q: 'Does the shingle count include starter strip and ridge cap?',
-    a: 'No — they are counted separately because they come in their own bundles. The calculator adds starter strip for the eaves (and rakes, if you choose) and hip & ridge cap for every ridge and hip, using feet per bundle from the manufacturer.',
-  },
-  {
     q: 'How does roof pitch change how many shingles I need?',
     a: `A steeper roof has more surface over the same footprint. At 4/12 the roof is about ${n((pitchFactor(4) - 1) * 100, 1)}% bigger than its footprint, at 6/12 about ${n((pitchFactor(6) - 1) * 100, 1)}%, at 8/12 about ${n((pitchFactor(8) - 1) * 100, 1)}% and at 12/12 about ${n((pitchFactor(12) - 1) * 100, 1)}%.`,
-  },
-  {
-    q: 'How many bundles of shingles do I need for a 2,000 sq ft roof?',
-    a: `For 2,000 sq ft of roof surface (20 squares) at 3 bundles per square: ${sizeRows[2].simple} bundles with 10% waste or ${sizeRows[2].hip} with 15%. Note that a 2,000 sq ft house usually has more than 2,000 sq ft of roof once overhangs and pitch are added.`,
-  },
-  {
-    q: 'How many rolls of underlayment do I need?',
-    a: `Divide the roof area by the roll’s coverage after laps: about 1,000 sq ft for a typical synthetic roll, 400 sq ft for #15 felt and 200 sq ft for #30 felt. The ${n(exRanch.roofArea)} sq ft ranch roof needs ${exRanch.underlaymentRolls} synthetic roll${exRanch.underlaymentRolls === 1 ? '' : 's'}.`,
   },
 ];
 

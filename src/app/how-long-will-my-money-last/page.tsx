@@ -41,40 +41,12 @@ const FAQS = [
     a: 'With a $1,000,000 nest egg earning an assumed 5.0% annual return: (1) Withdrawing $40,000 per year (a 4.0% initial withdrawal rate) rising with 3.0% inflation lasts approximately 36.4 years, sustaining retirement well past age 100 for a 65-year-old. (2) Withdrawing $60,000 per year rising with 3.0% inflation lasts approximately 20.5 years. (3) Withdrawing $80,000 per year lasts approximately 14.1 years.',
   },
   {
-    q: 'What is the 4% rule?',
-    a: 'The 4% rule is an empirical retirement guideline established by financial planner William Bengen in his landmark 1994 paper. Bengen examined historical 30-year rolling retirement periods back to 1926 and found that a retiree with a 50/50 stock/bond asset allocation could withdraw 4.0% of their initial portfolio in Year 1, increase subsequent dollar withdrawals by the exact rate of inflation each year, and never exhaust their money over 30 years.',
-  },
-  {
-    q: 'Is the 4% rule still useful today?',
-    a: 'The 4% rule remains a helpful benchmark, but it is a static rule of thumb rather than an immutable law. It was based on past US market returns over 30-year periods, so it is not a guarantee. People retiring early, or planning for a longer retirement, often test a lower starting rate, or spending rules that trim withdrawals after bad market years. Use the scenarios in this calculator to see how sensitive your plan is.',
-  },
-  {
-    q: 'What return should I assume for my retirement portfolio?',
-    a: 'No one knows future returns, and the right assumption depends on how your savings are invested. Cash-like savings earn roughly what savings accounts pay today; a mix with stocks may earn more over time but swings more. Try a cautious figure, then use the “lower return” scenario to see how much your plan depends on it. This is not a forecast or advice.',
-  },
-  {
-    q: 'Should I include Social Security or a pension in the calculation?',
-    a: 'Yes. Guaranteed lifetime income from Social Security, defined-benefit pensions, or annuities directly offsets how much cash you must draw from your personal investment portfolio. For example, if you require $50,000 annual spending and receive $20,000 from Social Security starting at age 67, your portfolio only needs to provide $30,000, significantly extending your nest egg’s longevity.',
-  },
-  {
     q: 'How does inflation change how long my money lasts?',
     a: 'Inflation compounds expenses over time. At 3.0% annual inflation, a $40,000 annual budget in Year 1 requires $53,757 by Year 10 and $72,244 by Year 20 to purchase the identical basket of goods. Failing to account for inflation creates a false sense of security; an unadjusted portfolio lasting 20 years often runs dry 5 to 6 years sooner under persistent 3% inflation.',
   },
   {
     q: 'How much can I withdraw so my money lasts until I am 95?',
     a: 'Using the "How Much Can I Spend?" tab, a 65-year-old with $500,000 earning an assumed 5.0% return with 3.0% inflation can sustainably spend $22,810.94 in Year 1 (approximately $1,901/month), escalating with inflation each year to maintain purchasing power through age 95.',
-  },
-  {
-    q: 'What is sequence-of-returns risk?',
-    a: 'Sequence-of-returns risk refers to the danger that negative investment returns occur early in your retirement when you are actively selling assets. Even if long-term average returns match historical expectations, suffering steep market drops in Years 1 and 2 permanently depletes unit shares, leaving fewer assets to participate in subsequent recoveries. Our built-in stress test demonstrates this impact numerically.',
-  },
-  {
-    q: 'Are the withdrawals calculated before or after tax?',
-    a: 'The calculator models withdrawals in pre-tax or after-tax terms depending on your situation. If withdrawing from traditional tax-deferred accounts (Traditional IRA, 401k), ordinary income taxes will be withheld, requiring a higher gross distribution to achieve your take-home living budget. Qualified Roth IRA distributions, in contrast, are completely tax-free.',
-  },
-  {
-    q: 'Can my money last forever?',
-    a: 'Yes. If your annual withdrawal rate is less than or equal to your portfolio’s net annual earnings (e.g. withdrawing $25,000 on a $500,000 portfolio earning 5.0%), the principal capital remains untouched. In that scenario, your savings will last indefinitely under steady return assumptions.',
   },
 ];
 

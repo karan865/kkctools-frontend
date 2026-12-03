@@ -84,10 +84,6 @@ const faqs = [
     a: `Resurfacing usually means sanding the floor to bare wood and refinishing it — ${$r(METHODS.sand.low, METHODS.sand.high)} per sq ft, plus ${$r(STAIN.low, STAIN.high)} if you stain. For 500 sq ft that is about ${$(quickRefinish(500).total)} natural or ${$(ex500.sand.total)} stained. If a contractor uses “resurfacing” for a screen and recoat, the price is ${$r(METHODS.recoat.low, METHODS.recoat.high)} per sq ft instead.`,
   },
   {
-    q: 'How much cheaper is a screen and recoat than a full refinish?',
-    a: `Roughly a third of the price: ${$r(METHODS.recoat.low, METHODS.recoat.high)} per sq ft against ${$r(METHODS.sand.low, METHODS.sand.high)}. On 1,000 sq ft that is about ${$(homeRecoat.total)} versus ${$(home.total)}. It only works while the old finish is intact — it cannot remove scratches that go into the wood, and it cannot change the colour.`,
-  },
-  {
     q: 'Is dustless refinishing worth the extra cost?',
     a: `Dustless refinishing runs ${$r(METHODS.dustless.low, METHODS.dustless.high)} per sq ft against ${$r(METHODS.sand.low, METHODS.sand.high)} for a standard sand — about ${$(homeDustless.total - home.total)} more on 1,000 sq ft. It is worth it if you are living in the house during the work, have allergies or asthma in the family, or have open-plan rooms where dust would travel. The finished floor is the same.`,
   },
@@ -96,24 +92,8 @@ const faqs = [
     a: `Fixr puts it at ${$r(EXTRAS.stairs.low, EXTRAS.stairs.high)} per step — far more per square foot than open floor, because every tread has edges and corners the big sander cannot reach. A 13-step staircase is about ${$(stairs13.amount)} (${$(stairs13.low)}–${$(stairs13.high)}). Painted risers, spindles and handrails cost extra.`,
   },
   {
-    q: 'Is it cheaper to refinish or replace hardwood floors?',
-    a: `Usually, by a wide margin. On 500 sq ft, a full sand with stain is about ${$(ex500.sand.total)} and a recoat about ${$(ex500.recoat.total)}; new hardwood at This Old House’s ${$r(REPLACE.low, REPLACE.high)} per sq ft installed is about ${$(ex500.replace.total)} at the midpoint (${$(ex500.replace.low)}–${$(ex500.replace.high)}). Replace only when the boards are cupped, rotten, too thin to sand or badly water-damaged.`,
-  },
-  {
     q: 'Can I refinish hardwood floors myself, and what does it cost?',
     a: `Yes, if you are patient. This Old House puts a DIY job at $500–$1,000 for rentals, abrasives, finish and safety gear. For 300 sq ft with stain, the calculator’s shopping list (including a shop vacuum) is about ${$(diy300.total)} against roughly ${$(pro300.total)} for a pro. The risk is the drum sander: let it stop on the floor and it cuts a dip that only more sanding removes.`,
-  },
-  {
-    q: 'How many times can a hardwood floor be refinished?',
-    a: 'This Old House says a solid hardwood floor can be refinished up to about 12 times, and engineered wood usually only once or twice, because each full sand removes a thin layer of wood. A screen and recoat removes no wood, so it does not use up that allowance.',
-  },
-  {
-    q: 'How often should hardwood floors be refinished?',
-    a: 'This Old House suggests every 7–10 years for a properly protected floor. Recoating more often — whenever the finish looks dull in the traffic lanes but has not worn through — stretches the time between full sandings.',
-  },
-  {
-    q: 'Is my refinishing quote fair?',
-    a: `Divide the quote by the area. ${$(quote.amount)} for ${n(quote.area)} sq ft is ${$(quote.amount / quote.area, 2)} per sq ft — within the range for a full sand with stain (${$(quoteRange.low)}–${$(quoteRange.high)}), and above the range without stain (${$(quoteRangeNoStain.low)}–${$(quoteRangeNoStain.high)}). Enter your own quote in the calculator to check it the same way.`,
   },
 ];
 

@@ -45,30 +45,6 @@ const faqs = [
     q: 'Do numbers count as words in an essay?',
     a: 'In this counter, yes: figures such as 2026, 2,500 and 15.4 each count as one word. A toggle leaves standalone numbers out. Check your assignment rules, because some instructors exclude numbers.',
   },
-  {
-    q: 'How are contractions counted?',
-    a: 'It’s, don’t, we’ve and they’re count as one word each, with straight or curly apostrophes.',
-  },
-  {
-    q: 'What is the ideal word count for a college essay?',
-    a: 'There is no single ideal length. Use the limit printed in your prompt or syllabus: type it as the target in the Essay Limit tab, and add a minimum and maximum if you were given a range. The bar then shows how many words are left or over.',
-  },
-  {
-    q: 'How fast does the average person read?',
-    a: 'Pace varies by reader and text. The reading-time default here is an editable 238 words per minute, a published estimate we are still verifying, so treat the minutes as a rough guide. You can measure your own pace with our Reading Time Calculator.',
-  },
-  {
-    q: 'Why does my word count differ between Google Docs and Microsoft Word?',
-    a: 'Tools use different rules for hyphens, numbers, dashes and links. Google Docs also leaves headers, footers and footnotes out of its count unless you select that text. Compare the same text under the same rules before worrying about a small gap.',
-  },
-  {
-    q: 'What are stop words, and why ignore them?',
-    a: 'Stop words are high-frequency grammatical particles—such as "the", "and", "is", "in", and "of"—that provide syntactic structure but carry little topical meaning. In keyword density and phrase frequency analysis, ignoring stop words lets you see the core thematic vocabulary driving your draft rather than common English function words. In this tool, filtering stop words affects only the frequency table and never changes your headline word count.',
-  },
-  {
-    q: 'Is my text safe and private on this site?',
-    a: 'Yes. The counting runs in your browser. Your text is not uploaded or stored.',
-  },
 ];
 
 export default function WordCounterPage() {

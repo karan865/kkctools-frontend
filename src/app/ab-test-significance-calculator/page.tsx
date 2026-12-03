@@ -34,40 +34,12 @@ const faqs = [
     a: 'A p-value is the probability of observing a difference at least as large as the one seen in your experiment, assuming the null hypothesis (that there is zero true difference between A and B) is true. It is NOT the probability that variant B is better than A, nor is it the probability that the null hypothesis is true. A p-value of 0.03 means that if A and B were identical, an effect this large would occur 3% of the time purely by chance.',
   },
   {
-    q: 'One-sided or two-sided: which should I use?',
-    a: 'A two-sided test is the standard default for online experimentation because it detects both positive lifts and unexpected negative drops. A one-sided test assumes from the outset that the variant cannot perform worse than control; while it requires slightly less sample size to achieve significance in the expected direction, it inflates false positive risk if the direction was chosen after inspecting the data.',
-  },
-  {
     q: 'How many visitors do I need for an A/B test?',
     a: 'Required sample size depends on four mathematical parameters: (1) baseline conversion rate, (2) minimum detectable effect (MDE), (3) significance level α (such as 0.05 for 95% confidence), and (4) statistical power 1 − β (such as 0.80 or 80% power). Use Tab 2 of our calculator to compute the exact visitor count per arm before launching your test.',
   },
   {
-    q: 'Can I stop an A/B test as soon as it becomes significant?',
-    a: 'No. Stopping an experiment the moment p drops below 0.05 (known as continuous peeking or early stopping) inflates the false positive rate well above the 5% you planned for, and the more often you check, the higher it goes. You must determine your required sample size in advance and run the test until that sample size is reached across complete business cycles (such as full 7-day weeks).',
-  },
-  {
-    q: 'How do I test more than two variants (A/B/C testing)?',
-    a: 'When testing multiple treatment arms against a single control, each extra comparison increases the family-wise error rate (the probability of at least one false positive). To correct for this multiplicity, apply a family-wise error correction such as Bonferroni (α ÷ m) or Šidák (1 − (1 − α)^(1/m)), available in Tab 3 of this calculator.',
-  },
-  {
-    q: 'Which confidence level should I use (90%, 95%, or 99%)?',
-    a: '95% confidence (significance level α = 0.05) is the most common convention, and it is this calculator’s default. 90% confidence (α = 0.10) requires smaller sample sizes and is sometimes used for rapid exploratory tests with lower business risk. 99% confidence (α = 0.01) is used when implementing a false winner carries substantial capital cost or brand liability.',
-  },
-  {
-    q: 'Why is my test not significant even though variant B looks better?',
-    a: 'A variant may show an apparent percentage lift (e.g., +8%), but if your sample size is insufficient, the confidence interval of the difference will still overlap zero. When this happens, random noise cannot be ruled out as the cause of the gap. The test is considered inconclusive or underpowered rather than a confirmed tie.',
-  },
-  {
-    q: 'What is sample ratio mismatch (SRM)?',
-    a: 'Sample Ratio Mismatch (SRM) occurs when the observed ratio of visitors between test variants deviates significantly from the planned split (e.g., expecting a 50/50 allocation but getting 52/48 across 50,000 visitors). Evaluated via a Pearson chi-square goodness-of-fit test, SRM indicates assignment bugs, tracking redirect failures, bot filtering biases, or server performance degradation.',
-  },
-  {
     q: 'Statistical vs practical significance: what is the difference?',
     a: 'Statistical significance tells you whether an observed difference is likely genuine rather than sampling noise. Practical significance assesses whether the absolute magnitude of that difference matters to your business economics. In very large samples (e.g., millions of visitors), a 0.02 percentage point lift may be statistically significant (p < 0.001) yet practically negligible for company revenue.',
-  },
-  {
-    q: 'Frequentist vs Bayesian A/B testing: how do they differ?',
-    a: 'This calculator uses frequentist hypothesis testing (z-scores and p-values), which evaluates long-run error rates assuming a fixed true parameter and zero prior assumptions. Bayesian A/B testing incorporates a prior probability distribution and updates it with data to compute the posterior probability that B is better than A, along with expected loss.',
   },
   {
     q: 'What is a z-score in an A/B test?',

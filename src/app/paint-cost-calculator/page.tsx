@@ -290,17 +290,6 @@ export default function PaintCostCalculatorPage() {
             </p>
           </section>
 
-          {/* Section 5: Planning to Paint the Inside of Your Home */}
-          <section className={styles.section}>
-            <h2 className={styles.sectionHeading}>Planning to Paint the Inside of Your Home</h2>
-            <p className={styles.paragraph}>
-              When painting the inside of your home, professional contractors recommend a strict top-to-bottom sequence: patch and prep <Link href="/drywall-calculator/" className={styles.inlineLink}>drywall</Link> first (or hang fresh panels), paint the ceiling next, roll the walls third, and finish with baseboards and door casings last. If you are also refreshing adjoining surfaces, plan bathroom walls with our <Link href="/bathroom-remodel-cost-calculator/" className={styles.inlineLink}>Bathroom Remodel Cost Calculator</Link> or floor surfaces with our <Link href="/floor-refinishing-cost-calculator/" className={styles.inlineLink}>Floor Refinishing Cost Calculator</Link> and <Link href="/tile-calculator/" className={styles.inlineLink}>Tile Calculator</Link>.
-            </p>
-            <p className={styles.paragraph}>
-              When tackling an entire floor plan, use our calculator&apos;s <strong>multi-room mode</strong> to aggregate bedrooms, hallways, and living rooms into one combined material order. For accurate dimensions, calculate total room floor space with our <Link href="/square-footage-calculator/" className={styles.inlineLink}>Square Footage Calculator</Link>, estimate trim and baseboard molding with the <Link href="/linear-foot-calculator/" className={styles.inlineLink}>Linear Foot Calculator</Link>, or draft a formal project bid using the <Link href="/construction-estimate-template/" className={styles.inlineLink}>Construction Estimate Template</Link>.
-            </p>
-          </section>
-
           {/* Section 6: DIY vs Professional Cost Breakdown */}
           <section className={styles.section}>
             <h2 className={styles.sectionHeading}>Interior House Painting Cost Breakdown: DIY vs. Hiring a Professional</h2>

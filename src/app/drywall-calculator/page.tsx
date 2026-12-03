@@ -39,7 +39,8 @@ import {
   type DrywallInput,
   type SurfaceItem,
 } from '@/lib/drywall-engine';
-import styles from './page.module.css';
+import styles from './page.module.css';import MadeBy from '@/components/seo/MadeBy';
+
 
 export const dynamic = 'force-static';
 
@@ -153,10 +154,6 @@ const sqftPerPail = n(PAIL_GAL / COMPOUND_GAL_PER_SQFT);
 // ---------- FAQ (answers built from the engine numbers above) ----------
 const faqs = [
   {
-    q: 'How many sheets of drywall do I need for a 12×12 room?',
-    a: `With 8 ft walls and 10% extra, a 12×12 room needs ${bed12WallsOnly.sheets} sheets of 4×8 drywall for the walls only, or ${bed12WithCeiling.sheets} sheets if you also cover the ceiling. Subtracting one standard door and one window brings the walls-and-ceiling figure to ${exBed.sheets} sheets. With 4×12 sheets the same room needs ${bySize(exBed, 'ft4x12')}.`,
-  },
-  {
     q: 'How do I calculate drywall square footage?',
     a: 'Add the walls and the ceiling. Wall area = 2 × (length + width) × wall height; ceiling area = length × width. Then subtract doors and windows. A 12×12 room with 8 ft walls has 384 sq ft of walls and 144 sq ft of ceiling — 528 sq ft before openings.',
   },
@@ -165,36 +162,12 @@ const faqs = [
     a: 'Multiply the sheet’s width by its length: a 4×8 sheet covers 32 sq ft, 4×9 covers 36, 4×10 covers 40, 4×12 covers 48 and 4×16 covers 64 sq ft. A metric 1200×2400 mm board covers 2.88 m².',
   },
   {
-    q: 'How much joint compound do I need?',
-    a: `USG lists its Sheetrock All Purpose joint compound at about 10 gallons per 1,000 sq ft of board for the usual three coats, so one 4.5 gallon pail covers roughly ${sqftPerPail} sq ft. A 12×12 bedroom with a ceiling, one door and one window needs about ${n(exBed.compoundGal, 1)} gallons with 10% extra — ${exBed.pails} pails.`,
-  },
-  {
-    q: 'How much drywall tape do I need?',
-    a: `Georgia-Pacific puts typical use at about 350 linear feet of paper tape per 1,000 sq ft of board. The same 12×12 bedroom needs about ${n(mToFt(exBed.tapeM))} ft with 10% extra, so one 250 ft roll is enough.`,
-  },
-  {
-    q: 'How many screws per sheet of drywall?',
-    a: `On studs 16 in on center with screws every 16 in, a 4×8 sheet hung across the studs takes ${screwTable[0].wall16} screws on a wall. On a ceiling, where screws go every 12 in, it takes ${screwTable[0].ceil16}. That works out to roughly ${n(wallScrewsPer1000)} screws per 1,000 sq ft of walls and ${n(ceilScrewsPer1000)} per 1,000 sq ft of ceilings.`,
-  },
-  {
     q: 'Should I subtract doors and windows from my drywall estimate?',
     a: 'Yes — subtract them to get the true area to cover. A standard 36 × 80 in door is 20 sq ft and a 36 × 48 in window is 12 sq ft. Keep your waste allowance, though: the pieces you cut out around openings are often too small to reuse.',
   },
   {
-    q: 'How much extra drywall should I buy?',
-    a: 'Georgia-Pacific recommends allowing 10% to 15% extra for cutting and piecing. Use the top of that range — or more — for rooms with many corners, short walls, angled ceilings or lots of openings.',
-  },
-  {
-    q: 'Should drywall be hung horizontally or vertically?',
-    a: 'Ceiling boards go across (perpendicular to) the joists. On walls, Georgia-Pacific’s installation guide allows boards to be hung either horizontally or vertically. Hang the ceiling before the walls, and use longer sheets where you can to avoid end joints.',
-  },
-  {
     q: 'Should I use ½ inch or ⅝ inch drywall?',
     a: '½ in board is the normal choice for walls and ceilings in homes. ⅝ in fire-rated (Type X) board is used where codes call for extra fire resistance — for example the US residential code requires it on the ceiling of a garage that has living space above — and it also resists sagging better on ceilings. Check what your local code requires.',
-  },
-  {
-    q: 'How heavy is a sheet of drywall?',
-    a: `Using USG’s nominal weights, a 4×8 sheet weighs about ${weight48('regular12')} lb in regular ½ in board, ${weight48('light12')} lb in lightweight ½ in board and ${weight48('typeX58')} lb in ⅝ in Type X. Weight goes up in proportion to the sheet size.`,
   },
   {
     q: 'Is Sheetrock the same as drywall or plasterboard?',
@@ -242,6 +215,7 @@ export default function DrywallCalculatorPage() {
           >
             <DrywallCalculator />
           </ToolShell>
+          <MadeBy />
         </section>
 
         <div className={styles.adBlock}>

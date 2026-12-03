@@ -25,7 +25,8 @@ import {
   type RebarInput,
   type RebarItem,
 } from '@/lib/rebar-engine';
-import styles from './page.module.css';
+import styles from './page.module.css';import MadeBy from '@/components/seo/MadeBy';
+
 
 export const dynamic = 'force-static';
 
@@ -100,40 +101,16 @@ const b12 = barById('mm12');
 // ---------- FAQ ----------
 const faqs = [
   {
-    q: 'How do I calculate how much rebar I need for a slab?',
-    a: `Take the cover off each edge, then count the bars each way: span ÷ spacing, rounded up, plus one. Multiply each count by the bar length and add the two directions. A 12×12 ft slab with #4 bars 18 in apart and 3 in cover has ${exPatioNoWaste.bars} bars and ${n(mToFt(exPatioNoWaste.netLengthM))} ft of steel. With 10% extra that is ${exPatio.pieces} bars of 20 ft.`,
-  },
-  {
     q: 'How much does rebar weigh per foot?',
     a: 'Standard US bars weigh about: #3 0.376 lb/ft, #4 0.668 lb/ft, #5 1.043 lb/ft, #6 1.502 lb/ft, #7 2.044 lb/ft and #8 2.670 lb/ft. A 20 ft #4 bar weighs about 13.4 lb.',
-  },
-  {
-    q: 'How do I calculate reinforcement steel weight in kg?',
-    a: `Multiply the total length in metres by the mass per metre of the bar. Mass per metre comes from the bar's cross-section × 7,850 kg/m³, which is close to diameter² ÷ 162 with the diameter in mm. A 12 mm bar is ${n(b12.kgPerM, 3)} kg/m, so 50 bars of 6 m weigh about ${n(exList.weightKg)} kg.`,
   },
   {
     q: 'What size rebar should I use for a slab or driveway?',
     a: 'Many home slabs, patios and driveways use #3 or #4 bars (10 or 12 mm in metric), and heavier slabs use larger sizes. The right size depends on slab thickness, loads and soil, so use what your plans, engineer or local code specify.',
   },
   {
-    q: 'How far apart should rebar be in a slab?',
-    a: 'Grids in home slabs are commonly placed somewhere between 12 and 24 in apart each way. Closer spacing means more bars and more steel — the calculator shows how much. Follow the spacing on your drawings where you have them.',
-  },
-  {
-    q: 'How much should rebar overlap?',
-    a: `A common field rule of thumb is a lap of about 40 bar diameters — about ${n(40 * 0.5)} in for a #4 bar or ${n(40 * 12)} mm for a 12 mm bar. Required laps vary with bar size, concrete strength and the design code, so the lap shown on your drawings always takes priority. You can change the lap in the calculator.`,
-  },
-  {
     q: 'How much concrete cover does rebar need?',
     a: 'ACI 318 calls for 3 in (75 mm) of cover where concrete is cast against and permanently in contact with the ground, such as footings. Other locations need different covers. In slabs on the ground, bars sit on chairs so concrete surrounds them.',
-  },
-  {
-    q: 'What do rebar numbers like #4 and #5 mean?',
-    a: 'In the US the bar number is the diameter in eighths of an inch: #4 is 4/8 = ½ in (12.7 mm) and #5 is ⅝ in (15.9 mm). The nearest metric sizes are 12 mm and 16 mm, which is what the calculator picks when you switch units.',
-  },
-  {
-    q: 'How many 20 ft bars of rebar do I need?',
-    a: `Add up the total length of steel including laps, add an allowance for offcuts, and divide by 20 ft, rounding up. For a 20×24 ft driveway with #4 bars at 18 in that is ${n(mToFt(exDrive.orderLengthM))} ft with 10% extra — ${exDrive.pieces} bars of 20 ft.`,
   },
   {
     q: 'Should I use rebar or wire mesh?',
@@ -185,6 +162,7 @@ export default function RebarCalculatorPage() {
           >
             <RebarCalculator />
           </ToolShell>
+          <MadeBy />
         </section>
 
         <div className={styles.adBlock}>

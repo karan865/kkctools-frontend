@@ -35,48 +35,16 @@ const faqs = [
     a: 'Feed rate is calculated by multiplying Spindle RPM by the number of cutting flutes (teeth) and the chip load per tooth: Feed Rate (IPM) = RPM × Flutes × Chip Load (in/tooth). In metric: Feed Rate (mm/min) = RPM × Flutes × Chip Load (mm/tooth).',
   },
   {
-    q: 'What is chip load, and how do I calculate it?',
-    a: 'Chip load (feed per tooth or fz) is the physical thickness of material sheared off by each individual cutting edge as it sweeps through the workpiece. If you know your machine feed rate and RPM, you can reverse-calculate chip load: Chip Load = Feed Rate ÷ (RPM × Number of Flutes).',
-  },
-  {
-    q: "What if the calculated RPM is higher than my machine's maximum?",
-    a: 'If your calculated RPM exceeds your spindle ceiling, cap your spindle at its maximum rating and re-scale your feed rate downward using Feed = Max_RPM × Flutes × Target_Chip_Load. This maintains proper tooth chip thickness and prevents catastrophic tool rubbing and thermal wear.',
-  },
-  {
-    q: 'Why is my cut making dust, burning or chattering?',
-    a: 'Dust and burning indicate that chip load is too thin—the tool edge is scraping and friction-heating rather than cutting clean chips (cure: increase feed or drop RPM). Chatter and screaming indicate tool deflection, excessive stickout, loose workholding, or an overloaded flute gullet (cure: reduce depth of cut or check tool stickout).',
-  },
-  {
-    q: 'What chip load should I use for wood, MDF, acrylic and aluminum on a router?',
-    a: 'Use the chip load from your cutter maker’s chart for that exact tool (diameter, flute count, coating) and material. It varies a lot between tools, so this calculator doesn’t assume one: enter the maker’s starting value, make a test cut, then adjust. Dust or burning usually means the chip is too thin (feed up or RPM down); chatter or a squealing tool usually means it is too heavy.',
-  },
-  {
     q: 'How does carbide vs HSS or a coating change SFM?',
     a: 'Solid carbide tools generally withstand 2× to 3× higher surface speeds (SFM) than High-Speed Steel (HSS) because carbide retains hot hardness up to 800°C–1000°C. Advanced PVD coatings like TiAlN (Titanium Aluminum Nitride) or AlTiN allow another 20% to 50% increase in SFM by forming an aluminum oxide thermal barrier in high-temperature metal cuts.',
-  },
-  {
-    q: 'What is radial chip thinning (high speed machining)?',
-    a: 'When radial width of cut (stepover / WOC) is less than 50% of cutter diameter, the cutter centerline never enters the cut, and the maximum chip thickness generated is physically thinner than the programmed linear advance. To maintain true chip thickness and avoid rubbing, multiply programmed feed by the thinning factor: D ÷ [2 × √(D × WOC − WOC²)].',
-  },
-  {
-    q: 'How do I calculate drilling feed per revolution?',
-    a: 'Drilling feed is programmed as Feed Rate = Spindle RPM × Feed per Revolution (IPR or mm/rev). For twist drills with 2 cutting lips, chip load per lip is simply half of the feed per revolution (IPR ÷ 2).',
   },
   {
     q: 'How do I calculate tapping feed rate?',
     a: 'For unified inch threads: Feed Rate (IPM) = Spindle RPM × (1 ÷ TPI). For metric threads: Feed Rate (mm/min) = Spindle RPM × Thread Pitch (mm). Linear axis travel must stay precisely synchronized to spindle rotation during rigid tapping.',
   },
   {
-    q: 'How do I convert SFM to m/min?',
-    a: 'Multiply Surface Feet per Minute (SFM) by 0.3048 to obtain cutting speed in meters per minute (Vc). Conversely, multiply meters per minute by 3.28084 to obtain SFM.',
-  },
-  {
     q: 'How does depth of cut change feeds, MRR and power?',
     a: 'Axial Depth of Cut (DOC) and radial Width of Cut (WOC) determine Material Removal Rate: MRR = WOC × DOC × Feed Rate. Increasing DOC increases spindle horsepower torque requirements and tool bending deflection without altering per-tooth chip thickness.',
-  },
-  {
-    q: 'Where do cutting-data charts come from, and can I trust them?',
-    a: 'Tool maker cutting charts originate from controlled dynamometer laboratory tests measuring cutting forces, tool wear progression, and temperature rise in specific alloy grades. Always treat catalog charts as baseline starting values; adjust for your specific machine rigidity, workholding setup, and tool stickout.',
   },
 ];
 

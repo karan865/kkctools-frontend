@@ -24,14 +24,6 @@ export const metadata: Metadata = buildMetadata({
 
 const FAQ_ITEMS = [
   {
-    q: 'What is the CAGR formula?',
-    a: 'The compound annual growth rate (CAGR) formula is: CAGR = (Ending Value ÷ Starting Value)^(1 ÷ Years) − 1. It calculates the constant annual rate of return that would take an investment or revenue figure from its beginning balance to its ending balance over a specified number of years.',
-  },
-  {
-    q: 'How do you calculate CAGR in Excel or Google Sheets?',
-    a: 'In Excel or Google Sheets, calculate CAGR using direct power math: =(Ending_Cell / Starting_Cell)^(1 / Years_Cell) - 1. Alternatively, use the built-in function =RRI(Years, Starting_Value, Ending_Value) or the financial rate function =RATE(Years, 0, -Starting_Value, Ending_Value).',
-  },
-  {
     q: 'CAGR vs average annual growth rate: what is the difference?',
     a: 'Average annual growth is the simple arithmetic mean of individual annual percentage changes, while CAGR is the geometric mean. Arithmetic averages routinely overstate growth because they ignore the compounding loss of drawdowns. For example, a sequence of −50%, +30%, and +20% has an arithmetic average of 0.0%, but the actual CAGR is −7.95% because 100 drops to 50, then recovers to 65, and finishes at 78.',
   },
@@ -40,20 +32,8 @@ const FAQ_ITEMS = [
     a: 'The Rule of 72 is a quick mental-math approximation to estimate doubling time: Years to Double ≈ 72 ÷ Annual Growth Rate (%). For instance, at 8% annual growth, 72 ÷ 8 = 9.00 years. The mathematically exact doubling time is ln(2) ÷ ln(1 + 0.08) = 9.01 years, meaning the Rule of 72 is accurate to within 0.01 years for rates near 8%.',
   },
   {
-    q: 'What is considered a good CAGR?',
-    a: 'A "good" CAGR depends entirely on the asset class, macroeconomic inflation, risk level, and time horizon. Broad market equity indices, venture portfolios, commercial real estate, and government treasury bonds each carry distinct historical returns and risk profiles. CAGR measures the geometric return achieved, but does not measure the risk or volatility taken to achieve it.',
-  },
-  {
-    q: 'How do I calculate CAGR for months or fractional days?',
-    a: 'To calculate CAGR for fractional periods, convert the duration into fractional years. If an asset grew over 18 months, use Years = 18 ÷ 12 = 1.5. If measuring between calendar dates, divide the elapsed calendar days by 365.25: Years = Elapsed Days ÷ 365.25. The CAGR formula remains unchanged: (End ÷ Start)^(1 ÷ Years) − 1.',
-  },
-  {
     q: 'How do I find the ending value from a known CAGR?',
     a: 'To project future value using CAGR, rearrange the equation: Ending Value = Starting Value × (1 + CAGR)^Years. For example, $10,000 growing at an 8% CAGR over 5 years yields 10,000 × (1.08)^5 = $14,693.28.',
-  },
-  {
-    q: 'Does CAGR account for interim dividends or cash distributions?',
-    a: 'Standard CAGR calculations only compare the starting balance to the final balance. If dividends or cash flows are paid out and reinvested back into the asset, they should be included in the ending value. If dividends are withdrawn and spent elsewhere, CAGR will understate the total return of the position.',
   },
   {
     q: 'Can CAGR be negative? What happens if the start value is negative?',
@@ -62,14 +42,6 @@ const FAQ_ITEMS = [
   {
     q: 'CAGR vs IRR (Internal Rate of Return): when should I use each?',
     a: 'Use CAGR when evaluating a single lump-sum investment with no intermediate deposits or withdrawals. Use IRR (or XIRR for irregular dates) whenever there are multiple cash inflows, ongoing monthly dollar-cost averaging, dividend disbursements, or partial capital liquidations during the investment lifecycle.',
-  },
-  {
-    q: 'What is the exact doubling time formula?',
-    a: 'The mathematically exact formula for doubling time is: Doubling Time = ln(2) ÷ ln(1 + r), where ln is the natural logarithm and r is the annual growth rate as a decimal (e.g. 0.07 for 7%). For example, at 7%, ln(2) ÷ ln(1.07) = 0.69315 ÷ 0.06766 = 10.24 years.',
-  },
-  {
-    q: 'What is the compound growth formula?',
-    a: 'The general compound growth formula is A = P × (1 + r ÷ n)^(n × t), where A is final amount, P is initial principal, r is nominal annual interest rate, n is compounding frequency per year, and t is time in years. In CAGR, annual compounding is assumed (n = 1), simplifying to A = P × (1 + CAGR)^t.',
   },
 ];
 

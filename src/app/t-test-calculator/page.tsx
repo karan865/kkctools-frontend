@@ -33,14 +33,6 @@ export const metadata: Metadata = buildMetadata({
 
 const FAQ_ITEMS = [
   {
-    q: 'What is a t-test?',
-    a: 'A t-test is an inferential statistical test that assesses whether the difference between sample means is statistically significant or could reasonably be attributed to random sampling variability. Introduced by William Sealy Gosset in 1908 under the pen name "Student", the test relies on the Student-t distribution when population standard deviations are unknown and estimated from sample data.',
-  },
-  {
-    q: 'Which t-test should I use: one-sample, two-sample, or paired?',
-    a: 'Use a one-sample t-test when comparing a single group mean against a known constant benchmark (μ₀). Use a paired t-test when observations are matched or come in pairs (such as pre-test and post-test scores from the same subjects). Use an independent two-sample t-test when comparing two completely distinct, unrelated participant or experimental groups.',
-  },
-  {
     q: 'Why does this calculator default to Welch’s t-test instead of Student’s pooled t-test?',
     a: 'Classical Student’s t-test assumes homogeneity of variance (equal variances across both groups). When the variances differ, and especially when the group sizes differ too, the pooled test’s false-positive rate can drift away from the α you chose. Welch’s test does not assume equal variances and gives almost the same answer as the pooled test when the variances are equal, so this calculator uses Welch by default. Pick the pooled test only if you have a reason to assume equal variances.',
   },
@@ -49,20 +41,8 @@ const FAQ_ITEMS = [
     a: 'The p-value is the probability of observing a test statistic at least as extreme as the one calculated, assuming that the null hypothesis (H₀) of no true difference is completely true. It is NOT the probability that the null hypothesis itself is true, nor does it measure the magnitude or practical importance of the observed difference.',
   },
   {
-    q: 'When should I choose a one-tailed versus a two-tailed hypothesis test?',
-    a: 'A two-tailed test evaluates for differences in either direction (x̄₁ ≠ x̄₂) and is the standard scientific default. A one-tailed test (x̄₁ > x̄₂ or x̄₁ < x̄₂) should only be chosen prior to data collection when an effect in the opposing direction is theoretically impossible or completely irrelevant to decision-making.',
-  },
-  {
-    q: 'What are the core mathematical assumptions of a t-test?',
-    a: 'The primary assumptions include: (1) Continuous interval or ratio data, (2) Independence of observations (or paired independence for paired designs), (3) Approximate normality of data distributions (or normality of pairwise differences), and (4) Homogeneity of variance (required only for Student’s pooled test, but avoided by using Welch’s t-test).',
-  },
-  {
     q: 'What is Cohen’s d and Hedges’ g effect size?',
     a: 'While the p-value evaluates statistical significance, effect size quantifies practical magnitude. Cohen’s d measures the standardized difference between means in units of pooled standard deviation. For smaller sample sizes (n < 20), Cohen’s d exhibits a slight upward bias; Hedges’ g multiplies d by a small-sample correction factor to reduce that bias.',
-  },
-  {
-    q: 'How are degrees of freedom (df) calculated in Welch’s t-test?',
-    a: 'While Student’s pooled test uses the integer df = n₁ + n₂ − 2, Welch’s t-test computes fractional degrees of freedom using the Welch–Satterthwaite equation based on the variance and sample size of each group. This fractional df adjusts the shape of the t-distribution curve to accurately reflect the true uncertainty of the unequal variance components.',
   },
   {
     q: 'Can I calculate a t-test using only sample size, mean, and standard deviation?',
@@ -71,10 +51,6 @@ const FAQ_ITEMS = [
   {
     q: 'What should I do if my sample size is small or data are non-normal?',
     a: 'When sample sizes exceed 30, the Central Limit Theorem helps ensure that the sampling distribution of the mean is approximately normal even if the underlying data exhibit moderate skewness. For very small sample sizes (n < 15) with heavy skewness or severe outliers, consider non-parametric alternatives such as the Mann–Whitney U test (for two independent groups) or Wilcoxon signed-rank test (for paired data).',
-  },
-  {
-    q: 'How does a t-test differ from a z-test or ANOVA?',
-    a: 'A z-test requires known population standard deviation (σ), which is rarely available in real-world research. A t-test uses the sample standard deviation (s) and Student-t distribution. One-Way ANOVA extends this comparison to three or more simultaneous groups without compounding Type I error rates.',
   },
 ];
 

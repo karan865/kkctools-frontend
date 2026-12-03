@@ -29,10 +29,6 @@ export const metadata: Metadata = buildMetadata({
 
 const FAQS = [
   {
-    q: 'What does net worth mean?',
-    a: 'Net worth is the total dollar value of everything you own (your assets) minus everything you owe (your liabilities and debt). It serves as the primary metric of overall financial health and accumulated wealth, providing a comprehensive snapshot of your balance sheet at a single point in time.',
-  },
-  {
     q: 'How do I figure out my net worth?',
     a: 'To calculate your net worth, follow three simple steps: (1) Total up your assets, including checking accounts, savings, taxable investments, retirement accounts, home value, and vehicles. (2) Total up all debts, including mortgages, HELOCs, car loans, student loans, and credit card balances. (3) Subtract your total debt from your total assets: Net Worth = Assets − Liabilities.',
   },
@@ -45,28 +41,12 @@ const FAQS = [
     a: 'Include your home at its full estimated fair market value under Assets, and record your remaining mortgage balance under Liabilities. The calculator will automatically subtract the mortgage from the home value to determine your net home equity ($350,000 value − $260,000 mortgage = $90,000 home equity).',
   },
   {
-    q: 'Does my car count toward net worth?',
-    a: 'Yes, but only at its current fair market resale value (e.g., Kelley Blue Book private party value), not what you originally paid for it. Vehicles are depreciating assets. If you have an outstanding auto loan, list the remaining balance under liabilities.',
-  },
-  {
-    q: 'Can net worth be negative?',
-    a: 'Yes, and a negative net worth is very common among young adults, recent college graduates, and medical residents who carry student loans before accumulating substantial savings. As you earn income, pay down principal balances, and invest, your net worth will steadily cross into positive territory.',
-  },
-  {
-    q: 'What is liquid net worth?',
-    a: 'Liquid net worth measures the wealth you can convert into cash quickly without selling illiquid property or paying early retirement withdrawal penalties. By standard financial planning definition, Liquid Net Worth = Cash + Savings + Taxable Brokerage − Non-Mortgage Debt (credit cards, auto loans, student loans).',
-  },
-  {
     q: 'How often should I calculate my net worth?',
     a: 'Reviewing your net worth once every quarter or at the end of each year is ideal. Tracking it too frequently (such as daily or weekly) introduces noise from stock market fluctuations and normal payroll cycles that can cause unnecessary stress.',
   },
   {
     q: 'Net worth vs income: what is the difference?',
     a: 'Income is the cash flow you earn over a period of time (e.g., $90,000 per year from your salary). Net worth is the accumulated wealth you keep and build over time ($250,000 in assets minus debts). Someone with a high income who spends everything has a low net worth, while someone with a moderate income who saves consistently can amass a large net worth.',
-  },
-  {
-    q: 'Is my financial data stored anywhere?',
-    a: 'No. This calculator runs 100% client-side inside your browser. None of your account values, names, or notes are transmitted across a network or stored on any server. If you click "Save Snapshot," it is stored strictly in your local device’s browser storage.',
   },
 ];
 

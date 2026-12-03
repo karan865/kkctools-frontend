@@ -46,30 +46,6 @@ const faqs = [
     q: 'Do spaces count on Twitter (X)?',
     a: 'Yes. Every space bar press and line return carries a weight of 1 character on X, exactly identical to letters and digits.',
   },
-  {
-    q: 'What is the X Premium post limit?',
-    a: 'We have not been able to confirm the current Premium limit from an official page, so we don’t publish a number. Check X’s help center for your plan.',
-  },
-  {
-    q: 'What is the Discord message limit?',
-    a: 'The Other Platforms tab has Discord presets, but they are marked unverified because we could not confirm them from an official page. Check Discord’s help page before relying on them.',
-  },
-  {
-    q: 'Why do different counters show different numbers for Twitter?',
-    a: 'Most generic online character counters simply measure string length or Unicode code points, counting links character by character and emoji as 1 (or 4 UTF-8 bytes). X uses a specialized weighted scoring algorithm where links are transformed to 23 and all emoji weigh 2. KKC Tools implements the published X weighting rules.',
-  },
-  {
-    q: 'How do I split a long post into an X thread?',
-    a: 'Use our Thread Splitter tab! Paste your long essay or article, select your preferred numbering format (such as " 1/n"), and the engine automatically divides your prose at sentence and word boundaries, ensuring no single post exceeds 280 weighted characters and no URLs or emoji are broken.',
-  },
-  {
-    q: 'How much of an Instagram caption shows before "...more"?',
-    a: 'Meta doesn’t document the exact cut, and it can change with the screen. Put the important words first. The preview tile in the tool uses 125 characters as a rough guide only.',
-  },
-  {
-    q: 'Do hashtags count toward the character limit?',
-    a: 'Yes. On both X and Instagram, hashtag characters (including the # symbol and letters) count toward your total character limit. On Instagram, you are also restricted to a maximum of 30 hashtag tags per post regardless of remaining character space.',
-  },
 ];
 
 export default function TwitterCharacterCounterPage() {

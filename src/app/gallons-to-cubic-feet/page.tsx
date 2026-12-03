@@ -40,26 +40,6 @@ const faqs = [
     a: 'To convert gallons to cubic feet, multiply the number of US gallons by 0.133681 (or divide by 7.48052). For example, 100 US gallons × 0.133681 = 13.3681 cubic feet.',
   },
   {
-    q: 'What is the difference between a US gallon and an imperial gallon?',
-    a: 'A US liquid gallon is legally defined as exactly 231 cubic inches (3.785411784 litres). An imperial gallon (used in the UK and Canada) is defined as exactly 4.54609 litres (approximately 277.42 cubic inches). One imperial gallon is approximately 20.1% larger than a US liquid gallon.',
-  },
-  {
-    q: 'How do I convert gallons to m³, and m³ to gallons?',
-    a: 'One cubic metre (m³) contains exactly 1,000 litres, which equals approximately 264.172 US liquid gallons. To convert gallons to m³, multiply gallons by 0.00378541. To convert m³ to gallons, multiply cubic metres by 264.172.',
-  },
-  {
-    q: 'How many gallons does a box of L × W × H hold?',
-    a: 'First compute the volume in cubic feet: Length (ft) × Width (ft) × Height (ft) = Cubic Feet. Then multiply that volume by 7.48052 to find the capacity in US gallons. For example, a 4 ft × 2 ft × 2 ft box has a volume of 16 ft³, which holds 16 × 7.48052 = 119.69 US gallons.',
-  },
-  {
-    q: 'How many litres are in a gallon?',
-    a: 'One US liquid gallon equals exactly 3.785411784 litres. One UK imperial gallon equals exactly 4.54609 litres. One US dry gallon equals approximately 4.40488 litres.',
-  },
-  {
-    q: 'What is a US dry gallon?',
-    a: 'A US dry gallon is a historical unit of volume used for dry agricultural commodities (such as berries and grain). It is legally defined as 1/8 of a US Winchester bushel, equal to exactly 268.8025 cubic inches (approximately 4.40488 litres), making it about 16.4% larger than a liquid gallon.',
-  },
-  {
     q: 'How much does a cubic foot of water weigh?',
     a: 'At 60°F (15.6°C), one cubic foot of fresh water weighs approximately 62.37 pounds (28.29 kilograms). One US gallon of fresh water weighs approximately 8.337 pounds (3.782 kg). Actual water weight varies slightly with temperature and salinity.',
   },

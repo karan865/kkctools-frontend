@@ -31,24 +31,8 @@ export const metadata: Metadata = buildMetadata({
 
 const FAQ_ITEMS = [
   {
-    q: 'What is rise over run, and how do you find slope?',
-    a: 'Rise over run is the foundational mathematical definition of slope (m = rise ÷ run). The “rise” measures the vertical elevation change (up or down), while the “run” measures the horizontal distance traveled. For example, a vertical climb of 1 foot over a 12-foot horizontal span gives a slope of 1 ÷ 12 ≈ 0.0833.',
-  },
-  {
     q: 'How do you convert slope to a percentage?',
     a: 'To convert slope to a percentage grade, divide the vertical rise by the horizontal run and multiply by 100: Percent Slope = (Rise ÷ Run) × 100%. A slope of 1 ÷ 12 equals 8.33% grade.',
-  },
-  {
-    q: 'Is a 10% slope the same as 10°?',
-    a: 'No. Slope percentage and angle in degrees use completely different scales. A 10% slope corresponds to an angle of arctan(0.10) ≈ 5.71°, not 10°. A 100% slope represents an angle of 45° (where rise equals run). An angle of 10° is approximately a 17.63% slope.',
-  },
-  {
-    q: 'What is the maximum slope for a wheelchair ramp?',
-    a: 'Under the 2010 ADA Standards for Accessible Design §405.2, the maximum running slope for an accessible ramp is 1:12 (8.33% grade). Furthermore, §405.6 mandates that the maximum vertical rise for any single ramp run shall not exceed 30 inches (760 mm) before requiring a level landing.',
-  },
-  {
-    q: 'How do you find slope from two points or a table?',
-    a: 'Given two points (x₁, y₁) and (x₂, y₂), the slope formula is m = (y₂ − y₁) ÷ (x₂ − x₁). For a table of values, pick any two consecutive rows and compute the difference in y divided by the difference in x. If the slope remains constant across all rows, the relationship is linear.',
   },
   {
     q: 'What is the rate of change formula?',
@@ -65,18 +49,6 @@ const FAQ_ITEMS = [
   {
     q: 'How much fall does a drain pipe need per foot?',
     a: 'The minimum fall is set by the plumbing code your area has adopted and depends on the pipe size, so check that code or your local inspector. The calculator converts whatever fall you need: 1/4 inch per foot is 0.25 ÷ 12 = 2.08%, and 1/8 inch per foot is 1.04%.',
-  },
-  {
-    q: 'What does 1:12 mean?',
-    a: 'A 1:12 ratio means there is 1 unit of vertical rise for every 12 units of horizontal run. For a ramp, it means 1 inch of rise requires 12 inches (1 foot) of horizontal length.',
-  },
-  {
-    q: 'What is a steep driveway grade?',
-    a: 'Driveway limits are set locally, so check your city or county rules before you build. To check a driveway, measure the rise and the run and enter them: for example, a 2 ft rise over 20 ft of run is 10%, or 5.71°.',
-  },
-  {
-    q: 'What is a difference quotient?',
-    a: 'In calculus, the difference quotient is the algebraic expression [f(x + h) − f(x)] ÷ h. It measures the average rate of change of f(x) over an increment of length h, and its limit as h approaches zero defines the instantaneous rate of change (derivative).',
   },
 ];
 

@@ -80,32 +80,12 @@ const faqs = [
     a: `It depends on the inside diameter. Schedule 40 pipe holds about ${sig(gal1)} gal/ft at 1 in, ${sig(gal2)} gal/ft at 2 in and ${sig(gal4)} gal/ft at 4 in. ½ in Type L copper holds about ${sig(halfL)} gal/ft. See the tables on this page.`,
   },
   {
-    q: 'How many litres per metre are in a pipe?',
-    a: 'Litres per metre = π × (ID in mm ÷ 2)² ÷ 1,000. A 100 mm inside diameter holds 7.85 L per metre; a 32 mm × 2.9 mm PE pipe (ID 26.2 mm) holds about 0.54 L per metre.',
-  },
-  {
-    q: 'Should I use the inside or outside diameter?',
-    a: 'Inside diameter for how much a pipe holds; outside diameter (with the inside) for how much material the tube contains and what it weighs. The difference matters — a 1 in Schedule 40 pipe is 1.315 in outside but only 1.049 in inside.',
-  },
-  {
     q: 'What is nominal pipe size, and why isn’t it the real diameter?',
     a: 'Nominal pipe size is a name, not a measurement. For steel and PVC pipe the outside diameter is fixed for each size (1 in = 1.315 in OD) and heavier schedules add wall on the inside, so the inside diameter shrinks. Copper tube is different again: its outside diameter is the nominal size plus ⅛ in.',
   },
   {
-    q: 'How much water is in my house’s pipes?',
-    a: `Add up every run by size. For example 40 ft of ¾ in and 25 ft of 1 in Type L copper plus 60 ft of ½ in PEX hold about ${n(exHouse.usGal, 1)} US gallons. Add the water heater and any tanks separately.`,
-  },
-  {
-    q: 'How do I find the inside diameter from the outside diameter and wall thickness?',
-    a: 'Inside diameter = outside diameter − 2 × wall thickness. A 2.375 in pipe with a 0.154 in wall has a 2.067 in inside diameter. Choose “Outside diameter + wall” in the calculator to do this automatically.',
-  },
-  {
     q: 'How do I calculate the volume of a square or rectangular tube?',
     a: `Inside area = (width − 2 × wall) × (height − 2 × wall); multiply by length for capacity. A 4 × 2 in tube with ⅛ in walls, 20 ft long, holds ${n(exRect.usGal, 2)} US gallons and its wall weighs about ${n(exRectAl.materialLb, 1)} lb in aluminium (sharp corners assumed).`,
-  },
-  {
-    q: 'How much does a pipe full of water weigh?',
-    a: `Water weighs about 1 kg per litre (≈ 8.34 lb per US gallon), so 100 ft of 2 in Schedule 40 pipe carries about ${n(ex2in.liquidLb)} lb of water on top of about ${n(ex2in.materialLb)} lb of steel.`,
   },
 ];
 

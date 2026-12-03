@@ -42,30 +42,6 @@ const faqs = [
     a: 'Yes, this invoice generator is 100% free with no hidden paywalls, subscription fees, or account creation requirements. You can create unlimited hourly, freelance, and contractor invoices, print them directly, or save them as clean PDF documents through your browser without registering or providing an email address.',
   },
   {
-    q: 'Is my financial and client data stored anywhere?',
-    a: 'No. We follow a strict privacy-first architecture: zero financial figures, client names, line items, or uploaded logos are ever transmitted to our servers or stored in an external database. All computations run client-side inside your browser. If you choose to save your business profile, it is persisted solely in your device&apos;s personal localStorage and can be permanently cleared at any time with one click.',
-  },
-  {
-    q: 'How do I save the generated invoice as a PDF?',
-    a: 'Click the "Print / Save as PDF" button at the top of the generator (or press Ctrl+P / Cmd+P). In your browser&apos;s print dialog, select "Save as PDF" as the Destination printer rather than a physical printer. Our dedicated print stylesheet automatically hides the website navigation, editor controls, and guides, rendering only the clean, professional invoice page formatted perfectly for standard Letter or A4 paper.',
-  },
-  {
-    q: 'What payment terms should I use for freelance and contractor invoices?',
-    a: 'Common commercial payment terms include: "Due on Receipt" (immediate payment upon delivery, standard for initial client work or rush jobs); "Net 7" or "Net 14" (payment due within 7 or 14 calendar days, popular among independent consultants and freelancers); and "Net 30" (payment due within 30 days, the standard baseline for corporate and enterprise accounts). Always state the exact calendar due date prominently on the invoice to eliminate ambiguity.',
-  },
-  {
-    q: 'Do I need to add sales tax, VAT, or GST to my invoice?',
-    a: 'Tax requirements depend on your legal jurisdiction and business registration. In the United States, pure professional services (such as freelance writing or software consulting) are generally exempt from state sales tax in most states, although exceptions exist (e.g. Hawaii, New Mexico, South Dakota). In the United Kingdom and European Union, VAT-registered businesses must charge standard VAT and display their VAT registration number. In Australia and Canada, businesses exceeding registration thresholds must include GST/HST. Always consult local tax authorities (IRS, HMRC, ATO, or CRA) to determine your registration status.',
-  },
-  {
-    q: 'What invoice numbering format should I use?',
-    a: 'Use a consistent, sequential, and professional numbering pattern. Avoid starting at #001, which signals to clients that you are a brand-new business. Popular formats include year-prefixed sequences (e.g. INV-2026-001, INV-2026-002) or client-specific codes (e.g. ACME-01, ACME-02). Maintaining a sequential numbering scheme also simplifies bookkeeping and year-end tax audits.',
-  },
-  {
-    q: 'Can I use this as an independent contractor invoice form?',
-    a: 'Yes. This tool is designed to serve as a complete independent contractor invoice template. Contractors can select the "Independent Contractor" preset to generate structured invoices containing project dates, hourly rates, milestone descriptions, reimbursable materials/expenses, and formal master service agreement (MSA) references.',
-  },
-  {
     q: 'Is this invoice generator a full time-tracking software?',
     a: 'No. This is a lightweight, free invoice generator with an integrated timesheet helper. It is designed for freelancers, consultants, and trade contractors who track their hours in notes, spreadsheets, or timers and need an immediate, zero-friction tool to convert logged hours into a clean, printable PDF invoice without paying for monthly SaaS subscriptions.',
   },

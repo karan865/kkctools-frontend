@@ -50,26 +50,6 @@ const faqs = [
     q: 'How do I split a comma-separated list back into vertical lines?',
     a: 'Switch to the "List → Column (Reverse)" tab and paste your delimited string. Our engine uses an RFC 4180 parser that detects your delimiter and correctly preserves multiline fields and commas enclosed in quotes, splitting the text into clean vertical rows.',
   },
-  {
-    q: 'What happens if my list items contain commas or quotation marks?',
-    a: 'Under our default "Auto (RFC 4180 CSV)" setting, any item containing an embedded comma, double quote, or line break is automatically enclosed in double quotation marks, and any inner quotation marks are doubled. For example, Smith, John becomes "Smith, John", and say "hi" becomes "say ""hi""".',
-  },
-  {
-    q: 'How do I remove duplicates or alphabetize my list?',
-    a: 'Use the clean-up controls below the input area. Check "Remove duplicates" and select case-sensitive or case-insensitive matching. In the Sort dropdown, pick A → Z, Z → A, Natural (which correctly orders item1, item2, item10), or Numeric.',
-  },
-  {
-    q: 'Comma vs semicolon vs tab delimited: which should I use?',
-    a: 'Use comma-delimited for general spreadsheets and CSV files. Use semicolon-delimited if your data frequently contains decimal commas (common in European locales) or complex prose. Use tab-delimited (TSV) when copying data directly between Excel and text editors without quoting issues.',
-  },
-  {
-    q: 'How do I add commas to a list of numbers or words?',
-    a: 'Paste your unpunctuated list (whether one per line or space-separated) into the tool. Select comma or comma + space as your delimiter to instantly generate a properly punctuated list for email blasts, keyword bids, or code constants.',
-  },
-  {
-    q: 'Can this tool insert commas into an English sentence based on grammar rules?',
-    a: 'No. This tool is a programmatic list delimiter and data transformer for columns, database keys, and spreadsheets. It does not perform grammatical sentence punctuation or syntax analysis.',
-  },
 ];
 
 export default function CommaSeparatorPage() {

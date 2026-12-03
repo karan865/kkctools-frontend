@@ -31,28 +31,12 @@ export const metadata: Metadata = buildMetadata({
 
 const FAQ_ITEMS = [
   {
-    q: 'What is accrued interest?',
-    a: 'Accrued interest is interest that has accumulated on an obligation (such as a loan, promissory note, certificate of deposit, or bond) since the principal was borrowed or the last coupon was paid, but has not yet been disbursed or settled.',
-  },
-  {
-    q: 'What is the simple interest equation (I = Prt)?',
-    a: 'The simple interest equation is I = P × r × t, where I is total interest earned or charged, P is the initial principal, r is the annual nominal interest rate in decimal form (rate % ÷ 100), and t is time measured in years.',
-  },
-  {
     q: 'How do I calculate interest for a specific number of days?',
     a: 'To calculate interest for days, multiply the principal by the annual rate and the day fraction: Interest = Principal × (Annual Rate ÷ 100) × (Days Elapsed ÷ Basis), where Basis is either 365 days (Actual/365) or 360 days (Actual/360).',
   },
   {
     q: 'What is the difference between simple and compound interest?',
     a: 'Simple interest is calculated exclusively on the original principal balance throughout the entire loan duration. Compound interest recalculates interest on both the principal and previously accumulated interest, accelerating total interest over time.',
-  },
-  {
-    q: 'What is the difference between 30/360, Actual/360, and Actual/365?',
-    a: 'Actual/365 divides exact calendar days by 365. Actual/360 divides exact calendar days by 360, increasing annual daily interest by approximately 1.39%. 30/360 counts every month as 30 days and the year as 360 days. Which one applies is set by your loan or bond documents.',
-  },
-  {
-    q: 'How do I calculate accrued interest on a bond?',
-    a: 'Accrued interest on a bond equals Face Value × (Coupon Rate ÷ Frequency) × (Days Accrued ÷ Days in Period). The buyer pays the clean bond price plus this accrued interest to the seller on settlement date.',
   },
   {
     q: 'How do I calculate accrued interest in Excel or Google Sheets?',
@@ -65,10 +49,6 @@ const FAQ_ITEMS = [
   {
     q: 'How do I find the rate or duration when the interest is known?',
     a: 'Rearrange the simple interest formula: Rate (r) = I ÷ (P × t) and Duration in years (t) = I ÷ (P × r). Our Simple Interest Solver tab computes any of these variables instantly.',
-  },
-  {
-    q: 'Is accrued interest the same as interest paid?',
-    a: 'No. Accrued interest represents an accounting liability or asset that grows continuously every day. Interest paid represents the actual cash transfer that clears or reduces that accumulated balance.',
   },
 ];
 

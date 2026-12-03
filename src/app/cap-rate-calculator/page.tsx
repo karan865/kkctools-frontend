@@ -68,36 +68,12 @@ const faqs = [
     a: `In real estate, capitalization rate (cap rate) is the un-leveraged rate of return expected on an income-producing property assuming it was purchased entirely with cash. It measures the fundamental operational earning power of the real estate asset relative to its acquisition price, completely independent of mortgage financing, depreciation deductions, and individual income tax circumstances.`,
   },
   {
-    q: 'What does a 7% cap rate mean?',
-    a: `A 7% cap rate means the property generates 7 cents of net operating income annually for every dollar invested in its purchase ($70,000 annual NOI per $1,000,000 of property value). Taking the inverse (1 ÷ 0.07) reveals a price-to-NOI valuation multiple of 14.29×. In general commercial terms, higher cap rates reflect higher perceived tenant risk, older building age, or secondary geographic markets, whereas lower cap rates represent stable, prime-location assets with high institutional demand.`,
-  },
-  {
-    q: 'What is a good cap rate?',
-    a: `There is no universal "good" cap rate because market yields vary directly with asset class (multifamily, industrial, grocery-anchored retail, or suburban office), geographic market tier (primary metro vs. secondary or tertiary cities), lease structure (NNN vs. full-service gross), and credit quality of tenants. A 4.5% cap rate might be an excellent, safe return on a long-term medical office lease in a Tier-1 city, while a value-add warehouse in a tertiary market might require an 8.5% cap rate to compensate for vacancy and leasing risk.`,
-  },
-  {
-    q: 'Does cap rate include the mortgage?',
-    a: `No. Cap rate explicitly excludes mortgage payments (debt service), loan interest, and principal amortization. Cap rate evaluates the asset's intrinsic operational performance as if bought for 100% cash. Including debt service distorts asset comparison because loan terms vary by buyer credit, loan-to-value ratio, and lender relationships. To measure returns after debt service, use Cash-on-Cash Return instead.`,
-  },
-  {
-    q: 'How do I estimate a commercial property’s value from NOI?',
-    a: `To estimate property value using the income capitalization approach, divide the property's normalized annual Net Operating Income (NOI) by the prevailing market capitalization rate for comparable local assets: Property Value = NOI ÷ Market Cap Rate. For example, if a multi-tenant retail center produces $127,560 in verified NOI and comparable local strip centers trade at a 7.0% cap rate, its estimated commercial valuation is $127,560 ÷ 0.07 = $1,822,286.`,
-  },
-  {
-    q: 'What is pro forma NOI?',
-    a: `Pro forma NOI represents projected future net operating income based on stabilized rental rates, scheduled lease renewals, or operational expense efficiencies after an acquisition. It differs sharply from "actual" or "trailing 12-month" (T-12) NOI, which reflects historical dollars already collected and spent. Prudent commercial real estate underwriters evaluate both: T-12 NOI to confirm in-place downside protection, and pro forma NOI to model upside potential.`,
-  },
-  {
     q: 'Do cap rates go up when interest rates rise?',
     a: `Historically, commercial cap rates correlate positively with benchmark interest rates and 10-year Treasury yields, although often with a multi-quarter time lag. When borrowing costs increase, lenders demand higher debt service coverage, reducing the mortgage amount an asset can support and forcing investors to seek higher cap rate yields (lower asset valuations) to maintain positive financial leverage. However, strong market rental growth can partially offset interest rate expansion.`,
   },
   {
     q: 'Can I use a cap rate to value land?',
     a: `No. Cap rates are strictly designed for income-generating physical improvements with documented tenant cash flows. Vacant or raw commercial land produces zero or negligible operating revenue while incurring holding expenses (property taxes and insurance), rendering income capitalization mathematically ineffective. Raw land is valued using the Sales Comparison Approach (price per acre or square foot of comparable recent land sales) or the Residual Land Value Method.`,
-  },
-  {
-    q: 'Is this calculation an official appraisal?',
-    a: `No. This calculator provides an automated mathematical estimation based on the inputs and assumptions you enter. It is intended solely for initial financial screening, underwriting analysis, and scenario modeling. An official commercial property appraisal requires inspection by a certified real estate appraiser (MAI-designated) adhering to Uniform Standards of Professional Appraisal Practice (USPAP), incorporating sales comps, replacement costs, and formal lease audits.`,
   },
 ];
 

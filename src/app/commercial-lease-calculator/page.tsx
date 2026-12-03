@@ -34,32 +34,8 @@ const faqs = [
     a: `To convert an annual rate per square foot to monthly rent: 1) Divide the annual $/SF rate by 12 to find the monthly rate per square foot (e.g., $24.00 ÷ 12 = $2.00/SF/month); 2) Multiply by your rentable square footage (2,300 RSF × $2.00 = $4,600/month). Conversely, to convert a quoted monthly rate to an annual rate, multiply the monthly rate by 12.`,
   },
   {
-    q: 'What does NNN (triple net) mean, and what is included?',
-    a: `A Triple Net (NNN) lease is a lease agreement where the tenant pays base rent plus their pro-rata share of three operational expense categories: 1) Property Taxes (Net 1); 2) Building Insurance (Net 2); and 3) Common Area Maintenance (CAM, Net 3), which covers parking lots, roof repairs, landscaping, snow removal, and shared hallway upkeep. Operating expenses are typically billed monthly as estimated pass-throughs and reconciled annually.`,
-  },
-  {
     q: 'What is a gross lease (full service lease)?',
     a: `A Gross Lease (also called a Full Service Gross lease) is an agreement where the tenant pays a single flat rental rate, and the landlord covers all property taxes, hazard insurance, building maintenance, and often base utilities. Gross lease rental rates are higher per square foot (e.g., $32.00/SF vs. $24.00/SF NNN) because the landlord assumes the financial risk of operating expense increases.`,
-  },
-  {
-    q: 'What is a modified gross lease?',
-    a: `A Modified Gross lease is a hybrid commercial lease structure where operating expenses are divided between landlord and tenant. For example, the landlord may cover property taxes and structural insurance, while the tenant directly pays for their suite's electricity, janitorial service, and a proportionate share of common area maintenance (CAM). The specific division of costs is explicitly itemized in the lease contract.`,
-  },
-  {
-    q: 'What are CAM expenses, and how is my share calculated?',
-    a: `Common Area Maintenance (CAM) expenses encompass the operational costs of maintaining shared areas in a commercial office building, retail strip, or industrial park. This includes parking lot repaving, exterior lighting, security, snow removal, landscaping, lobby cleaning, and HVAC servicing. A tenant's CAM share is calculated using their pro-rata square footage: Pro-Rata Share % = (Tenant RSF ÷ Total Building RSF) × 100. If your suite is 2,300 RSF in a 50,000 RSF building, your share is 4.6% of the building's total CAM budget.`,
-  },
-  {
-    q: 'What is a load factor, and what is the difference between usable and rentable sq ft?',
-    a: `Usable Square Footage (USF) is the private space exclusively occupied by your business inside your suite walls. Rentable Square Footage (RSF) includes your usable area plus your proportionate share of shared building amenities (lobbies, public restrooms, mechanical rooms, corridors). The Load Factor (or core factor / add-on factor) is the percentage markup applied to usable space: RSF = USF × (1 + Load Factor %). For example, 2,000 USF with a 15% load factor equals 2,300 RSF. You pay rent on rentable square footage.`,
-  },
-  {
-    q: 'What is a tenant improvement (TI) allowance?',
-    a: `A Tenant Improvement (TI) allowance is a cash concession provided by the commercial landlord to help customize or build out the interior suite for the tenant's business. TI allowances are usually quoted as a dollar amount per square foot (e.g., $10/SF on 2,300 RSF = $23,000 credit). The allowance can be used for interior framing, flooring, paint, electrical drops, and plumbing, and effectively reduces the tenant's net capital outlay.`,
-  },
-  {
-    q: 'What is net effective rent?',
-    a: `Net Effective Rent is the true economic rent paid per square foot after accounting for landlord concessions such as free rent periods and tenant improvement (TI) allowances across the lease term. The equation is: Net Effective Rent = (Total Base Rent − Free Rent Value − TI Allowance) ÷ (Rentable Area × Lease Years). For a 2,300 RSF suite with $293,064 in 5-year base rent, 2 months free rent ($9,200), and a $23,000 TI allowance, the net effective rent is $22.68/SF/year compared to the $24.00 nominal quoted rate.`,
   },
   {
     q: 'How do commercial rent escalations work?',

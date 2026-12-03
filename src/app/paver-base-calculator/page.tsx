@@ -77,15 +77,7 @@ const jsonLd = [
           '@type': 'Answer',
           text: 'Standard retail paver base bags sold at home improvement warehouses contain 0.5 cubic feet of aggregate and weigh approximately 50 pounds. Because one bulk cubic yard contains exactly 27 cubic feet, you will need 54 individual retail bags to equal one cubic yard of volume. Because of this high ratio, bagged aggregate is four to five times more expensive than ordering bulk delivery from a local landscape yard.',
         },
-      },
-      {
-        '@type': 'Question',
-        name: 'Can I use sand as a paver base instead of gravel?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'No. You should never use sand as your primary paver base. Sand particles are fluid and easily wash out or shift horizontally when saturated with heavy rain or subjected to foot traffic. Building a patio over 4 inches of sand will cause pavers to become wavy, uneven, and hazardous within months. Sand is strictly intended for a uniform, 1-inch bedding cushion placed on top of a solid 4-inch to 8-inch compacted gravel base.',
-        },
-      },
+      },
       {
         '@type': 'Question',
         name: 'What is the difference between paver base and paver sand?',
@@ -93,23 +85,7 @@ const jsonLd = [
           '@type': 'Answer',
           text: 'Paver base consists of 4 to 8 inches of 3/4-inch crushed gravel mixed with rock dust, designed to provide structural load-bearing capacity and frost protection. Paver sand (specifically ASTM C33 washed concrete sand) is a thin, 1-inch screeded cushion placed directly on top of the base to provide a smooth, workable setting bed for the pavers. After the pavers are placed, polymeric joint sand is swept between paver gaps to lock them firmly in place.',
         },
-      },
-      {
-        '@type': 'Question',
-        name: 'How much does a ton of paver base cost?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'At local commercial quarries and landscape supply yards, bulk crusher run or #21A paver base typically costs between $30 and $55 per ton, plus a local delivery dump fee ranging from $50 to $90. In bagged form at retail box stores, the same material costs approximately $160 to $220 per ton ($4.50 to $6.00 per 50 lb bag).',
-        },
-      },
-      {
-        '@type': 'Question',
-        name: 'Do I need to compact paver base in layers (lifts)?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'Yes, absolutely. You must compact your crushed stone base in layers no deeper than 2 to 3 inches at a time (known as lifts). Standard residential rental plate compactors only have sufficient centrifugal vibration force to penetrate 2 to 3 inches into loose aggregate. If you attempt to compact 6 inches of loose gravel all at once, only the top 2 inches will consolidate, while the bottom 4 inches will remain loose and settle over time.',
-        },
-      },
+      },
     ],
   },
 ];

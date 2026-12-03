@@ -50,26 +50,6 @@ const faqs = [
     q: 'How is keyword density calculated?',
     a: 'Keyword density is calculated by dividing the number of times a specific word or phrase appears in your text by the total number of words in the document, then multiplying by 100: Density % = (Occurrences ÷ Total Words) × 100. Some SEO tools also calculate a second metric called "Share of Words", which factors in phrase length: Share % = (Occurrences × Words in Phrase ÷ Total Words) × 100.',
   },
-  {
-    q: 'Do stop words count in keyword density calculations?',
-    a: 'In our tool, stop words (such as "the", "is", "at", "which", "and") are counted in the total word denominator so your overall document metrics remain exact. However, in the phrase tables, stop words are filtered out by default so you can focus on substantive topical keywords. You can edit, add, or reset stop words at any time in the Settings tab.',
-  },
-  {
-    q: 'Why is keyword density misleading on short content?',
-    a: 'On short copy (such as a 100-word product description or email), mentioning your product name just three times results in a 3.0% keyword density, which might look artificially high. Conversely, in a 5,000-word comprehensive white paper, mentioning your key subject 30 times yields only a 0.6% density. Percentages are highly sensitive to document length, which is why examining raw occurrence counts and context is far more actionable than watching percentages in isolation.',
-  },
-  {
-    q: 'Can I count keywords on a website URL directly?',
-    a: 'To count keywords on website pages while ensuring complete privacy, our tool evaluates pasted text locally in your browser rather than fetching remote URLs. Simply copy the text from your website or draft document and paste it directly into the input area above to analyze phrase frequencies.',
-  },
-  {
-    q: 'Is adding too many keywords bad for Google Ads?',
-    a: 'This tool only counts words in text you paste, so it can’t judge an ad account. On the landing page itself, repetition that reads badly helps nobody. Check Google Ads help for how keywords work in ad groups.',
-  },
-  {
-    q: 'What are 1-word, 2-word, and 3-word n-grams?',
-    a: 'In computational linguistics, an n-gram is a contiguous sequence of n items from a given sample of text. A 1-gram is a single standalone word ("counter"), a 2-gram is a two-word phrase ("word counter"), and a 3-gram is a three-word phrase ("free word counter"). Our engine slides an n-gram window across each sentence to uncover your most repeated multi-word phrases without crossing sentence boundaries.',
-  },
 ];
 
 export default function KeywordDensityPage() {

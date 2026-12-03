@@ -46,36 +46,8 @@ const FAQS = [
     a: 'For long-term homeowners, yes. While a pressure-treated wood deck costs 40% to 50% less upfront, it requires power washing, staining, and sealing every 2 to 3 years (averaging $1.25 to $1.75/sq ft annually in supplies or contractor maintenance). Over a 25-year lifespan, the recurring maintenance on wood eliminates initial upfront savings. Composite decking requires only soap-and-water washing and resists rotting, warping, and insect infestation.',
   },
   {
-    q: 'How much does a pressure-treated wood deck cost?',
-    a: 'Pressure-treated Southern yellow pine or fir is the most economical decking material in North America. Installed costs average $15 to $35 per square foot ($3.00 to $8.00/sq ft for decking boards, $8.00 to $12.00/sq ft for joist and beam framing lumber, and $10.00 to $20.00/sq ft for professional installation labor).',
-  },
-  {
-    q: 'How much does it cost to replace an existing deck?',
-    a: 'Full deck replacement involves tearing down the old structure, hauling away debris to a landfill, and building anew. Complete demolition and disposal typically costs $4.00 to $10.00 per square foot depending on height and accessibility. A 300 sq ft deck replacement costs $1,200 to $3,000 for demolition plus $7,500 to $18,000 for the new deck, totaling approximately $8,700 to $21,000.',
-  },
-  {
-    q: 'How much does it cost to resurface (re-deck) a deck on existing framing?',
-    a: 'If your posts, concrete footings, and joists are structurally sound without rot, you can resurface the deck by removing only the surface boards and railing. Resurfacing costs $15 to $35 per square foot ($2.00–$4.00/sq ft for board removal and disposal, plus new boards and fasteners). This saves 40% to 60% compared to a complete ground-up build.',
-  },
-  {
     q: 'How much does it cost to fix or repair minor deck damage?',
     a: 'Minor deck repairs average $500 to $1,800. Replacing isolated rotted deck boards costs $25 to $45 per board installed. Replacing a weakened joist or sistering an existing joist costs $150 to $350. Repairing a wobbly handrail section runs $150 to $400, while re-securing or flashing a loose ledger board costs $300 to $700.',
-  },
-  {
-    q: 'How many deck boards and screws do I need?',
-    a: 'To calculate deck boards, divide the deck projection width across joists by the board pitch (board width + gap). A 12 ft wide deck using 5.5-inch boards with 3/16-inch gaps requires 26 rows. Multiply rows by the boards needed along the length, plus 10% waste (15% for diagonal). For fasteners, plan on 2 screws per board at every joist crossing, requiring approximately 350 screws per 100 square feet.',
-  },
-  {
-    q: 'How much gap should I leave between deck boards?',
-    a: 'For wet, freshly treated pine boards, leave a narrow 1/16-inch to 1/8-inch gap (or butt them hand-tight), as wet lumber shrinks significantly as it dries in the sun. For kiln-dried lumber, cedar, and composite boards, leave a 3/16-inch to 1/4-inch side-to-side gap to allow water drainage and thermal expansion. Always leave a 1/8-inch to 3/16-inch gap where board ends butt together.',
-  },
-  {
-    q: 'Do I need a building permit to build or replace a deck?',
-    a: 'In most North American jurisdictions governed by the International Residential Code (IRC), a permit is mandatory if the deck is attached to the house, exceeds 200 square feet in area, or is elevated more than 30 inches above the surrounding grade. Standalone freestanding platform decks under 30 inches in height and under 200 sq ft frequently qualify for permit exemptions. Permits typically cost $150 to $600.',
-  },
-  {
-    q: 'How much do stairs and railing add to total deck cost?',
-    a: 'Railing systems range from $30 to $50 per linear foot for pressure-treated wood, $80 to $165/LF for composite, $55 to $115/LF for powder-coated aluminum, and $75 to $160/LF for stainless steel cable. For an average 16×20 deck with 40 linear feet of exposed perimeter, railings add $1,200 to $4,500. A standard flight of 4 to 6 deck stairs adds $600 to $1,800 for stringers, treads, and handrails.',
   },
 ];
 

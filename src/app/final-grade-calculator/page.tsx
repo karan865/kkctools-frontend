@@ -47,28 +47,8 @@ const FAQ_ITEMS = [
     a: 'If your required score exceeds 100%, the target grade is mathematically unreachable without extra credit. The calculator displays your maximum possible grade (achieved with a 100% on the final) so you know your highest possible outcome.',
   },
   {
-    q: 'Where do I find my final exam’s weight?',
-    a: 'Check your course syllabus under the grading policy or assessment breakdown section. If it is not listed, ask your teacher; the calculator needs that weight to give a correct answer.',
-  },
-  {
-    q: 'What if my final counts as a test, or my lowest test is dropped?',
-    a: 'When a final counts as a test, add the final to your test count. For instance, if you have taken 3 unit tests and the final counts as 2 tests, your total test denominator is 5. If your professor drops the lowest test, substitute your lowest score with your final score if the final is higher.',
-  },
-  {
     q: 'How do weighted categories (homework, quizzes, exams) work?',
     a: 'In a weighted category system, each assignment group represents a fixed percentage of your total course grade regardless of points. Calculate your weighted average: Coursework Average = Σ (Category Average × Category Weight) ÷ Total Weight.',
-  },
-  {
-    q: 'How do I calculate a semester exam grade?',
-    a: 'Some schools combine two quarter grades and a semester exam, for example Quarter 1 = 40%, Quarter 2 = 40%, Semester Exam = 20% (check your school’s split). Enter your average quarter grade as your current grade (80% total weight) and the exam weight as 20%.',
-  },
-  {
-    q: 'Does my current grade include the final exam?',
-    a: 'No. Your current grade represents the cumulative percentage earned on all coursework, homework, labs, and midterms submitted before sitting for the final exam.',
-  },
-  {
-    q: 'How do points-based classes work compared to weighted classes?',
-    a: 'In a total points system, every assignment carries a specific point value. Your final exam weight equals (Final Exam Points ÷ Total Course Points). Divide your total accumulated points by total possible points to find your current grade.',
   },
 ];
 

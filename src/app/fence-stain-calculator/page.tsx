@@ -85,31 +85,7 @@ const jsonLd = [
           '@type': 'Answer',
           text: 'A wooden fence should typically be restained every 3 to 5 years when using a quality semi-transparent penetrating oil stain, or every 1 to 2 years for clear water-repellent sealers. Solid color acrylic stains can last 5 to 7 years before requiring maintenance.',
         },
-      },
-      {
-        '@type': 'Question',
-        name: 'What is the difference between fence stain and deck stain?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'While many modern exterior wood coatings can be used on both surfaces, deck stains are formulated for heavy horizontal foot traffic, standing water puddles, and abrasion resistance. Fence stains are engineered specifically for vertical surfaces, focusing on deep pigment penetration, anti-sag viscosity, and maximum UV solar reflectivity.',
-        },
-      },
-      {
-        '@type': 'Question',
-        name: 'Can I spray fence stain instead of brushing?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'Yes, using an airless paint sprayer speeds up fence staining by up to 400%. However, you must always back-brush wet stain into the wood pores immediately after spraying to eliminate runs, drips, and surface flashing. Always add a 15% overspray buffer when using a sprayer.',
-        },
-      },
-      {
-        '@type': 'Question',
-        name: 'How long must new pressure-treated wood dry before staining?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'Newly installed pressure-treated lumber is chemically saturated with water and preservatives. Depending on climate and sun exposure, you must typically allow new pressure-treated wood to dry for 2 to 4 months before applying an oil-based stain. Test with water droplets: if they soak in within 10 seconds, the wood is dry enough to stain.',
-        },
-      },
+      },
     ],
   },
 ];

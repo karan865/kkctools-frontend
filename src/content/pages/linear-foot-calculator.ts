@@ -150,31 +150,27 @@ export const linearFootPageContent: LinearFootContent = {
     },
   ],
   faqs: [
-    {
+  {
       q: 'How do you calculate linear feet?',
       a: 'Convert each length to feet, multiply by the number of pieces, and add the results. For example, four 12 ft boards plus two 8.5 ft boards is 4 × 12 + 2 × 8.5 = 65 linear feet.',
     },
-    {
+  {
       q: 'How do I convert square feet to linear feet?',
       a: 'Divide the square feet by the width of the material in feet. You must know the width, because the same area needs more linear feet of narrow material than wide material. For example, 200 sq ft at 5 inches wide is 480 linear feet.',
     },
-    {
+  {
       q: 'How many linear feet are in a square foot?',
       a: 'It depends on the width. At 12 inches wide, one square foot is 1 linear foot. At 6 inches wide it is 2 linear feet, and at 3 inches wide it is 4 linear feet.',
     },
-    {
+  {
       q: 'What is the difference between linear feet and lineal feet?',
       a: 'There is no difference. Both terms mean a length measured in feet.',
     },
-    {
+  {
       q: 'Is a linear foot the same as a board foot?',
       a: 'No. A linear foot measures length only. A board foot is a unit of lumber volume equal to 1 ft × 1 ft × 1 in.',
     },
-    {
-      q: 'How do I convert meters to linear feet?',
-      a: 'Multiply the meters by 3.281. For example, 2 meters is about 6.56 linear feet.',
-    },
-  ],
+],
   relatedCalculators: [
     { label: 'Cubic Yard Calculator', href: '/cubic-yard-calculator/', live: true },
     { label: 'Sand Calculator', href: '/sand-calculator/', live: true },

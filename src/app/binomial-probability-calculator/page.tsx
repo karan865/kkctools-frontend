@@ -46,28 +46,8 @@ const FAQ_ITEMS = [
     a: 'The expected value (mean) is μ = n × p. The variance is σ² = n × p × (1 − p), and the standard deviation is σ = √(n × p × (1 − p)). The distribution mode occurs at ⌊(n + 1)p⌋.',
   },
   {
-    q: 'When can I use the normal approximation?',
-    a: 'The normal distribution closely approximates the binomial distribution when both np ≥ 10 and n(1 − p) ≥ 10 (a common rule of thumb; some textbooks use 5). To account for transitioning from discrete integers to a continuous curve, apply continuity correction by adding or subtracting 0.5: P(X ≤ k) ≈ Φ((k + 0.5 − np) ÷ σ).',
-  },
-  {
     q: 'How do I calculate "at least one success"?',
     a: 'The simplest method uses the complement rule: the complement of “at least one success” is “zero successes”. Because P(X = 0) = (1 − p)ⁿ, the probability of at least one success is P(X ≥ 1) = 1 − (1 − p)ⁿ.',
-  },
-  {
-    q: 'How many trials do I need for a target probability?',
-    a: 'To guarantee at least a target probability P of seeing at least one success with success probability p, solve 1 − (1 − p)ⁿ ≥ P, yielding n = ⌈ln(1 − P) ÷ ln(1 − p)⌉. For example, ensuring a 99.99% chance of observing an event with p = 0.01 (1%) requires ⌈ln(0.0001) ÷ ln(0.99)⌉ = 917 trials.',
-  },
-  {
-    q: 'What makes a problem not binomial?',
-    a: 'A problem violates binomial assumptions if trials are dependent (e.g., sampling without replacement from a finite batch, which requires the hypergeometric distribution), if probabilities shift between trials, or if outcomes exceed two categories (which requires the multinomial distribution).',
-  },
-  {
-    q: 'What is a cumulative binomial probability?',
-    a: 'A cumulative binomial probability is the total probability that the number of successes falls within a given range, such as less than or equal to k (the cumulative distribution function, or CDF). It equals the sum of the individual probability mass function (PMF) terms from 0 to k.',
-  },
-  {
-    q: 'Binomial vs Poisson vs normal: which should I use?',
-    a: 'Use binomial when you have a fixed number of trials n with binary outcomes. Use Poisson when events occur continuously over a fixed interval of time or space with a known rate λ and no fixed maximum n (or when n is large and p is very small). Use normal when n is large and you need a continuous approximation with continuity correction.',
   },
 ];
 

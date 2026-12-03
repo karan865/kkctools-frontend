@@ -45,47 +45,27 @@ export const CUBIC_YARD_PAGE_COPY = {
     { size: '24 × 24 ft', d4: '7.11 yd³', d6: '10.67 yd³' },
   ],
   faqs: [
-    {
-      q: 'How do you calculate cubic yards?',
-      a: 'Multiply length × width × depth in feet to get cubic feet, then divide by 27. For a slab you can use length (ft) × width (ft) × thickness (in) ÷ 324.',
-    },
-    {
-      q: 'How many cubic yards is a 10 × 10 slab that is 4 inches thick?',
-      a: 'About 1.23 cubic yards, or about 1.36 yd³ with 10% waste added.',
-    },
-    {
-      q: 'How many bags of concrete make a yard?',
-      a: 'About 45 bags of 80 lb mix, 60 bags of 60 lb mix, 72 bags of 50 lb mix, or 90 bags of 40 lb mix, based on typical yields.',
-    },
-    {
+  {
       q: 'How much does a cubic yard of concrete weigh?',
       a: 'About 4,050 lb, or roughly 2 tons, for normal-weight concrete at 150 lb/ft³.',
     },
-    {
+  {
       q: 'How many cubic feet are in a cubic yard, and how do I convert?',
       a: 'There are 27 cubic feet in a cubic yard. Divide cubic feet by 27 to get cubic yards. For example, 100 ft³ ÷ 27 = 3.70 yd³.',
     },
-    {
+  {
       q: 'How do I calculate concrete yards for a footing?',
       a: 'Multiply the total footing length by its width and depth (all in feet), then divide by 27. A 100 ft run that is 16 in wide and 8 in deep needs about 3.29 yd³. Ask your building department or an engineer for the required footing size.',
     },
-    {
-      q: 'How much extra concrete should I order?',
-      a: 'Most people add 5–10% for uneven subgrade, spillage and over-excavation. The calculator uses 10% for concrete by default, and you can change it.',
-    },
-    {
-      q: 'Is it cheaper to use bags or ready-mix?',
-      a: 'For small jobs, bags are usually easier. As the volume grows, ready-mix usually becomes the better choice, because 45 bags per yard means a lot of lifting and mixing. Compare current local prices, delivery fees and short-load fees before you decide.',
-    },
-    {
+  {
       q: 'How many square feet does a cubic yard of concrete cover?',
       a: 'About 81 square feet at 4 inches thick and about 54 square feet at 6 inches thick.',
     },
-    {
+  {
       q: 'Can I use this calculator for soil, mulch or gravel?',
       a: "Yes. Switch Material to Other to get cubic yards without bag counts. To find the weight, enter your material's density in the advanced options.",
     },
-  ] as FaqItem[],
+] as FaqItem[],
   relatedCalculators: [
     { label: 'Asphalt Calculator', href: '/asphalt-calculator/', live: true },
     { label: 'Concrete Slab Cost Calculator', href: '/concrete-slab-cost-calculator/', live: false },

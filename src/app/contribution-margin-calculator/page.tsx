@@ -38,36 +38,12 @@ const faqs = [
     a: 'The foundational contribution margin equation is: Contribution Margin = Sales Revenue − Total Variable Costs. On a per-unit basis, the formula is: CM per Unit = Selling Price per Unit − Variable Cost per Unit. In ratio format, the equation is: CM Ratio = (Selling Price − Variable Cost) ÷ Selling Price.',
   },
   {
-    q: 'How do I calculate the break-even point?',
-    a: 'To calculate the break-even point in physical units, divide total fixed costs by the contribution margin per unit: Break-Even Units = Fixed Costs ÷ CM per Unit. To calculate the break-even point in sales dollars, divide total fixed costs by the contribution margin ratio: Break-Even Sales ($) = Fixed Costs ÷ CM Ratio.',
-  },
-  {
-    q: 'Break-even in units or in dollars: which should I use?',
-    a: 'Use break-even in units when manufacturing or distributing homogeneous physical goods (e.g., how many widgets, pizzas, or solar panels must be sold). Use break-even in sales dollars for multi-product retail stores, professional service firms, and restaurants where items have varying prices and individual unit tracking is less practical.',
-  },
-  {
     q: 'How many units do I need to sell to make a target profit?',
     a: 'To find the unit volume required for a target pre-tax operating profit, add the target profit to total fixed costs and divide by the contribution margin per unit: Required Units = (Fixed Costs + Target Profit) ÷ CM per Unit. If your goal is expressed as an after-tax net profit, first gross it up: Pre-Tax Profit = Target After-Tax Profit ÷ (1 − Effective Tax Rate).',
   },
   {
-    q: 'What is margin of safety?',
-    a: 'Margin of safety measures the cushion between your current (or projected) sales volume and the break-even point. It represents how much sales volume or revenue can drop before the company incurs an operating loss. It is calculated as: Margin of Safety (Units) = Actual Units − Break-Even Units, or as a percentage: (Actual Sales − Break-Even Sales) ÷ Actual Sales.',
-  },
-  {
-    q: 'How does break-even work with several products?',
-    a: 'When selling multiple products, break-even depends on the sales mix (the proportion of total unit sales contributed by each product). You calculate a company-wide weighted average contribution margin based on each product’s share of sales. Total break-even units equal Fixed Costs divided by the Weighted CM, which is then allocated back to each individual product according to its mix percentage.',
-  },
-  {
     q: "Contribution margin vs gross margin: what's the difference?",
     a: 'Gross margin is an external financial accounting metric (GAAP) defined as Revenue minus Cost of Goods Sold (COGS), where COGS includes both variable factory costs and fixed manufacturing overhead. Contribution margin is an internal managerial accounting metric (CVP) that subtracts ALL variable costs (both manufacturing and variable selling/admin expenses) while excluding ALL fixed costs.',
-  },
-  {
-    q: 'Can contribution margin be negative?',
-    a: 'Yes. A negative contribution margin occurs when the variable cost to produce and deliver a unit exceeds its selling price (e.g., selling an item for $20 that costs $25 in raw materials, shipping, and sales commission). In this scenario, every additional unit sold increases the company’s operating loss. Production should immediately be paused or re-priced.',
-  },
-  {
-    q: 'How can I lower my break-even point?',
-    a: 'You can lower your break-even point through three operational levers: 1) Increase selling prices without disproportionate volume loss; 2) Reduce variable costs per unit through bulk purchasing, efficient labor, or streamlined shipping; or 3) Cut recurring fixed overhead costs such as office leases, software subscriptions, or administrative salaries.',
   },
 ];
 

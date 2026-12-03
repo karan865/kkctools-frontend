@@ -30,32 +30,12 @@ const faqs = [
     a: 'An equipment loan payment is calculated using standard compound amortization formulas based on net amount financed (equipment purchase price + sales tax + documentation fees − down payment − trade-in allowance), annual interest rate (APR), and loan term. The monthly payment formula is PMT = P × [r(1+r)^n] ÷ [(1+r)^n − 1], where P is amount financed, r is monthly interest rate, and n is number of monthly installments. If the loan structure includes a balloon balance at maturity, the payment is lowered to amortize only the difference between principal and the present value of the balloon.',
   },
   {
-    q: 'Should I lease or finance equipment?',
-    a: 'Financing is best when you plan to keep the machinery long-term (5+ years), want to claim full depreciation tax write-offs through IRS Section 179, and desire 100% equity retention when payments conclude. Leasing is optimal when you want to minimize upfront cash requirements, need to preserve working capital credit lines, upgrade technology every 2 to 3 years to avoid obsolescence, or prefer treating monthly payments as 100% deductible operating expenses on your business income statement.',
-  },
-  {
-    q: "What's the difference between a finance lease and an operating lease?",
-    a: 'Under accounting standards (ASC 842 / IFRS 16), a finance lease (capital lease) transfers substantially all ownership benefits and risks to the lessee, commonly featuring a nominal $1 buyout at lease end where you keep the machine. An operating lease is a rental structure where the lessor retains asset ownership and salvage risk; at maturity, you either return the machinery, purchase it at Fair Market Value (FMV), or extend the lease term.',
-  },
-  {
     q: 'How much down payment do I need for an equipment loan?',
     a: 'It depends on the lender, your time in business, your credit and the equipment. Easy-to-resell equipment and established businesses usually need less down; start-ups and specialised machines usually need more. Ask lenders for quotes and enter the down payment they require.',
   },
   {
-    q: 'What is a balloon payment on equipment financing?',
-    a: 'A balloon payment is an agreed-upon lump-sum balance due at the end of the loan term. By deferring part of the loan principal to final maturity, your monthly payments during the operational life of the equipment are substantially reduced, freeing up monthly cash flow. When the balloon matures, you pay the balance in cash, sell or trade in the machine to cover the payoff, or refinance into a secondary loan.',
-  },
-  {
-    q: 'What is a $1 buyout lease vs an FMV lease?',
-    a: 'A $1 buyout lease functions identically to an equipment loan: you pay higher monthly lease payments, but once the lease term expires, you purchase full legal title for exactly $1.00. A Fair Market Value (FMV) lease offers lower monthly payments because you only pay for the expected depreciation of the machine; at term end, buying it requires paying its fair market value at that time.',
-  },
-  {
     q: 'Can I use this as a farm loan calculator?',
     a: 'Yes. Agricultural machinery financing often utilizes seasonal payment structures due to crop harvest and livestock sale cycles. This calculator features an annual and semi-annual payment frequency selector specifically calibrated for tractors, combines, grain dryers, and implement loans, amortizing debt service across yearly farm revenue events.',
-  },
-  {
-    q: 'How do I convert an MCA factor rate to an APR?',
-    a: 'Merchant Cash Advances (MCAs) quote costs as a decimal factor rate (e.g. 1.35 on a $50,000 advance equals $67,500 total payback). Because the $17,500 financing fee is fixed and repaid rapidly through daily or weekly ACH deductions from business revenue over a short period (such as 6 months), the principal balance declines while the fee remains constant. Converting that into an annual rate (as the MCA tab does) often shows a far higher APR than the factor rate suggests: in this page’s example, about 127.9%.',
   },
   {
     q: 'How does a business line of credit payment work?',
@@ -64,10 +44,6 @@ const faqs = [
   {
     q: 'Are equipment loans tax-deductible?',
     a: 'Yes, through two distinct mechanisms: 1) Interest paid on business equipment loans is deductible as an ordinary business operating expense; and 2) The purchase price of qualifying new or used commercial machinery can often be 100% written off upfront in the year acquired under IRS Section 179 and Bonus Depreciation rules. Consult your tax professional regarding annual capital expenditure caps.',
-  },
-  {
-    q: 'Will the equipment pay for itself?',
-    a: 'Equipment pays for itself when the incremental monthly cash flow it generates—either through new billable revenue or internal operational savings (such as eliminating high third-party subcontractor fees)—exceeds its monthly debt service and operating expenses. Our built-in ROI module models upfront equity against monthly net benefit to project your exact break-even payback period in months.',
   },
 ];
 

@@ -46,34 +46,6 @@ const faqs = [
     q: 'How many pages is 500, 1,500, 2,000 or 3,000 words?',
     a: 'Using standard 12 pt type single-spaced, 500 words is 1.0 page, 1,500 words is 3.0 pages, 2,000 words is 4.0 pages, and 3,000 words is 6.0 pages. Double-spaced, 500 words is 2.0 pages, 1,500 words is 6.0 pages, 2,000 words is 8.0 pages, and 3,000 words is 12.0 pages.',
   },
-  {
-    q: 'How long is an essay?',
-    a: 'If you are asking how long should an essay be, it is as long as your assignment specifies. A short 300 words response is about 0.6 pages single-spaced or 1.2 pages double-spaced. For standard essays, 500 words is 1 page single-spaced or 2 double-spaced, and 1,500 words is 3 or 6. If you were given pages, the Pages to Words tab gives the words to aim for.',
-  },
-  {
-    q: 'How many words are in a novel or a 300-page book?',
-    a: 'It depends on the words per page of the layout. At the example figure of 250 words per page, a 300-page book is 75,000 words. Change the words per page in the Book Pages tab to match your own layout.',
-  },
-  {
-    q: 'How many sentences are in a paragraph?',
-    a: 'The digital.gov plain-language guide asks for paragraphs of no more than 150 words in three to eight sentences. Our estimate uses 100 words per paragraph and 20 words per sentence, which is 5 sentences. Both are assumptions you can edit.',
-  },
-  {
-    q: 'How many words are in a paragraph?',
-    a: 'The digital.gov plain-language guide says no more than 150 words, and never longer than 250. The calculator assumes 100 words, which you can change.',
-  },
-  {
-    q: 'Does font or font size change the page count?',
-    a: 'Yes, significantly. Because text area scales inversely with the square of the font size (12 / size)², reducing font size from 12 pt to 10 pt increases words per page from 500 to 720 (reducing 1,000 words from 2.0 pages down to 1.39 pages). Conversely, increasing to 14 pt lowers words per page to 367 (increasing 1,000 words to 2.72 pages). The font itself also changes the count, so the result is shown as a range.',
-  },
-  {
-    q: 'Letter vs A4: does it matter?',
-    a: 'Yes. US Letter measures 8.5 × 11 inches, yielding 58.5 square inches of printable area with 1-inch margins. International A4 measures 8.27 × 11.69 inches, yielding 60.77 square inches (3.9% more text area). Consequently, 1,000 words single-spaced occupies 2.00 pages on Letter paper but only 1.93 pages on A4 paper.',
-  },
-  {
-    q: 'Why do different calculators give different answers?',
-    a: 'Online calculators rely on divergent assumptions. Some assume 450 words per single-spaced page, others assume 500 words per page, and some calculate 1.5 spacing as 375 words instead of the true geometric 333 words. KKC Tools uses a transparent physical model based on font size squared, printable margins, and exact line-spacing divisors.',
-  },
 ];
 
 const sample100 =

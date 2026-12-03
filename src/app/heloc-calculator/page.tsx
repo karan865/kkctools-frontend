@@ -40,36 +40,12 @@ const FAQS = [
     a: 'Borrowing capacity is capped by the lender’s maximum Combined Loan-to-Value (CLTV) limit, which each lender sets. The formula is: Max HELOC = (Home Value × Max CLTV %) − First Mortgage Balance. For a $400,000 home with an example 85% CLTV cap ($340,000 max total debt) and a $250,000 mortgage balance, your maximum credit line is $90,000.',
   },
   {
-    q: 'What happens when the draw period ends?',
-    a: 'When your draw period ends, you can no longer withdraw funds or write checks against the credit line. Your loan enters the repayment phase, requiring full monthly principal and interest payments designed to amortize the debt to zero over the remaining term (usually 10 to 20 years). This structural transition causes "payment shock" because payments increase sharply even if interest rates stay flat.',
-  },
-  {
-    q: 'What is the payment on a $50,000 HELOC?',
-    a: 'At an 8.0% APR with a 10-year draw and 20-year repayment schedule: (1) During the 10-year draw period, your interest-only payment is $333.33 per month. (2) During the 20-year repayment period, your payment jumps to $418.22 per month (a +25.5% payment shock of +$84.89/month) to pay off principal and interest.',
-  },
-  {
-    q: 'What is the payment on a $100,000 HELOC?',
-    a: 'At an 8.0% APR with a 10-year draw and 20-year repayment schedule: (1) During the 10-year draw period, the interest-only payment is $666.67 per month. (2) During the 20-year repayment period, the monthly payment increases to $836.44 per month (a +$169.77/month payment jump).',
-  },
-  {
     q: 'Are HELOC rates fixed or variable?',
     a: 'Most standard HELOCs carry variable interest rates indexed to the U.S. Prime Rate plus a lender margin (e.g., Prime + 0.50%). When the Federal Reserve raises or lowers the federal funds rate, your HELOC APR and monthly payment adjust accordingly. Some lenders offer fixed-rate lock options allowing you to convert portions of your drawn balance into a fixed-rate installment loan for a small fee.',
   },
   {
     q: "HELOC vs home equity loan: what's the difference?",
     a: 'A HELOC is a revolving credit line with a variable interest rate where you withdraw money as needed and make interest-only payments during the draw period. A Home Equity Loan is an installment loan disbursed as a single lump sum upfront with a fixed interest rate and fixed monthly payments over a set 10 to 30 year term.',
-  },
-  {
-    q: 'What is CLTV?',
-    a: 'Combined Loan-to-Value (CLTV) is the ratio of all secured liens against a property (your primary mortgage plus your HELOC credit line) divided by the home’s fair market value. Lenders set a CLTV cap so that an equity cushion remains to protect against falls in property value.',
-  },
-  {
-    q: 'Is HELOC interest tax-deductible?',
-    a: 'Under IRS Publication 936 and current tax law, HELOC interest is deductible only if the borrowed funds are used strictly to buy, build, or substantially improve the primary or secondary residence that secures the loan. If you use HELOC funds to pay off credit cards, purchase vehicles, or cover college tuition, the interest is not tax-deductible.',
-  },
-  {
-    q: 'Do I need my home paid off to get a HELOC?',
-    a: 'No. You do not need to own your home free and clear. You only need sufficient unencumbered home equity above your lender’s minimum after your first mortgage balance is counted.',
   },
 ];
 

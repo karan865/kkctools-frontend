@@ -59,10 +59,6 @@ const tableSample = generateWageTable(40, 52);
 
 const faqs = [
   {
-    q: 'How much is $20 an hour a year?',
-    a: 'At standard full-time hours (40 hours per week for 52 weeks = 2,080 hours per year), $20 an hour equals $41,600 per year before taxes. That translates to approximately $3,467 per month, $1,600 biweekly (every two weeks), or $800 per week. Similarly, $15/hr is $31,200/year, $25/hr is $52,000/year, and $30/hr is $62,400/year.',
-  },
-  {
     q: 'How do I calculate my annual salary from hourly pay?',
     a: 'To calculate your annual salary from hourly pay, multiply your hourly rate by the number of hours you work each week, then multiply that result by the number of weeks you work in a year (typically 52): Annual Salary = Hourly Wage × Hours per Week × Weeks per Year. For standard 40-hour workweeks, the shortcut is multiplying your hourly wage by 2,080.',
   },
@@ -71,32 +67,12 @@ const faqs = [
     a: 'To convert an annual salary to an hourly rate, divide your total annual gross salary by the total number of working hours in your year: Hourly Rate = Annual Salary ÷ (Hours per Week × Weeks per Year). For a typical full-time schedule of 2,080 annual hours, a $65,000 salary equals $65,000 ÷ 2,080 = $31.25 per hour.',
   },
   {
-    q: 'How many working hours are in a year?',
-    a: 'In a standard full-time US work schedule of 40 hours per week across 52 weeks, there are exactly 2,080 working hours in a year (40 × 52 = 2,080). In the UK, standard 37.5-hour contracts total 1,950 hours per year. In Australia, the standard 38-hour workweek equals 1,976 hours. The US Federal Government (OPM) uses a statutory 2,087-hour divisor to account for 365-day leap-year calendar shifts.',
-  },
-  {
-    q: 'How do I calculate annual income from biweekly pay?',
-    a: 'To calculate annual income from biweekly pay, multiply your biweekly gross paycheck amount by 26: Annual Gross Income = Biweekly Pay × 26. Because there are 52 weeks in a year and biweekly pay occurs every 2 weeks, there are always 26 biweekly pay periods in a standard year (unlike semi-monthly pay, which has 24 pay periods).',
-  },
-  {
-    q: "What's the difference between biweekly and semi-monthly pay?",
-    a: 'Biweekly pay is disbursed every two weeks, resulting in 26 paychecks per year, including two months each year with three paychecks ("three-paycheck months"). Semi-monthly pay is disbursed exactly twice per month (typically on the 1st and 15th, or 15th and last day), resulting in exactly 24 paychecks per year. For a $52,000 salary, a biweekly paycheck is $2,000.00 ($52,000 ÷ 26), whereas a semi-monthly paycheck is $2,166.67 ($52,000 ÷ 24).',
-  },
-  {
     q: 'Does this calculator include overtime pay?',
     a: 'Yes. Under the Overtime section, you can input your weekly overtime hours and rate multiplier. In the United States, the Fair Labor Standards Act (FLSA) mandates overtime pay of at least 1.5× the regular rate ("time and a half") for all hours worked exceeding 40 hours in a single workweek.',
   },
   {
-    q: 'Should I include paid holidays and vacation in the calculation?',
-    a: 'For salaried or full-time hourly employees who receive Paid Time Off (PTO), paid vacation and holidays do not reduce your annual gross salary—you are paid for those hours regardless. However, they reduce the number of hours you physically work on the clock, raising your effective "pay per hour actually worked". In contrast, unpaid days off reduce your annual earnings directly.',
-  },
-  {
     q: 'Is the calculated salary before or after taxes?',
     a: 'All figures produced by this calculator represent gross earnings before deductions for federal income tax, state/provincial tax, Social Security, Medicare (FICA), or retirement contributions. Take-home pay will be lower depending on your tax filing status, dependents, and voluntary benefit deductions.',
-  },
-  {
-    q: 'How do I work out my monthly gross income for a rent or mortgage application?',
-    a: 'Lenders and landlords evaluate your Monthly Gross Income (MGI) to calculate debt-to-income (DTI) ratios. If you are paid hourly, calculate your annual gross earnings first (Hourly Wage × Hours/Week × Weeks/Year), then divide that annual total by 12. Do not multiply a single biweekly paycheck by two, because multiplying by two accounts for only 24 paychecks ($4,000/mo) rather than the true annual 26-paycheck total ($4,333.33/mo).',
   },
   {
     q: 'How do I compare an hourly job with a salaried offer?',

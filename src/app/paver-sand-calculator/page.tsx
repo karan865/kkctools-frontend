@@ -77,15 +77,7 @@ const jsonLd = [
           '@type': 'Answer',
           text: 'One cubic yard contains 27 cubic feet and weighs approximately 2,700 pounds. It takes 54 standard 50-pound bags of sand to equal one bulk cubic yard. For projects requiring more than 1 cubic yard, buying bulk delivered by dump truck is significantly cheaper.',
         },
-      },
-      {
-        '@type': 'Question',
-        name: 'Should I sweep polymeric sand before or after compacting?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'You should do both. First, lay all pavers on the uncompacted bedding sand. Next, run the plate compactor over the pavers to embed them into the sand bed. Then, sweep polymeric sand into the joints, run the plate compactor again to vibrate the sand deep into the joints, sweep a final touch-up pass, blow off all surface dust with a leaf blower, and mist with water.',
-        },
-      },
+      },
       {
         '@type': 'Question',
         name: 'What is the best sand for under pavers?',
@@ -93,23 +85,7 @@ const jsonLd = [
           '@type': 'Answer',
           text: 'Always use washed, coarse concrete sand meeting ASTM C33 specifications. Its angular, jagged crystalline particles interlock under pressure to provide maximum stability while allowing proper drainage. Never use play sand, beach sand, or limestone screenings.',
         },
-      },
-      {
-        '@type': 'Question',
-        name: 'How long does polymeric sand take to dry and cure?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'Most premium polymeric sands require 24 to 48 hours of rain-free drying to cure fully. Keep foot traffic off the newly installed patio for at least 24 hours, and avoid parking passenger vehicles on paver driveways for a minimum of 72 hours.',
-        },
-      },
-      {
-        '@type': 'Question',
-        name: 'Can I install polymeric sand if rain is forecasted?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'No. You should never apply polymeric sand if rain is predicted within 24 hours. Premature exposure to heavy rain before polymers fully cure will wash the resins out of the joints and spread a sticky white haze across the paver faces.',
-        },
-      },
+      },
     ],
   },
 ];

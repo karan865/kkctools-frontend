@@ -86,14 +86,6 @@ const faqs = [
     a: `Subtract the total width of all the battens from the wall width, then divide by the number of gaps. With a batten at both ends there is one gap fewer than battens. A 12 ft (144 in) wall with 8 battens 3½ in wide: (144 − 8 × 3½) ÷ 7 = ${fr(ex.gap)} per gap.`,
   },
   {
-    q: 'How far apart should board and batten be?',
-    a: 'There is no rule — it is a style choice. Gaps of roughly 12–24 in are common on accent walls: narrower gaps look busier and more traditional, wider gaps look calmer and more modern. Use the comparison table in the calculator to see a few counts side by side, and choose the one that looks right for your wall.',
-  },
-  {
-    q: 'How many battens do I need?',
-    a: `Pick a gap you like and the calculator finds the nearest count that spaces evenly. For a 12 ft wall with 1×4 battens and a 16 in target, that is ${ex.count} battens with ${fr(ex.gap)} gaps.`,
-  },
-  {
     q: 'What size boards are used for board and batten?',
     a: 'Interior accent walls usually use 1×3 or 1×4 boards (2½ or 3½ in actual) or MDF strips of a similar width; 1×2 suits small walls and fine grids. Exterior siding uses wide 1×8 to 1×12 boards with 1×2 to 1×3 battens over the joints.',
   },
@@ -106,20 +98,8 @@ const faqs = [
     a: `Usually yes — a batten at each end frames the wall and hides uneven corners. If you prefer an equal gap at the corners too, choose “Gaps at both edges”: on the same 12 ft wall that gives ${exNone.count} battens with ${fr(exNone.gap)} gaps.`,
   },
   {
-    q: 'Do I measure to the edge or the center of each batten?',
-    a: 'Either works if you are consistent. The calculator gives the left-edge mark for every batten (and its center). An easier way: cut a spacer block exactly the width of the gap and use it to set each batten against the last one.',
-  },
-  {
     q: 'Do I need plywood behind board and batten?',
     a: 'Not on a smooth drywall wall — battens can be glued and nailed straight on, into studs where possible. Some people add a thin panel behind for a smoother look or when the wall is damaged. Exterior siding is a different system: follow the siding maker’s instructions for sheathing, barrier and furring.',
-  },
-  {
-    q: 'Is board and batten the same as wainscoting?',
-    a: 'They are related. Wainscoting is any paneling on the lower part of a wall; board and batten is one style of it, made with vertical battens (often with a top rail). Board and batten can also run floor to ceiling, and as exterior siding.',
-  },
-  {
-    q: 'How do I handle outlets and switches?',
-    a: 'Mark them in the calculator to see if a batten lands on one — moving one batten more or fewer often solves it. If a batten must cross an outlet, notch it and fit a box extender so the outlet sits flush with the new surface.',
   },
 ];
 

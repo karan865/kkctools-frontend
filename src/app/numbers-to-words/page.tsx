@@ -40,10 +40,6 @@ export const metadata: Metadata = buildMetadata({
 
 const faqs = [
   {
-    q: 'How do I write a check amount in words (cents as /100)?',
-    a: 'On a standard US check, write the whole dollar amount in words, followed by the word "and", and express the cents as a fraction over 100 followed by "dollars". For example, $5,075.62 is written: "Five thousand seventy-five and 62/100 dollars". Draw a straight line from the end of the text to the printed word "DOLLARS" to prevent unauthorized alterations.',
-  },
-  {
     q: 'When should numbers be written as words?',
     a: 'Style guides differ, so follow the one you were given. Two places always use words: the amount line of a check, and (in most guides) a number that starts a sentence.',
   },
@@ -62,26 +58,6 @@ const faqs = [
   {
     q: 'How do I write ordinal numbers in words?',
     a: 'Ordinal numbers indicate position or sequence. Numbers 1, 2, and 3 have irregular forms: first (1st), second (2nd), and third (3rd). Most other numbers append "-th" (fourth, fifth, sixth). For numbers ending in "-y", change the "y" to "-ieth" (twentieth, thirtieth, fortieth). In compound numbers, only change the final word (twenty-first, forty-second).',
-  },
-  {
-    q: 'How do I write decimals in words?',
-    a: 'For casual and scientific writing, say "point" followed by each individual decimal digit (e.g., 3.1415 is "three point one four one five"). In formal and financial contexts, express the decimal as a fraction of tenths, hundredths, or thousandths (e.g., 4.75 is "four and seventy-five hundredths").',
-  },
-  {
-    q: 'How do I convert English words back to a numeric number?',
-    a: 'To convert words back to digits, split the verbal phrase into periods (millions, thousands, hundreds). In our Words to Number tab, entering "three hundred fifty" parses the hundreds and tens to output 350. The tool supports both International scales (millions/billions) and Indian scales (lakhs/crores).',
-  },
-  {
-    q: 'How do commas separate periods in place value?',
-    a: 'In mathematics, a "period" is a three-digit group separated by commas in standard international place value. The periods from right to left are: ones (units), thousands, millions, billions, and trillions. For example, 1,234,567 places 1 in the millions period, 234 in the thousands period, and 567 in the ones period.',
-  },
-  {
-    q: 'What names come after trillion in large numbers?',
-    a: 'On the short scale used in the US, the naming sequence continues in powers of 1,000: quadrillion (10^15), quintillion (10^18), sextillion (10^21), septillion (10^24), octillion (10^27), nonillion (10^30), and decillion (10^33).',
-  },
-  {
-    q: 'How do I write rupees and paise on an Indian bank cheque?',
-    a: 'Begin with the word "Rupees", write the rupee amount in Title Case using the Indian numbering system (Lakh/Crore), add the paise portion if applicable (e.g., "and Fifty Paise"), and conclude with the word "Only". For example: "Rupees Twelve Lakh Thirty-Four Thousand Five Hundred Sixty-Seven and Fifty Paise Only".',
   },
 ];
 

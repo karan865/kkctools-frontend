@@ -39,47 +39,27 @@ export const ASPHALT_PAGE_COPY = {
     { project: 'Heavy or truck traffic', thickness: '3–4 in or more', notes: 'Often placed in more than one lift' },
   ],
   faqs: [
-    {
+  {
       q: 'How many tons of asphalt do I need for a driveway?',
       a: 'It depends on the area and thickness. A 20 × 40 ft driveway (800 sq ft) at 2 inches thick needs about 9.7 tons, or about 10.2 tons with 5% waste. At 3 inches thick, the same driveway needs about 14.5 tons before waste.',
     },
-    {
-      q: 'How much does 1 ton of asphalt cover?',
-      a: 'At 145 lb/ft³, one ton covers about 83 square feet at 2 inches thick, about 55 square feet at 3 inches, and about 41 square feet at 4 inches.',
-    },
-    {
-      q: 'How do you figure asphalt tonnage?',
-      a: 'Multiply the area in square feet by the thickness in inches and by the density in lb/ft³, then divide by 24,000. For example, 800 × 2 × 145 ÷ 24,000 = 9.67 tons.',
-    },
-    {
+  {
       q: 'How much does a cubic yard of asphalt weigh?',
       a: 'About 3,915 lb, or 1.96 tons, at 145 lb/ft³. Compacted millings are lighter, around 1.5 tons per cubic yard.',
     },
-    {
-      q: 'Should I add extra for compaction and waste?',
-      a: 'The 145 lb/ft³ figure describes compacted asphalt and thickness should be the compacted thickness, so compaction is already in the math. Add 5–10% for an uneven base, edge spread and spillage. The calculator uses 5% by default.',
-    },
-    {
-      q: 'How thick should an asphalt driveway be?',
-      a: 'Most new residential driveways use about 2–3 inches of compacted asphalt over a prepared stone base. Heavier vehicles may need more. Confirm with your contractor or local requirements.',
-    },
-    {
+  {
       q: 'How much does it cost to asphalt a driveway?',
       a: "Material cost is the tons you order times your supplier's price per ton. A contractor's installed price is higher because it also includes excavation, base, grading, equipment, trucking and labor. Compare at least three written quotes.",
     },
-    {
+  {
       q: 'What is the cost of an asphalt overlay?',
       a: 'It depends on the area, the overlay thickness (commonly 1.5–2 inches), your local price per ton, and any crack or drainage repairs needed first. Enter your area and thickness to get the tonnage, then add your price per ton.',
     },
-    {
+  {
       q: 'Can I use this as an asphalt millings calculator?',
       a: "Yes. Select Millings to use a default density of 110 lb/ft³. Because millings weight varies with moisture and gradation, replace it with your supplier's figure when you have one.",
     },
-    {
-      q: 'Is bitumen the same as asphalt?',
-      a: 'Bitumen is the sticky binder. Asphalt is the finished mix of bitumen and aggregate such as stone and sand. In everyday use the two words overlap, which is why this calculator can estimate both the mix and the binder in it.',
-    },
-  ] as FaqItem[],
+] as FaqItem[],
   relatedCalculators: [
     { label: 'Cubic Yard Calculator', href: '/cubic-yard-calculator/', live: true },
     { label: 'Stone Calculator', href: '/stone-calculator/', live: false },

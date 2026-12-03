@@ -30,10 +30,6 @@ export const metadata: Metadata = buildMetadata({
 
 const faqs = [
   {
-    q: 'What is a passphrase?',
-    a: 'A passphrase is a sequence of unrelated random words—such as six words joined by hyphens or spaces—used in place of a short, complex character password. Because length drives password entropy, a six-word passphrase from a 7,776-word list delivers 77.55 bits of randomness while staying easy to read and type.',
-  },
-  {
     q: 'Passphrase vs password: which is stronger?',
     a: 'Strength depends on total entropy bits, not format. A 6-word EFF passphrase provides 77.55 bits (about 35,027 years on average at 100 billion guesses/sec), which beats a random 10-character mixed-case-and-digit password (59.5 bits), while a 16-character full-ASCII random password (104.6 bits) is stronger still.',
   },
@@ -42,20 +38,8 @@ const faqs = [
     a: 'The Electronic Frontier Foundation (EFF) recommends at least 6 words from its 7,776-word Long Wordlist (77.55 bits) for important accounts. CISA (archived guidance page) suggests a passphrase of 4 to 7 unrelated words. Use 7 or 8 words (90.5 to 103.4 bits) for master password manager vaults.',
   },
   {
-    q: 'What is Diceware?',
-    a: 'Diceware is a method of generating passphrases by rolling five six-sided dice to look up each word in a numbered 7,776-word dictionary (6^5 = 7,776). Both physical dice and a browser CSPRNG using rejection sampling produce uniform, independent word picks.',
-  },
-  {
     q: 'How strong is a 4, 5, or 6-word passphrase?',
     a: 'Using the 7,776-word EFF Long Wordlist (12.925 bits per word): 4 words give 51.70 bits (~5.1 hours on average at 100 billion guesses/sec), 5 words give 64.62 bits (~4.5 years), and 6 words give 77.55 bits (~35,027 years).',
-  },
-  {
-    q: 'Do capital letters or numbers make a passphrase stronger?',
-    a: 'Only if they are chosen randomly. Capitalizing the first letter of every word adds 0 bits because an attacker can apply that deterministic rule. Capitalizing one random word adds log2(k) bits (~2.58 bits for 6 words), and adding a random 0–99 number at a random gap adds 9.45 bits—though adding a seventh random word adds 12.92 bits.',
-  },
-  {
-    q: 'Is "correct horse battery staple" safe to use?',
-    a: 'No. Any famous published example from a comic, blog post, or documentation page can be on a guessing list, so treat it as known. Always generate fresh random words.',
   },
   {
     q: 'Can I make up my own words for a passphrase?',
@@ -64,10 +48,6 @@ const faqs = [
   {
     q: 'Is an online passphrase generator safe?',
     a: 'Only if all word selection happens locally in your browser using Web Crypto (crypto.getRandomValues) and nothing is transmitted over the network. This tool runs 100% client-side and works offline once loaded.',
-  },
-  {
-    q: 'Can I use spaces in a password or passphrase?',
-    a: 'NIST SP 800-63B rev 4 (§3.1.1.2) states that websites should accept spaces and printable Unicode characters and allow at least 64 characters. If an older form rejects spaces or caps length, switch the separator above to hyphen, dot, or none.',
   },
 ];
 

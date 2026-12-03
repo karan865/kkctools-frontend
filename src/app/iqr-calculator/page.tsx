@@ -34,10 +34,6 @@ const faqs = [
     a: 'To calculate the IQR by hand: (1) Sort your dataset in ascending order from smallest to largest. (2) Find the median (Q2) dividing the dataset into two halves. (3) Find Q1, which is the median of the lower half. (4) Find Q3, which is the median of the upper half. (5) Subtract Q1 from Q3: IQR = Q3 − Q1.',
   },
   {
-    q: 'How do you find outliers with the IQR (1.5 × IQR rule)?',
-    a: 'Under John Tukey’s rule, calculate the inner fences: Lower Inner Fence = Q1 − 1.5 × IQR and Upper Inner Fence = Q3 + 1.5 × IQR. Any data point falling below the lower fence or above the upper fence is identified as a mild outlier. Points beyond 3.0 × IQR (outer fences) are classified as extreme outliers.',
-  },
-  {
     q: 'Range vs IQR: what is the difference?',
     a: 'The full range is simply Maximum − Minimum, which depends entirely on the two extreme values in your sample. The interquartile range (Q3 − Q1) measures only the middle 50% of observations. Adding one extreme value can change the range a lot, while the IQR moves only slightly, because the quartiles shift by at most one data position.',
   },
@@ -46,24 +42,8 @@ const faqs = [
     a: 'There is no single universally mandated algorithm for fractional ranks in discrete samples. Textbook methods (Tukey) divide the observations into two distinct halves. Statistical software packages like Microsoft Excel and R use continuous linear interpolation between points. For small datasets (such as 5, 7, 8, 9), methods can yield different quartiles, but all methods converge as sample sizes increase.',
   },
   {
-    q: 'Which method do Excel, Google Sheets, R and a TI-84 use?',
-    a: 'A TI-83/TI-84 graphing calculator uses Tukey’s method with the median excluded. Microsoft Excel provides two functions: QUARTILE.INC (which uses rank p(n−1)+1, identical to R Type 7 and Google Sheets) and QUARTILE.EXC (which uses rank p(n+1), identical to R Type 6). This calculator allows you to inspect and compare all of them.',
-  },
-  {
-    q: 'How do I read a box plot, and where do the whiskers end?',
-    a: 'In a standard Tukey box plot, the center box spans from Q1 to Q3 with an internal line marking the median. The whiskers extend outward to the smallest and largest actual data values that fall inside the 1.5 × IQR fences. Data points outside those fences are plotted individually as outlier dots.',
-  },
-  {
     q: 'What changes with an even vs odd number of values?',
     a: 'When n is even, the dataset splits cleanly into two equal halves. When n is odd, the exact center value is the median; in Tukey’s standard method (median excluded), that center value is omitted when finding Q1 and Q3. In some alternative textbook conventions, the median is included in both halves.',
-  },
-  {
-    q: 'How do I work out the average (mean) of a data set?',
-    a: 'To work out the arithmetic average (mean), add all numbers together to find their sum, then divide that sum by the total count of observations (n). This calculator reports the sample mean alongside the five-number summary so you can compare the mean to the median to assess skewness.',
-  },
-  {
-    q: 'Can the IQR be zero or negative?',
-    a: 'The IQR is zero when Q1 and Q3 land on the same value, which happens when the middle of the data is made of repeated values (for example, in 4, 5, 5, 5, 5, 6 both Q1 and Q3 are 5, so the IQR is 0). The IQR cannot be negative because data is sorted in ascending order, ensuring Q3 is always greater than or equal to Q1.',
   },
 ];
 

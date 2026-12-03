@@ -108,30 +108,6 @@ const faqs = [
     a: `By current alone, ${label(r100.t75)} AWG copper or ${label(r100.al75)} AWG aluminium with 75 °C terminals. Service and feeder conductors for dwellings can be sized under special NEC rules, so a 100 A service is a job for your electrician and the local inspector.`,
   },
   {
-    q: 'How do you calculate voltage drop?',
-    a: 'For DC and single-phase circuits, voltage drop = 2 × current × resistance per foot (or metre) × one-way length — the 2 counts the wire out and back. For three-phase, use √3 instead of 2. Divide by the supply voltage for the percentage.',
-  },
-  {
-    q: 'What voltage drop is acceptable?',
-    a: 'A common target is 3% on a branch circuit and 5% for feeder and branch together, from an informational note in the NEC. It is guidance, not a rule in most cases, but lower drop means equipment runs better. Low-voltage DC systems often aim for 2–3% or less.',
-  },
-  {
-    q: 'What size wire for 12 V DC?',
-    a: `Much bigger than at 120 V, because each volt lost is a bigger share. A 20 A, 12 V load 15 ft away needs ${label(exDc)} AWG copper to stay within 3%; the same current at 120 V over the same distance needs only ${label(exShort)} AWG. Use the 12 V table on this page or the calculator.`,
-  },
-  {
-    q: 'How many amps can 14, 12 and 10 AWG copper carry?',
-    a: `From NEC Table 310.16 at 30 °C: 14 AWG ${a14[0]}/${a14[1]}/${a14[2]} A, 12 AWG ${a12[0]}/${a12[1]}/${a12[2]} A and 10 AWG ${a10[0]}/${a10[1]}/${a10[2]} A in the 60/75/90 °C columns. But the breaker is limited to 15 A, 20 A and 30 A for these sizes (NEC 240.4(D)).`,
-  },
-  {
-    q: 'How do I convert AWG to mm²?',
-    a: 'AWG area in mm² = π ÷ 4 × (0.127 mm × 92^((36 − AWG) ÷ 39))². 12 AWG is 3.31 mm² and 10 AWG is 5.26 mm². Metric cable comes in fixed sizes (1.5, 2.5, 4, 6, 10 mm²…), so round up to the next size: 12 AWG ≈ 4 mm².',
-  },
-  {
-    q: 'Can I use aluminium wire instead of copper?',
-    a: `Yes, if it is rated for the job and the terminals are listed for aluminium. Aluminium conducts about 61% as well as copper, so it needs to be larger — for 100 A at 240 V over 50 ft, ${exAl.chosen?.label ?? '—'} aluminium versus ${exCu.chosen?.label ?? '—'} copper.`,
-  },
-  {
     q: 'What is the difference between wire gauge and wire size in mm²?',
     a: 'They measure the same thing — the conductor’s cross-section — in two systems. AWG is a number where smaller means thicker; mm² is the area itself. The US uses AWG and kcmil; most of the world uses mm².',
   },

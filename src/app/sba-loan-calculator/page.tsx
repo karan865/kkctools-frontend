@@ -27,10 +27,6 @@ export const metadata: Metadata = buildMetadata({
 
 const faqs = [
   {
-    q: 'What is an SBA 504 loan?',
-    a: 'An SBA 504 loan is a specialized small business financing program designed for major fixed-asset investments such as commercial real estate acquisition, construction, modern building renovation, and long-term heavy machinery. Unlike traditional bank debt, an SBA 504 package is structured as two distinct loans: a first-lien loan from a bank and a second-lien loan from a Certified Development Company (CDC) backed by the SBA, plus a cash contribution from you. This calculator uses an editable 50% / 40% / 10% split as an example; confirm the actual split for your project with your lender or CDC (see SBA.gov).',
-  },
-  {
     q: 'What is the difference between an SBA 504 loan and an SBA 7(a) loan?',
     a: 'The primary difference lies in structure and permissible use of proceeds. The SBA 504 loan is tailored strictly for long-term fixed assets (real estate and long-life equipment), offering below-market fixed interest rates pegged to U.S. Treasury bonds over 10-, 20-, or 25-year terms through a bank/CDC split. In contrast, the SBA 7(a) loan is a flexible general-purpose commercial term loan (up to a $5,000,000 statutory limit) administered by a single lender. It can be used for working capital, business acquisitions (goodwill), inventory, partner buyouts, and refinancing existing debt, but usually carries variable interest rates pegged to the Wall Street Journal Prime Rate plus a lender spread.',
   },
@@ -43,32 +39,8 @@ const faqs = [
     a: 'According to official SBA guidelines, CDC debenture financing fees total approximately 3% of the debenture debt. Crucially, the SBA permits borrowers to finance these upfront CDC fees directly into the debenture loan note, preserving working capital at closing. In addition, the private bank charges its own customary commercial closing fees and underwriting points on the first mortgage.',
   },
   {
-    q: 'What is the maximum loan amount for SBA loans?',
-    a: 'For SBA 7(a) loans, the statutory maximum gross loan amount is $5,000,000 per borrower. For SBA 504 loans, the CDC debenture portion generally maxes out at $5,000,000 for standard commercial projects, or up to $5,500,000 for small manufacturers and projects meeting designated green energy or energy-reduction goals. Because the CDC note accounts for only 40% of the project, total project sizes financed under the 504 program often exceed $12,000,000 to $20,000,000 with private bank participation.',
-  },
-  {
-    q: 'How much down payment or equity injection is required for an SBA 504 loan?',
-    a: 'The standard minimum equity injection for an SBA 504 loan is 10% of total eligible project costs for established, multi-purpose real estate. However, the equity requirement increases to 15% if the business is a startup (less than 2 years of operating history) OR if the property is a single-purpose special-use facility (such as a hotel, car wash, bowling alley, or assisted living facility). If both conditions apply (a startup acquiring a special-use building), the borrower must inject 20% equity.',
-  },
-  {
-    q: 'What is an SBA certified lender and how do I find one?',
-    a: 'An SBA Certified Lender (or Preferred Lender Program / PLP lender) is a financial institution authorized by the SBA to make credit decisions on 7(a) applications in-house without submitting packages to an SBA regional office for prior approval. This delegated underwriting authority drastically reduces approval times from months to weeks. Small business owners can locate authorized lenders and Certified Development Companies using the official SBA Lender Match tool at sba.gov.',
-  },
-  {
-    q: 'What Debt Service Coverage Ratio (DSCR) is required for SBA approval?',
-    a: 'Lenders set their own minimum Debt Service Coverage Ratio (DSCR) for historical or projected cash flow, so ask yours. DSCR is calculated as Annual Net Operating Income (or Adjusted EBITDA / SDE) divided by Total Annual Principal and Interest Debt Service across both bank and CDC loans. A 1.25× DSCR means the business generates $1.25 in operating cash flow for every $1.00 in required loan payments.',
-  },
-  {
     q: 'Can I use an SBA loan to buy an existing business?',
     a: 'Yes. SBA 7(a) loans can be used to buy a business, and SBA.gov lists the 7(a) maximum loan amount as $5 million. A purchase is often funded by a mix of buyer cash, sometimes a seller note, and the 7(a) loan. The required equity, seller-note terms and loan term depend on the lender and the deal, so enter the structure your lender quotes in the Buy a business tab.',
-  },
-  {
-    q: 'What maturity terms are available on SBA 504 loans?',
-    a: 'Per official SBA rules, CDC debentures are available in fixed 10-year, 20-year, and 25-year maturity terms. Real estate acquisitions and ground-up facilities qualify for 20- or 25-year debentures, while heavy machinery and equipment loans are tied to the economic useful life of the assets (typically 10 years).',
-  },
-  {
-    q: 'Can an SBA 504 loan have a balloon payment?',
-    a: 'The CDC debenture portion is fully amortizing over its entire 10, 20, or 25-year term with zero balloon payments. However, the commercial bank first mortgage often carries an initial 10-year balloon or fixed-rate reset period even though payments are amortized over 25 years. Borrowers must negotiate bank term lengths carefully or prepare for refinancing the remaining bank balance at year 10.',
   },
   {
     q: 'Are SBA loan interest rates fixed or variable?',
