@@ -91,10 +91,6 @@ export default function StandardDeviationPage() {
           <p className={styles.subtitle}>
             Paste your data to get sample and population standard deviation, variance, standard error, mean, median and mode.
           </p>
-
-          <div className={styles.bluf}>
-            This stdev calculator shows how spread out your numbers are. For 2, 4, 4, 4, 5, 5, 7, 9 the mean is 5 and the population standard deviation is 2; treated as a sample it is 2.138, because the sample formula divides by n − 1 instead of n.
-          </div>
         </div>
 
         <div className={styles.calculatorWrapper}>

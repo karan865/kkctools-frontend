@@ -65,10 +65,6 @@ export default function EpoxyTableCalculatorPage() {
           <p className={styles.subtitle}>
             Accurate resin quantities for live-edge river tables, voids, and furniture tops. Calculate irregular river volume from multiple width readings, plan multi-layer pour schedules, and include top flood coats in one estimate.
           </p>
-
-          <div className={styles.bluf}>
-            <strong>Bottom Line Up Front (BLUF):</strong> For an epoxy resin table, multiply river length × average width × depth, then add the flood coat (table area × thickness) and about 10% waste. A 48 × 6 × 1 in river plus a 1/8 in top coat needs about 2.06 US gallons.
-          </div>
         </div>
 
         <div className={styles.calculatorWrapper}>

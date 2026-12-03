@@ -85,15 +85,6 @@ export default function KeywordDensityPage() {
               Uncover 1-word, 2-word, and 3-word phrase frequencies, track target keyword distribution,
               and check for unnatural repetition with transparent mathematical formulas.
             </p>
-
-            <div className={styles.bluf}>
-              Paste your text to see how often each word and
-              2- or 3-word phrase appears, as a count and a percentage of all words, and where a
-              target keyword shows up. Density here is calculated as{' '}
-              <code>Occurrences ÷ Total Words × 100</code>. There is no &ldquo;ideal&rdquo; keyword
-              percentage: Google&rsquo;s spam policies warn against stuffing keywords but publish no
-              target number. Your text never leaves your browser.
-            </div>
           </header>
 
           <div className={styles.calculatorWrapper}>

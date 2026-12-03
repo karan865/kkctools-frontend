@@ -91,10 +91,6 @@ export default function CagrCalculatorPage() {
           <p className={styles.subtitle}>
             Calculate compound annual growth rate (CAGR), ending value, years, or doubling time with the Rule of 72.
           </p>
-
-          <div className={styles.bluf}>
-            The compound annual growth rate (CAGR) formula is CAGR = (Ending Value ÷ Starting Value)^(1 ÷ Years) − 1. Growing from 10,000 to 20,000 in 5 years is a compound annual growth rate of 14.87%. In Excel or Google Sheets, calculate this directly using =(20000/10000)^(1/5)-1 or the built-in function =RRI(5, 10000, 20000).
-          </div>
         </div>
 
         <div className={styles.calculatorWrapper}>

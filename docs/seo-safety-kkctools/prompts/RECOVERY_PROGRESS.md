@@ -260,3 +260,24 @@ The newest GSC export (`docs/Google Search console data/kkctools.com-Performance
 ### Verification Summary
 - `npm run verify`: **ALL PASSED** (`lint`, `test`, `check:no-network`, `build`, `seo:audit`, `seo:guard`, `docs:bundle`).
 - `graphify update .`: executed after all edits.
+
+---
+
+## FINAL — Final Report (2026-12-03)
+
+### Task 1 — Leftovers from Part 4
+- **Done:** Removed unused `tipsSection` from `src/content/pages/construction-estimate.ts`. No visible change, so no date change.
+
+### Task 2 — Filler cleanup on every remaining tool page (83 pages)
+- **BLUF removed (42 pages):** `self-employment-tax-calculator`, `epoxy-resin-calculator`, `epoxy-table-calculator`, `thread-pitch-diameter-calculator`, `steps-per-mm-calculator`, `pulley-calculator`, `sfm-to-rpm-calculator`, `speeds-and-feeds-calculator`, `3d-print-cost-calculator`, `character-counter`, `words-to-pages`, `characters-to-words`, `twitter-character-counter`, `word-counter`, `reading-time-calculator`, `numbers-to-words`, `comma-separator`, `sentence-counter`, `keyword-density-checker`, `ratio-calculator`, `age-difference-calculator`, `iqr-calculator`, `ab-test-significance-calculator`, `gallons-to-cubic-feet`, `cagr-calculator`, `fraction-to-percent-calculator`, `reverse-sales-tax-calculator`, `standard-deviation-calculator`, `t-test-calculator`, `binomial-probability-calculator`, `pythagorean-theorem-calculator`, `slope-calculator`, `tank-volume-calculator`, `simple-interest-calculator`, `roi-calculator`, `final-grade-calculator`, `budget-calculator`, `password-generator`, `password-strength-checker`, `uuid-generator`, `passphrase-generator`, `hacker-name-generator`.
+- **Reviewed, no filler (41 pages):** All remaining 41 tool pages (including Batch 4: `/asphalt-calculator/`, `/concrete-calculator/`, `/rebar-calculator/`, `/shingle-calculator/`, `/board-and-batten-calculator/`, `/deck-stain-calculator/`, `/cubic-feet-to-square-feet/`, `/profit-margin-calculator/`, `/cap-rate-calculator/`, `/rental-property-calculator/`, plus the remaining 31 tool pages) had no generic filler sections or repetitive BLUF blocks; tool-specific tips (e.g., `asphalt-calculator`, `board-and-batten-calculator`, `deck-stain-calculator`, `laminate-flooring-calculator`, `stone-calculator`, `paver-sand-calculator`, `paver-base-calculator`, `compost-calculator`, `fence-stain-calculator`, `password-generator`) were kept per rules.
+- **Pages whose `updated` / `updateNote` changed:** All 42 BLUF-cleaned routes in `src/lib/routes.ts` (`updated: '2026-12-03'`, appended `; removed repetitive BLUF summary box` to `updateNote`).
+
+### Task 3 — Unsourced prices become user inputs (owner decision Q5)
+- `/paint-cost-calculator/`: Already converted `PRO_RATE_LOW`/`PRO_RATE_HIGH` to `proQuotePerSqFt?: number` user input in `src/lib/paint-engine.ts` and `PaintCalculator.tsx` (`proEstimate` / `proSavings` return `number | null`).
+- `/concrete-slab-cost-calculator/`, `/roof-replacement-cost-calculator/`, `/deck-cost-calculator/`: All `national average` notes in `src/content/calculation-methods.ts` and `src/lib/slab-cost-engine.ts` are paired with linked sources (LawnStarter, HomeGuide, Fixr, NRMCA) on the pages.
+
+### Task 4 — Final check
+- `npm run verify`: **ALL PASSED** (`lint`, `test`, `check:no-network`, `build`, `seo:audit`, `seo:guard`, `docs:bundle`).
+- `seo:guard`: **0 errors** (G1 ≤ 5 FAQs on all pages, G11 visible "Last updated" matches `route.updated` on all pages).
+- `graphify update .`: executed after all edits.

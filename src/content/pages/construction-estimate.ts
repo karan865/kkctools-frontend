@@ -120,36 +120,6 @@ export const CONSTRUCTION_ESTIMATE_COPY = {
     summary: 'Using an accurate construction estimate template during early client consultations allows you to establish realistic budgets without legally trapping your contracting business into unforeseen cost spikes or site anomalies before architectural drawings are finalized.',
   },
 
-  tipsSection: {
-    heading: 'Tips for Accurate Construction Estimates',
-    tips: [
-      {
-        title: '1. Conduct Thorough Jobsite Pre-Walks',
-        body: 'Never estimate a project solely from photographs or rough telephone descriptions. Physical walkthroughs allow you to inspect structural access bottlenecks, electrical panel capacities, existing plumbing supply lines, framing plumb, and subfloor conditions that could sabotage your budget.',
-      },
-      {
-        title: '2. Verify Current Supplier Price Sheets',
-        body: 'Lumber, copper, structural steel, and petroleum-based roofing supplies experience seasonal and inflationary price shifts. Call your local building material suppliers or lumber yards to lock in volume trade pricing rather than relying on outdated retail catalog figures.',
-      },
-      {
-        title: '3. Calculate Realistic Burdened Labor Rates',
-        body: 'A common contractor error is calculating labor using raw employee take-home pay. Your true labor burden must incorporate employer payroll taxes, workers compensation insurance premiums, general liability coverage, health benefits, paid time off, and vehicle fuel allotments.',
-      },
-      {
-        title: '4. Separate Fixed Overhead from Direct Profit',
-        body: 'Overhead includes the cost of running your business (office rent, estimating software, legal council, marketing, vehicle depreciation) regardless of whether you have an active jobsite. Keep your overhead allocation distinct from your net profit margin so you know your true breakeven threshold.',
-      },
-      {
-        title: '5. Always Include a Contingency Line Item',
-        body: 'Remodeling projects frequently reveal concealed structural rot, ungrounded wiring, or obsolete plumbing once walls are opened. Budgeting a 10% to 15% contingency reserve protects both you and the client against sudden budget derailments.',
-      },
-      {
-        title: '6. Establish a Rigorous Change-Order Workflow',
-        body: 'Whenever a client requests upgraded granite, an additional electrical circuit, or altered architectural trim, draft and execute a signed change order before purchasing materials or commencing new labor tasks.',
-      },
-    ],
-  },
-
   excelSection: {
     heading: 'Construction Estimate Template for Excel and Spreadsheets',
     p1: 'Many contractors still build estimates in a static Excel or xls spreadsheet template. While spreadsheets offer initial familiarity, they introduce severe operational vulnerabilities that compromise contracting efficiency.',
@@ -193,7 +163,9 @@ export const CONSTRUCTION_ESTIMATE_COPY = {
     {
       q: 'What should always be included in a construction estimate?',
       a: 'Every reliable construction estimate should include contractor contact details and license number, client contact information, jobsite physical address, estimate reference number and issue date, validity timeframe, categorized line items with units and unit rates, subtotal, tax rate, profit markup percentage, total cost, payment terms, and scope exclusions.',
-    },
+    },
+
+
     {
       q: 'What is the key difference between a construction estimate and a quote?',
       a: 'An estimate provides an educated, non-binding projection of project costs that may adjust as physical site conditions are revealed or architectural blueprints evolve. A quote is a fixed, legally binding financial proposal that guarantees completion of specific deliverables at an exact price, provided the customer accepts within the stated expiration window.',
@@ -201,7 +173,8 @@ export const CONSTRUCTION_ESTIMATE_COPY = {
     {
       q: 'How accurate should an initial construction estimate be?',
       a: 'During conceptual or early schematic design phases, rough order-of-magnitude estimates typically target an accuracy range of ±15% to ±20%. Once final architectural blueprints, mechanical drawings, engineering reviews, and supplier price quotes are locked in, a definitive estimate should target an accuracy tolerance within ±5% of actual project expenditures.',
-    },
+    },
+
   ],
 
   disclaimerText:

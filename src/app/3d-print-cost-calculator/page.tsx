@@ -65,10 +65,6 @@ export default function PrintCostCalculatorPage() {
           <p className={styles.subtitle}>
             Accurate production cost and pricing tool for FDM filament and SLA resin 3D printers. Calculate exact material grams, power consumption, machine depreciation, failed print buffers, and profit markup to price 3D prints to sell.
           </p>
-
-          <div className={styles.bluf}>
-            <strong>Bottom Line Up Front (BLUF):</strong> To calculate 3D print cost, sum material (weight in grams × price per gram) + electricity (printer watts × print hours × kWh rate) + machine depreciation, then add labor and your markup. A 50 g PLA print taking 3 hours costs about $1.58 in consumables, or $6.58 with labor; at a 50% markup, charge about $9.87.
-          </div>
         </div>
 
         <div className={styles.calculatorWrapper}>

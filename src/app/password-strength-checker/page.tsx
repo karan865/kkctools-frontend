@@ -112,10 +112,6 @@ export default function PasswordStrengthCheckerPage() {
             Test password complexity offline in your browser with pattern matching, naive vs. real entropy bits,
             a {COMMON_PASSWORDS_COUNT.toLocaleString('en-US')}-entry common-password check, and four attack-rate scenarios.
           </p>
-
-          <div className={styles.bluf}>
-            Type a password and this password strength tester shows how long it would take to guess under four attack types, which parts are weak and why, and whether it is on a common-password list. It runs entirely on your device: nothing is stored or sent. A password like P@ssw0rd looks complex (52.44 naive bits) but drops to 3.00 real bits (8 guesses) in our pattern model because attackers test common words first.
-          </div>
         </div>
 
         <div className={styles.calculatorWrapper}>

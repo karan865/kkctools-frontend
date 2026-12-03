@@ -101,13 +101,6 @@ export default function NumbersToWordsPage() {
             Convert numbers, currency figures, and decimals into words. Get the words line for US checks
             and Indian cheques (lakh and crore), format ordinals, and turn spelled words back into digits.
           </p>
-
-          <div className={styles.bluf}>
-            Type a number to instantly see it in words with digit place value periods shown.
-            For a check, <strong>$5,075.62</strong> is written <em>&quot;Five thousand seventy-five and 62/100 dollars&quot;</em>.
-            For an Indian cheque, <strong>₹12,34,567.50</strong> is written <em>&quot;Rupees Twelve Lakh Thirty-Four Thousand Five Hundred Sixty-Seven and Fifty Paise Only&quot;</em>.
-            You can also convert spelled words back into numbers.
-          </div>
         </div>
 
         <div className={styles.calculatorWrapper}>

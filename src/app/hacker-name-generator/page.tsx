@@ -83,12 +83,6 @@ export default function HackerNameGeneratorPage() {
             Generate fictional hacker handles, cyberpunk codenames, l33t usernames, and terminal-style
             gamer tags with custom seed words and length rules—all locally in your browser.
           </p>
-
-          <div className={styles.bluf}>
-            Pick a style (l33t, cyberpunk, minimal, gamer tag or terminal), add your own word if you like, and the
-            hacker name generator makes 10 names at a time. Set the length and allowed characters so they work as a
-            username, save your favourites, and copy them. It&apos;s just for fun, and it all runs in your browser.
-          </div>
         </div>
 
         <div className={styles.calculatorWrapper}>

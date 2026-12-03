@@ -66,10 +66,6 @@ export default function GallonsToCubicFeetPage() {
           <p className={styles.subtitle}>
             Instantly convert US gallons to cubic feet (ft³), cubic metres, and litres with exact NIST conversion factors, or calculate gallon capacity directly from container dimensions.
           </p>
-
-          <div className={styles.bluf}>
-            One cubic foot holds <strong>7.48052 US gallons</strong>, and one US gallon equals <strong>0.133681 cubic feet</strong>. To convert gallons to feet³ / cubic feet, multiply by 0.133681: 100 US gallons = 13.37 cubic feet (378.5 litres). Enter container dimensions in Tab 2 to find the exact gallons of any box, tank, or pond.
-          </div>
         </div>
 
         <div className={styles.calculatorWrapper}>

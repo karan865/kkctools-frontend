@@ -71,10 +71,6 @@ export default function SelfEmploymentTaxCalculatorPage() {
           <p className={styles.subtitle}>
             Accurately estimate your 1099 contractor taxes, self-employment tax (FICA), 50% above-the-line deduction, and Form 1040-ES quarterly estimated tax payments using official 2026 IRS rates and wage caps.
           </p>
-
-          <div className={styles.bluf}>
-            <strong>Bottom Line Up Front (BLUF):</strong> Self-employment tax is 15.3% (12.4% Social Security + 2.9% Medicare) applied to 92.35% of your net 1099 profit. On $60,000 of net earnings ($70,000 gross minus $10,000 ordinary expenses), your self-employment tax is exactly $8,478. You receive an above-the-line deduction for half of it ($4,239), which lowers your federal income tax base. At an assumed 12% effective federal rate, your total annual tax liability is approximately $15,169 (21.7% of gross receipts), requiring four quarterly estimated tax vouchers of $3,792 each.
-          </div>
         </div>
 
         <ToolShell

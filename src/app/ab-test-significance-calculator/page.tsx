@@ -64,10 +64,6 @@ export default function AbTestSignificanceCalculatorPage() {
           <p className={styles.subtitle}>
             Enter visitors and conversions for control and variant arms to calculate conversion rates, uplift, two-proportion z-scores, p-values, confidence intervals, sample size requirements, and sample ratio mismatch (SRM).
           </p>
-
-          <div className={styles.bluf}>
-            This stat sig calculator runs a two-proportion z-test. For example: Control A converts at 5.0% (500 / 10,000) and Variant B converts at 5.7% (570 / 10,000), representing a +14.0% relative lift with a z-score of 2.20 and a two-sided p-value of 0.028. Because p &lt; 0.05, the result is statistically significant at 95% confidence.
-          </div>
         </div>
 
         <div className={styles.calculatorWrapper}>

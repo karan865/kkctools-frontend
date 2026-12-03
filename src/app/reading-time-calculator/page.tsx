@@ -89,13 +89,6 @@ export default function ReadingTimeCalculatorPage() {
             Accurate reading duration and speaking time calculator. Turn any word count into minutes and seconds,
             calculate the exact words needed for timed speeches, and rehearse with an interactive practice stopwatch.
           </p>
-
-          <div className={styles.bluf}>
-            Reading time equals total words divided by words per minute (<code>Time = Words ÷ WPM</code>).
-            Enter any word count or paste your script to instantly see how long it takes to read silently, narrate aloud, or deliver as a public presentation,
-            or switch to Speech Length to calculate the exact words required for a 3, 5, or 10-minute talk.
-            At an example pace of 130 words per minute, a 5-minute speech is <strong>650 words</strong>.
-          </div>
         </div>
 
         <div className={styles.calculatorWrapper}>

@@ -1,5 +1,5 @@
 # COMPLETE PROJECT REVIEW BUNDLE
-Generated on: 2026-12-03T17:43:24.640Z
+Generated on: 2026-12-03T18:00:14.850Z
 
 
 
@@ -2597,17 +2597,17 @@ No code changed.
 
 # SEO Audit Report
 
-Run Date: 2026-12-03T17:43:21.798Z
+Run Date: 2026-12-03T18:00:11.944Z
 Status: PASSED ✅
 
 | Route | Title | Words | H1 | Status |
 |---|---|---|---|---|
-| `/3d-print-cost-calculator/` | 3D Print Cost Calculator – Filament, Pow | 2353 | 3D Print Cost Calculator: Fila | PASS |
+| `/3d-print-cost-calculator/` | 3D Print Cost Calculator – Filament, Pow | 2292 | 3D Print Cost Calculator: Fila | PASS |
 | `/404/` | Page Not Found – 404 | KKC Tools | 23 | Page Not Found | PASS |
 | `/404/` | Page Not Found – 404 | KKC Tools | 23 | Page Not Found | PASS |
-| `/ab-test-significance-calculator/` | A/B Test Significance Calculator – Stat  | 2478 | A/B Test Significance Calculat | PASS |
+| `/ab-test-significance-calculator/` | A/B Test Significance Calculator – Stat  | 2424 | A/B Test Significance Calculat | PASS |
 | `/about/` | About KKC Tools – How Our Calculators Wo | 548 | About KKC Tools | PASS |
-| `/age-difference-calculator/` | Age Difference Calculator – Years, Month | 1997 | Age Difference Calculator: How | PASS |
+| `/age-difference-calculator/` | Age Difference Calculator – Years, Month | 1961 | Age Difference Calculator: How | PASS |
 | `/airbnb-calculator/` | Airbnb Calculator – Short-Term Rental Pr | 2883 | Airbnb Profit Calculator: Shor | PASS |
 | `/asphalt-calculator/` | Asphalt Calculator: Tons, Cubic Yards &  | 2116 | Asphalt Calculator: How Many T | PASS |
 | `/band-name-generator/boy-band/` | Boy Band Name Generator – Catchy Group N | 1082 | Boy Band Name Generator | PASS |
@@ -2618,19 +2618,19 @@ Status: PASSED ✅
 | `/band-name-generator/random/` | Random Band Name Generator – Instant Ide | 1136 | Random Band Name Generator | PASS |
 | `/band-name-generator/rock/` | Rock Band Name Generator – Free Name Ide | 1181 | Rock Band Name Generator | PASS |
 | `/bathroom-remodel-cost-calculator/` | Bathroom Remodel Cost Calculator – Itemi | 1636 | Bathroom Remodel Cost Calculat | PASS |
-| `/binomial-probability-calculator/` | Binomial Probability Calculator – P(X =  | 2218 | Binomial Probability Calculato | PASS |
+| `/binomial-probability-calculator/` | Binomial Probability Calculator – P(X =  | 2181 | Binomial Probability Calculato | PASS |
 | `/board-and-batten-calculator/` | Board and Batten Calculator – Spacing &  | 2410 | Board and Batten Calculator: B | PASS |
 | `/boolean-algebra-calculator/` | Boolean Algebra Calculator – Truth Table | 1718 | Boolean Algebra Calculator: Tr | PASS |
 | `/brick-calculator/` | Brick Calculator (Brick Wall & Mortar) | | 2750 | Brick Calculator: Bricks, Mort | PASS |
-| `/budget-calculator/` | Budget Calculator – Monthly Budget Plann | 1844 | Monthly Budget Calculator: Pla | PASS |
+| `/budget-calculator/` | Budget Calculator – Monthly Budget Plann | 1793 | Monthly Budget Calculator: Pla | PASS |
 | `/business-valuation-calculator/` | Business Valuation Calculator – SDE & EB | 2649 | Business Valuation Calculator: | PASS |
-| `/cagr-calculator/` | CAGR Calculator – Compound Annual Growth | 2352 | CAGR Calculator: Compound Annu | PASS |
+| `/cagr-calculator/` | CAGR Calculator – Compound Annual Growth | 2301 | CAGR Calculator: Compound Annu | PASS |
 | `/cap-rate-calculator/` | Cap Rate Calculator – NOI & Commercial P | 2645 | Cap Rate Calculator: Cap Rate, | PASS |
 | `/carpet-cost-calculator/` | Carpet Cost Calculator – Price per Squar | 3175 | Carpet Cost Calculator | PASS |
-| `/character-counter/` | Character Counter – Count Characters Wit | 2439 | Character Counter: Characters  | PASS |
-| `/characters-to-words/` | Characters to Words Converter – How Many | 2170 | Characters to Words: How Many  | PASS |
+| `/character-counter/` | Character Counter – Count Characters Wit | 2382 | Character Counter: Characters  | PASS |
+| `/characters-to-words/` | Characters to Words Converter – How Many | 2122 | Characters to Words: How Many  | PASS |
 | `/cinder-block-calculator/` | Cinder Block Calculator – CMU & Concrete | 3329 | Cinder Block Calculator – Conc | PASS |
-| `/comma-separator/` | Comma Separator – Column to Comma-Separa | 1828 | Comma Separator: Turn a Column | PASS |
+| `/comma-separator/` | Comma Separator – Column to Comma-Separa | 1769 | Comma Separator: Turn a Column | PASS |
 | `/commercial-lease-calculator/` | Commercial Lease Calculator – Rent per S | 2581 | Commercial Lease Calculator: R | PASS |
 | `/commercial-mortgage-calculator/` | Commercial Mortgage Calculator – Payment | 2458 | Commercial Mortgage Calculator | PASS |
 | `/compost-calculator/` | Compost Calculator (Garden Beds & Lawns) | 2476 | Compost Calculator: Cubic Yard | PASS |
@@ -2650,30 +2650,30 @@ Status: PASSED ✅
 | `/discount-calculator/` | Discount Calculator – Percent Off & Sale | 2002 | Discount Calculator: Percent O | PASS |
 | `/drywall-calculator/` | Drywall Calculator – Sheetrock Sheets, M | 2498 | Drywall Calculator: Sheets, Jo | PASS |
 | `/editorial-policy/` | Editorial & AI Policy – KKC Tools | KKC  | 0 | Editorial & AI Policy | PASS |
-| `/epoxy-resin-calculator/` | Epoxy Resin Calculator – How Much Resin  | 2663 | Epoxy Resin Calculator: How Mu | PASS |
-| `/epoxy-table-calculator/` | Epoxy Table Calculator – River Table Res | 2312 | Epoxy River Table Calculator:  | PASS |
+| `/epoxy-resin-calculator/` | Epoxy Resin Calculator – How Much Resin  | 2602 | Epoxy Resin Calculator: How Mu | PASS |
+| `/epoxy-table-calculator/` | Epoxy Table Calculator – River Table Res | 2263 | Epoxy River Table Calculator:  | PASS |
 | `/equipment-loan-calculator/` | Equipment Loan Calculator – Business Loa | 2396 | Equipment Loan Calculator: Pay | PASS |
 | `/fence-cost-calculator/` | Fence Cost Calculator – Chain Link, Viny | 2296 | Fence Cost Calculator: Chain L | PASS |
 | `/fence-stain-calculator/` | Fence Stain Calculator (Gallons & Picket | 2254 | Fence Stain Calculator: Gallon | PASS |
 | `/fill-dirt-calculator/` | Fill Dirt Calculator: Cubic Yards & Tons | 1540 | Fill Dirt Calculator | PASS |
-| `/final-grade-calculator/` | Final Grade Calculator – What Do I Need  | 1842 | Final Grade Calculator: What S | PASS |
+| `/final-grade-calculator/` | Final Grade Calculator – What Do I Need  | 1778 | Final Grade Calculator: What S | PASS |
 | `/floor-refinishing-cost-calculator/` | Hardwood Floor Refinishing Cost Calculat | 2547 | Hardwood Floor Refinishing & R | PASS |
-| `/fraction-to-percent-calculator/` | Fraction to Percent Calculator – X out o | 1817 | Fraction to Percent Calculator | PASS |
+| `/fraction-to-percent-calculator/` | Fraction to Percent Calculator – X out o | 1779 | Fraction to Percent Calculator | PASS |
 | `/freelance-rate-calculator/` | Freelance Rate Calculator – Hourly Rate  | 2818 | Freelance Hourly Rate Calculat | PASS |
-| `/gallons-to-cubic-feet/` | Gallons to Cubic Feet Converter – ft³, m | 1835 | Gallons to Cubic Feet: Convert | PASS |
+| `/gallons-to-cubic-feet/` | Gallons to Cubic Feet Converter – ft³, m | 1784 | Gallons to Cubic Feet: Convert | PASS |
 | `/guides/band-name-ideas-by-genre/` | Band Name Ideas by Genre – Naming Guide  | 1686 | Band Name Ideas by Genre: The  | PASS |
 | `/guides/how-to-check-if-a-band-name-is-taken/` | How to Check If a Band Name Is Taken | K | 1875 | How to Check If a Band Name Is | PASS |
 | `/guides/how-to-choose-a-band-name/` | How to Choose a Band Name – Complete Gui | 1888 | How to Choose a Band Name: The | PASS |
 | `/guides/` | Guides – Band Naming & Name Checks | KKC | 249 | Guides: Band Naming and Checki | PASS |
-| `/hacker-name-generator/` | Hacker Name Generator – Cool Hacker User | 1252 | Hacker Name Generator: Cool Ha | PASS |
+| `/hacker-name-generator/` | Hacker Name Generator – Cool Hacker User | 1196 | Hacker Name Generator: Cool Ha | PASS |
 | `/heloc-calculator/` | HELOC Loan Calculator – Payment, Limit & | 2488 | HELOC Calculator: Borrowing Li | PASS |
 | `/hourly-to-salary-calculator/` | Hourly to Salary Calculator – Yearly Wag | 2240 | Hourly to Salary Calculator (Y | PASS |
 | `/how-long-will-my-money-last/` | How Long Will My Money Last? Retirement  | 2673 | How Long Will My Money Last Ca | PASS |
 | `/` | KKC Tools – Free Construction, Business  | 967 | Free Construction Calculators  | PASS |
 | `/investment-return-calculator/` | Investment Calculator – S&P 500, T-Bills | 2579 | Investment Return Calculator:  | PASS |
 | `/invoice-generator/` | Free Invoice Generator – Hourly & Freela | 2458 | Invoice Generator: Make an Hou | PASS |
-| `/iqr-calculator/` | IQR Calculator – Quartiles, Outliers & B | 2356 | IQR Calculator: Interquartile  | PASS |
-| `/keyword-density-checker/` | Keyword Density Checker – Count Words in | 1794 | Keyword Density Checker: How O | PASS |
+| `/iqr-calculator/` | IQR Calculator – Quartiles, Outliers & B | 2286 | IQR Calculator: Interquartile  | PASS |
+| `/keyword-density-checker/` | Keyword Density Checker – Count Words in | 1729 | Keyword Density Checker: How O | PASS |
 | `/labor-cost-calculator/` | Labor Cost Calculator – Burdened Hourly  | 3060 | Labor Cost Calculator: True Ho | PASS |
 | `/laminate-flooring-calculator/` | Laminate Flooring Calculator (Boxes & Co | 2646 | Laminate Flooring Calculator:  | PASS |
 | `/lawn-mowing-cost-calculator/` | Lawn Mowing Cost Calculator – Price per  | 2429 | Lawn Mowing Cost Calculator | PASS |
@@ -2682,11 +2682,11 @@ Status: PASSED ✅
 | `/metal-roof-cost-calculator/` | Metal Roof Cost Calculator – Standing Se | 1850 | Metal Roof Cost Calculator | PASS |
 | `/metric-conversion-calculator/` | Metric Conversion Calculator – Length, W | 1636 | Metric Conversion Calculator:  | PASS |
 | `/net-worth-calculator/` | Net Worth Calculator – Calculate Your Ne | 2380 | Net Worth Calculator: Calculat | PASS |
-| `/numbers-to-words/` | Numbers to Words Converter – Amount in W | 2079 | Numbers to Words: Write Any Nu | PASS |
+| `/numbers-to-words/` | Numbers to Words Converter – Amount in W | 2025 | Numbers to Words: Write Any Nu | PASS |
 | `/paint-cost-calculator/` | Paint Cost Calculator (Coverage & Price) | 2222 | Paint Cost Calculator: Gallons | PASS |
-| `/passphrase-generator/` | Passphrase Generator – Random Memorable  | 1681 | Passphrase Generator: Strong P | PASS |
-| `/password-generator/` | Password Generator – Strong Random Passw | 1822 | Password Generator: Create a S | PASS |
-| `/password-strength-checker/` | Password Strength Checker – Test Your Pa | 1575 | Password Strength Checker: How | PASS |
+| `/passphrase-generator/` | Passphrase Generator – Random Memorable  | 1626 | Passphrase Generator: Strong P | PASS |
+| `/password-generator/` | Password Generator – Strong Random Passw | 1767 | Password Generator: Create a S | PASS |
+| `/password-strength-checker/` | Password Strength Checker – Test Your Pa | 1504 | Password Strength Checker: How | PASS |
 | `/paver-base-calculator/` | Paver Base Calculator (Tons & Cubic Yard | 2892 | Paver Base Calculator: Tons &  | PASS |
 | `/paver-sand-calculator/` | Paver Sand Calculator (Bedding & Polymer | 2349 | Paver Sand Calculator: Bedding | PASS |
 | `/percentage-change-calculator/` | Percentage Change Calculator – Increase  | 2796 | Percentage Change Calculator:  | PASS |
@@ -2695,44 +2695,44 @@ Status: PASSED ✅
 | `/privacy-policy/` | Privacy Policy – Transparent & Privacy F | 876 | Privacy Policy | PASS |
 | `/processing-fee-calculator/` | Card Processing Fee Calculator – Square  | 2322 | Credit Card Processing Fee Cal | PASS |
 | `/profit-margin-calculator/` | Profit Margin Calculator – Gross, Net &  | 1791 | Profit Margin Calculator: Gros | PASS |
-| `/pulley-calculator/` | Pulley Calculator – Ratio, Speed and Bel | 1907 | Pulley Ratio Calculator: Drive | PASS |
-| `/pythagorean-theorem-calculator/` | Pythagorean Theorem Calculator – Right T | 2072 | Pythagorean Theorem Calculator | PASS |
+| `/pulley-calculator/` | Pulley Calculator – Ratio, Speed and Bel | 1866 | Pulley Ratio Calculator: Drive | PASS |
+| `/pythagorean-theorem-calculator/` | Pythagorean Theorem Calculator – Right T | 2018 | Pythagorean Theorem Calculator | PASS |
 | `/rafter-calculator/` | Rafter Calculator: Length, Pitch & Cut A | 2321 | Rafter Calculator – Find Rafte | PASS |
-| `/ratio-calculator/` | Ratio Calculator – Simplify and Solve Pr | 2161 | Ratio Calculator: Simplify Rat | PASS |
-| `/reading-time-calculator/` | Reading Time Calculator – Words to Minut | 2363 | Reading Time Calculator: How L | PASS |
+| `/ratio-calculator/` | Ratio Calculator – Simplify and Solve Pr | 2122 | Ratio Calculator: Simplify Rat | PASS |
+| `/reading-time-calculator/` | Reading Time Calculator – Words to Minut | 2290 | Reading Time Calculator: How L | PASS |
 | `/rebar-calculator/` | Rebar Calculator – Reinforcement Steel B | 1997 | Reinforcement Steel Calculator | PASS |
 | `/rental-property-calculator/` | Rental Property Calculator – Cash-on-Cas | 2567 | Rental Property Calculator: Ca | PASS |
-| `/reverse-sales-tax-calculator/` | Reverse Sales Tax Calculator – Price Bef | 2075 | Reverse Sales Tax Calculator:  | PASS |
-| `/roi-calculator/` | ROI Calculator – Return on Investment &  | 1869 | ROI Calculator: Return on Inve | PASS |
+| `/reverse-sales-tax-calculator/` | Reverse Sales Tax Calculator – Price Bef | 2034 | Reverse Sales Tax Calculator:  | PASS |
+| `/roi-calculator/` | ROI Calculator – Return on Investment &  | 1819 | ROI Calculator: Return on Inve | PASS |
 | `/roof-replacement-cost-calculator/` | Roof Replacement Cost Calculator – Per S | 3202 | Roof Replacement Cost Calculat | PASS |
 | `/sand-calculator/` | Sand Calculator: Cubic Yards, Tons & Bag | 1493 | Sand Calculator | PASS |
 | `/sba-loan-calculator/` | SBA Loan Calculator – 7(a) and 504 Loan  | 2564 | SBA Loan Calculator: 7(a) and  | PASS |
-| `/self-employment-tax-calculator/` | 1099 Tax Calculator – Self-Employment Ta | 2341 | 1099 Tax Calculator: Self-Empl | PASS |
-| `/sentence-counter/` | Sentence Counter – Count Sentences and P | 1940 | Sentence Counter: Count Senten | PASS |
-| `/sfm-to-rpm-calculator/` | SFM to RPM Calculator – Surface Feet per | 1760 | SFM to RPM Calculator: Surface | PASS |
+| `/self-employment-tax-calculator/` | 1099 Tax Calculator – Self-Employment Ta | 2257 | 1099 Tax Calculator: Self-Empl | PASS |
+| `/sentence-counter/` | Sentence Counter – Count Sentences and P | 1889 | Sentence Counter: Count Senten | PASS |
+| `/sfm-to-rpm-calculator/` | SFM to RPM Calculator – Surface Feet per | 1716 | SFM to RPM Calculator: Surface | PASS |
 | `/shingle-calculator/` | Shingle Roof Calculator – Bundles, Squar | 2643 | Shingle Roof Calculator: Bundl | PASS |
-| `/simple-interest-calculator/` | Simple Interest Calculator – Accrued Int | 2025 | Simple Interest Calculator: In | PASS |
+| `/simple-interest-calculator/` | Simple Interest Calculator – Accrued Int | 1971 | Simple Interest Calculator: In | PASS |
 | `/site-map/` | Site Map – Every KKC Tools Page | KKC To | 2084 | Site Map | PASS |
-| `/slope-calculator/` | Slope Calculator – Rise over Run, Percen | 1911 | Slope Calculator: Rise over Ru | PASS |
-| `/speeds-and-feeds-calculator/` | Speeds and Feeds Calculator – CNC RPM &  | 2326 | Speeds and Feeds Calculator: C | PASS |
+| `/slope-calculator/` | Slope Calculator – Rise over Run, Percen | 1865 | Slope Calculator: Rise over Ru | PASS |
+| `/speeds-and-feeds-calculator/` | Speeds and Feeds Calculator – CNC RPM &  | 2281 | Speeds and Feeds Calculator: C | PASS |
 | `/square-footage-calculator/` | Square Footage Calculator – Sq Ft of Roo | 2971 | Square Footage Calculator (Sq  | PASS |
-| `/standard-deviation-calculator/` | Standard Deviation Calculator – Variance | 2061 | Standard Deviation Calculator: | PASS |
-| `/steps-per-mm-calculator/` | Steps per mm Calculator – Stepper & E-st | 1906 | Steps per mm Calculator: Stepp | PASS |
+| `/standard-deviation-calculator/` | Standard Deviation Calculator – Variance | 2013 | Standard Deviation Calculator: | PASS |
+| `/steps-per-mm-calculator/` | Steps per mm Calculator – Stepper & E-st | 1860 | Steps per mm Calculator: Stepp | PASS |
 | `/stone-calculator/` | Gravel & Stone Calculator – Yards, Tons  | 3072 | Gravel Calculator: Stone, Rock | PASS |
 | `/stud-calculator/` | Stud Calculator: Wall Framing & Lumber C | 2212 | Stud Calculator: Wall Framing  | PASS |
-| `/t-test-calculator/` | T-Test Calculator – One, Two-Sample & Pa | 2228 | T-Test Calculator: One-Sample, | PASS |
-| `/tank-volume-calculator/` | Tank Volume Calculator – Gallons in Any  | 2050 | Tank Volume Calculator: Gallon | PASS |
+| `/t-test-calculator/` | T-Test Calculator – One, Two-Sample & Pa | 2180 | T-Test Calculator: One-Sample, | PASS |
+| `/tank-volume-calculator/` | Tank Volume Calculator – Gallons in Any  | 1997 | Tank Volume Calculator: Gallon | PASS |
 | `/terms/` | Terms of Service – Simple & Fair Usage | | 559 | Terms of Service | PASS |
-| `/thread-pitch-diameter-calculator/` | Thread Pitch Diameter Calculator – UN &  | 2022 | Thread Pitch Diameter Calculat | PASS |
+| `/thread-pitch-diameter-calculator/` | Thread Pitch Diameter Calculator – UN &  | 1975 | Thread Pitch Diameter Calculat | PASS |
 | `/tile-calculator/` | Tile Calculator (Tile Sq Ft & Boxes) | K | 2969 | Tile Calculator: Square Feet,  | PASS |
 | `/tons-to-cubic-yards/` | Tons to Cubic Yards Converter by Materia | 1845 | Tons to Cubic Yards Converter | PASS |
 | `/tools/` | All Free Tools – Construction Calculator | 2717 | All Free Tools: Construction C | PASS |
-| `/twitter-character-counter/` | Twitter Character Counter – X & Instagra | 1968 | Twitter (X) Character Counter: | PASS |
+| `/twitter-character-counter/` | Twitter Character Counter – X & Instagra | 1914 | Twitter (X) Character Counter: | PASS |
 | `/unit-price-calculator/` | Unit Price Calculator – Price per Ounce, | 2369 | Unit Price Calculator: Compare | PASS |
-| `/uuid-generator/` | UUID Generator – Random UUID v4 & GUID O | 2143 | UUID Generator: Create Random  | PASS |
+| `/uuid-generator/` | UUID Generator – Random UUID v4 & GUID O | 2098 | UUID Generator: Create Random  | PASS |
 | `/wire-gauge-calculator/` | Wire Gauge Calculator – Wire Size by Amp | 2285 | Wire Gauge Calculator: Wire Si | PASS |
-| `/word-counter/` | Word Counter – Free Online Word Count To | 2482 | Word Counter: Count Words, Cha | PASS |
-| `/words-to-pages/` | Words to Pages Calculator – How Many Pag | 3194 | Words to Pages Calculator: How | PASS |
+| `/word-counter/` | Word Counter – Free Online Word Count To | 2425 | Word Counter: Count Words, Cha | PASS |
+| `/words-to-pages/` | Words to Pages Calculator – How Many Pag | 3147 | Words to Pages Calculator: How | PASS |
 | `/_not-found/` | Page Not Found – 404 | KKC Tools | 23 | Page Not Found | PASS |
 
 
@@ -2912,6 +2912,7 @@ _not-found/index.html
 <!-- ========================================================= -->
 
 ```
+d957889 seo-fix-4
 052eae6 seo-fix-3
 23c7cd1 seo-fix-2
 85116af seo-fix-1
@@ -2931,7 +2932,6 @@ ed9608a Batch 3 remaining docs completed
 6180bf2 feat(ui): rollout shared ToolShell and TabSlider across all 44 calculators with card clash fixes
 4e513d1 docs(audit): update docs, refine source citations, and polish Batch 3 content copy
 ed14ce6 feat(tool): build Discount & Percent Off Calculator (#46) with canonical 2-column UI
-f32ee21 feat(tool): build Hourly to Salary Calculator (#45) and fix FAQ answer white card styling
 ```
 
 
@@ -2947,18 +2947,18 @@ f32ee21 feat(tool): build Hourly to Salary Calculator (#45) and fix FAQ answer w
 > next build --webpack
 
 ▲ Next.js 16.4.5 (webpack)
-✓ Running next.config.ts took 152ms
+✓ Running next.config.ts took 28ms
 
   Creating an optimized production build ...
-✓ Compiled successfully in 14.4s
+✓ Compiled successfully in 13.3s
   Running TypeScript ...
-  Finished TypeScript in 8.5s ...
+  Finished TypeScript in 8.1s ...
   Collecting page data using 15 workers ...
   Generating static pages using 15 workers (0/146) ...
   Generating static pages using 15 workers (36/146) 
   Generating static pages using 15 workers (72/146) 
   Generating static pages using 15 workers (109/146) 
-✓ Generating static pages using 15 workers (146/146) in 9.0s
+✓ Generating static pages using 15 workers (146/146) in 5.9s
   Finalizing page optimization ...
   Collecting build traces ...
 
@@ -3435,135 +3435,133 @@ Full report written to docs/evidence/seo-guard.txt
 
 [1m[30m[46m RUN [49m[39m[22m [36mv4.1.12 [39m[90mD:/1_programmins/5.kkctools[39m
 
- [32m✓[39m src/lib/wage-engine.test.ts [2m([22m[2m11 tests[22m[2m)[22m[32m 54[2mms[22m[39m
- [32m✓[39m src/lib/card-payoff-engine.test.ts [2m([22m[2m8 tests[22m[2m)[22m[32m 92[2mms[22m[39m
- [32m✓[39m src/lib/pricing-engine.test.ts [2m([22m[2m20 tests[22m[2m)[22m[32m 65[2mms[22m[39m
- [32m✓[39m src/lib/metric-engine.test.ts [2m([22m[2m10 tests[22m[2m)[22m[32m 61[2mms[22m[39m
- [32m✓[39m src/lib/uuid-engine.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 197[2mms[22m[39m
- [32m✓[39m src/lib/secure-random.test.ts [2m([22m[2m6 tests[22m[2m)[22m[33m 489[2mms[22m[39m
-     [33m[2m✓[22m[39m passes chi-square uniformity on 10^6 draws for n = 94 and n = 10 (seeded byte source) [33m 461[2mms[22m[39m
- [32m✓[39m src/lib/keyword-density-engine.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 82[2mms[22m[39m
- [32m✓[39m src/components/tool/construction-estimate/formatter.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 73[2mms[22m[39m
- [32m✓[39m src/lib/strength-engine.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 153[2mms[22m[39m
- [32m✓[39m src/lib/text-engine.test.ts [2m([22m[2m21 tests[22m[2m)[22m[32m 116[2mms[22m[39m
- [32m✓[39m src/lib/password-engine.test.ts [2m([22m[2m7 tests[22m[2m)[22m[33m 517[2mms[22m[39m
- [32m✓[39m src/lib/contribution-margin-engine.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 45[2mms[22m[39m
+ [32m✓[39m src/lib/card-payoff-engine.test.ts [2m([22m[2m8 tests[22m[2m)[22m[32m 29[2mms[22m[39m
+ [32m✓[39m src/lib/metric-engine.test.ts [2m([22m[2m10 tests[22m[2m)[22m[32m 33[2mms[22m[39m
+ [32m✓[39m src/lib/secure-random.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 145[2mms[22m[39m
+ [32m✓[39m src/lib/pricing-engine.test.ts [2m([22m[2m20 tests[22m[2m)[22m[32m 34[2mms[22m[39m
+ [32m✓[39m src/lib/keyword-density-engine.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 45[2mms[22m[39m
+ [32m✓[39m src/lib/uuid-engine.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 139[2mms[22m[39m
+ [32m✓[39m src/lib/strength-engine.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 80[2mms[22m[39m
+ [32m✓[39m src/components/tool/construction-estimate/formatter.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 48[2mms[22m[39m
+ [32m✓[39m src/lib/text-engine.test.ts [2m([22m[2m21 tests[22m[2m)[22m[32m 82[2mms[22m[39m
+ [32m✓[39m src/lib/deck-cost-engine.test.ts [2m([22m[2m15 tests[22m[2m)[22m[32m 45[2mms[22m[39m
+ [32m✓[39m src/lib/password-engine.test.ts [2m([22m[2m7 tests[22m[2m)[22m[33m 342[2mms[22m[39m
+ [32m✓[39m src/lib/wage-engine.test.ts [2m([22m[2m11 tests[22m[2m)[22m[32m 44[2mms[22m[39m
+ [32m✓[39m src/lib/percent-engine.test.ts [2m([22m[2m27 tests[22m[2m)[22m[32m 46[2mms[22m[39m
+ [32m✓[39m src/lib/sentence-stats-engine.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 45[2mms[22m[39m
+ [32m✓[39m src/lib/carpet-engine.test.ts [2m([22m[2m16 tests[22m[2m)[22m[32m 48[2mms[22m[39m
+ [32m✓[39m src/lib/batch7-security.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 26[2mms[22m[39m
  [32m✓[39m src/components/tool/construction-estimate/calculations.test.ts [2m([22m[2m13 tests[22m[2m)[22m[32m 46[2mms[22m[39m
- [32m✓[39m src/lib/sand-engine.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 42[2mms[22m[39m
- [32m✓[39m src/lib/deck-cost-engine.test.ts [2m([22m[2m15 tests[22m[2m)[22m[32m 56[2mms[22m[39m
- [32m✓[39m src/lib/carpet-engine.test.ts [2m([22m[2m16 tests[22m[2m)[22m[32m 52[2mms[22m[39m
- [32m✓[39m src/lib/slab-cost-engine.test.ts [2m([22m[2m26 tests[22m[2m)[22m[32m 42[2mms[22m[39m
- [32m✓[39m src/lib/fill-dirt-engine.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 41[2mms[22m[39m
- [32m✓[39m src/lib/sentence-stats-engine.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 50[2mms[22m[39m
- [32m✓[39m src/lib/percent-engine.test.ts [2m([22m[2m27 tests[22m[2m)[22m[32m 54[2mms[22m[39m
- [32m✓[39m src/lib/tools-catalog.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 43[2mms[22m[39m
- [32m✓[39m src/lib/compound-interest-engine.test.ts [2m([22m[2m16 tests[22m[2m)[22m[32m 27[2mms[22m[39m
- [32m✓[39m src/lib/generator/engine.test.ts [2m([22m[2m11 tests[22m[2m)[22m[33m 799[2mms[22m[39m
-     [33m[2m✓[22m[39m never leaves an unfilled {slot} in a name [33m 651[2mms[22m[39m
+ [32m✓[39m src/lib/sand-engine.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 41[2mms[22m[39m
+ [32m✓[39m src/lib/slab-cost-engine.test.ts [2m([22m[2m26 tests[22m[2m)[22m[32m 39[2mms[22m[39m
+ [32m✓[39m src/lib/contribution-margin-engine.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 45[2mms[22m[39m
+ [32m✓[39m src/lib/generator/engine.test.ts [2m([22m[2m11 tests[22m[2m)[22m[33m 660[2mms[22m[39m
+     [33m[2m✓[22m[39m never leaves an unfilled {slot} in a name [33m 538[2mms[22m[39m
+ [32m✓[39m src/lib/tools-catalog.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 40[2mms[22m[39m
+ [32m✓[39m src/lib/fill-dirt-engine.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 37[2mms[22m[39m
+ [32m✓[39m src/lib/sba-loan-engine.test.ts [2m([22m[2m9 tests[22m[2m)[22m[32m 30[2mms[22m[39m
+ [32m✓[39m src/lib/rental-property-engine.test.ts [2m([22m[2m9 tests[22m[2m)[22m[32m 29[2mms[22m[39m
+ [32m✓[39m src/lib/list-engine.test.ts [2m([22m[2m12 tests[22m[2m)[22m[32m 34[2mms[22m[39m
  [32m✓[39m src/lib/heloc-engine.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 30[2mms[22m[39m
- [32m✓[39m src/lib/list-engine.test.ts [2m([22m[2m12 tests[22m[2m)[22m[32m 31[2mms[22m[39m
- [32m✓[39m src/lib/sba-loan-engine.test.ts [2m([22m[2m9 tests[22m[2m)[22m[32m 31[2mms[22m[39m
- [32m✓[39m src/lib/batch7-security.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 47[2mms[22m[39m
- [32m✓[39m src/lib/rental-property-engine.test.ts [2m([22m[2m9 tests[22m[2m)[22m[32m 32[2mms[22m[39m
- [32m✓[39m src/lib/char-word-engine.test.ts [2m([22m[2m15 tests[22m[2m)[22m[32m 25[2mms[22m[39m
- [32m✓[39m src/lib/number-words-engine.test.ts [2m([22m[2m23 tests[22m[2m)[22m[32m 22[2mms[22m[39m
- [32m✓[39m src/lib/passphrase-engine.test.ts [2m([22m[2m6 tests[22m[2m)[22m[33m 1987[2mms[22m[39m
-     [33m[2m✓[22m[39m passes EFF wordlist hygiene rules (§3.11: 7,776 unique words, ^[a-z-]+$, len 3..13) [33m 673[2mms[22m[39m
-     [33m[2m✓[22m[39m demonstrates uniform word selection via chi-square over 100,000 draws on a 10-bucket list [33m 1295[2mms[22m[39m
- [32m✓[39m src/lib/board-batten-engine.test.ts [2m([22m[2m27 tests[22m[2m)[22m[32m 25[2mms[22m[39m
- [32m✓[39m src/lib/floor-refinish-engine.test.ts [2m([22m[2m19 tests[22m[2m)[22m[32m 21[2mms[22m[39m
- [32m✓[39m src/lib/batch6-review.test.ts [2m([22m[2m105 tests[22m[2m)[22m[33m 1869[2mms[22m[39m
-     [33m[2m✓[22m[39m thread invariants: fraction [33m 470[2mms[22m[39m
-     [33m[2m✓[22m[39m thread invariants: bracket [33m 417[2mms[22m[39m
-     [33m[2m✓[22m[39m thread invariants: emoji [33m 434[2mms[22m[39m
-     [33m[2m✓[22m[39m thread invariants: none [33m 361[2mms[22m[39m
- [32m✓[39m src/lib/rafter-engine.test.ts [2m([22m[2m11 tests[22m[2m)[22m[32m 16[2mms[22m[39m
- [32m✓[39m src/lib/deck-stain-engine.test.ts [2m([22m[2m23 tests[22m[2m)[22m[32m 19[2mms[22m[39m
- [32m✓[39m src/lib/hacker-name-engine.test.ts [2m([22m[2m5 tests[22m[2m)[22m[33m 1479[2mms[22m[39m
-     [33m[2m✓[22m[39m enforces length, underscore, and space rules and emits zero offensive hits across 1,000 generated batches (10,000 names) [33m 1457[2mms[22m[39m
- [32m✓[39m src/content/pages/band-name-ideas.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 19[2mms[22m[39m
- [32m✓[39m src/lib/roof-replacement-engine.test.ts [2m([22m[2m17 tests[22m[2m)[22m[32m 23[2mms[22m[39m
- [32m✓[39m src/lib/invoice-engine.test.ts [2m([22m[2m17 tests[22m[2m)[22m[32m 22[2mms[22m[39m
- [32m✓[39m src/lib/drywall-engine.test.ts [2m([22m[2m26 tests[22m[2m)[22m[32m 25[2mms[22m[39m
- [32m✓[39m src/lib/right-triangle-engine.test.ts [2m([22m[2m10 tests[22m[2m)[22m[32m 17[2mms[22m[39m
- [32m✓[39m src/lib/stats-engine.test.ts [2m([22m[2m16 tests[22m[2m)[22m[32m 20[2mms[22m[39m
- [32m✓[39m src/lib/tvm-engine.test.ts [2m([22m[2m21 tests[22m[2m)[22m[32m 20[2mms[22m[39m
- [32m✓[39m src/lib/volume-engine.test.ts [2m([22m[2m16 tests[22m[2m)[22m[32m 16[2mms[22m[39m
- [32m✓[39m src/lib/wire-gauge-engine.test.ts [2m([22m[2m31 tests[22m[2m)[22m[32m 21[2mms[22m[39m
- [32m✓[39m src/lib/concrete-engine.test.ts [2m([22m[2m25 tests[22m[2m)[22m[32m 18[2mms[22m[39m
- [32m✓[39m src/lib/pipe-volume-engine.test.ts [2m([22m[2m19 tests[22m[2m)[22m[32m 23[2mms[22m[39m
- [32m✓[39m src/lib/boolean-engine.test.ts [2m([22m[2m12 tests[22m[2m)[22m[32m 20[2mms[22m[39m
+ [32m✓[39m src/lib/compound-interest-engine.test.ts [2m([22m[2m16 tests[22m[2m)[22m[32m 26[2mms[22m[39m
+ [32m✓[39m src/lib/board-batten-engine.test.ts [2m([22m[2m27 tests[22m[2m)[22m[32m 23[2mms[22m[39m
+ [32m✓[39m src/lib/drywall-engine.test.ts [2m([22m[2m26 tests[22m[2m)[22m[32m 23[2mms[22m[39m
+ [32m✓[39m src/lib/hacker-name-engine.test.ts [2m([22m[2m5 tests[22m[2m)[22m[33m 1247[2mms[22m[39m
+     [33m[2m✓[22m[39m enforces length, underscore, and space rules and emits zero offensive hits across 1,000 generated batches (10,000 names) [33m 1232[2mms[22m[39m
+ [32m✓[39m src/lib/batch6-review.test.ts [2m([22m[2m105 tests[22m[2m)[22m[33m 1387[2mms[22m[39m
+     [33m[2m✓[22m[39m thread invariants: fraction [33m 350[2mms[22m[39m
+     [33m[2m✓[22m[39m thread invariants: bracket [33m 311[2mms[22m[39m
+     [33m[2m✓[22m[39m thread invariants: emoji [33m 322[2mms[22m[39m
+ [32m✓[39m src/lib/passphrase-engine.test.ts [2m([22m[2m6 tests[22m[2m)[22m[33m 1605[2mms[22m[39m
+     [33m[2m✓[22m[39m passes EFF wordlist hygiene rules (§3.11: 7,776 unique words, ^[a-z-]+$, len 3..13) [33m 514[2mms[22m[39m
+     [33m[2m✓[22m[39m demonstrates uniform word selection via chi-square over 100,000 draws on a 10-bucket list [33m 1074[2mms[22m[39m
+ [32m✓[39m src/lib/char-word-engine.test.ts [2m([22m[2m15 tests[22m[2m)[22m[32m 23[2mms[22m[39m
+ [32m✓[39m src/lib/pipe-volume-engine.test.ts [2m([22m[2m19 tests[22m[2m)[22m[32m 20[2mms[22m[39m
+ [32m✓[39m src/lib/invoice-engine.test.ts [2m([22m[2m17 tests[22m[2m)[22m[32m 18[2mms[22m[39m
+ [32m✓[39m src/lib/number-words-engine.test.ts [2m([22m[2m23 tests[22m[2m)[22m[32m 19[2mms[22m[39m
+ [32m✓[39m src/lib/roof-replacement-engine.test.ts [2m([22m[2m17 tests[22m[2m)[22m[32m 27[2mms[22m[39m
+ [32m✓[39m src/lib/wire-gauge-engine.test.ts [2m([22m[2m31 tests[22m[2m)[22m[32m 19[2mms[22m[39m
  [32m✓[39m src/lib/rebar-engine.test.ts [2m([22m[2m19 tests[22m[2m)[22m[32m 21[2mms[22m[39m
- [32m✓[39m src/lib/paint-engine.test.ts [2m([22m[2m14 tests[22m[2m)[22m[32m 18[2mms[22m[39m
- [32m✓[39m src/lib/tile-engine.test.ts [2m([22m[2m15 tests[22m[2m)[22m[32m 18[2mms[22m[39m
- [32m✓[39m src/lib/cinder-block-engine.test.ts [2m([22m[2m8 tests[22m[2m)[22m[32m 15[2mms[22m[39m
+ [32m✓[39m src/lib/floor-refinish-engine.test.ts [2m([22m[2m19 tests[22m[2m)[22m[32m 21[2mms[22m[39m
+ [32m✓[39m src/lib/stats-engine.test.ts [2m([22m[2m16 tests[22m[2m)[22m[32m 20[2mms[22m[39m
+ [32m✓[39m src/lib/boolean-engine.test.ts [2m([22m[2m12 tests[22m[2m)[22m[32m 18[2mms[22m[39m
+ [32m✓[39m src/lib/tvm-engine.test.ts [2m([22m[2m21 tests[22m[2m)[22m[32m 22[2mms[22m[39m
+ [32m✓[39m src/lib/ratio-engine.test.ts [2m([22m[2m14 tests[22m[2m)[22m[32m 20[2mms[22m[39m
+ [32m✓[39m src/lib/deck-stain-engine.test.ts [2m([22m[2m23 tests[22m[2m)[22m[32m 18[2mms[22m[39m
+ [32m✓[39m src/lib/discount-engine.test.ts [2m([22m[2m17 tests[22m[2m)[22m[32m 18[2mms[22m[39m
+ [32m✓[39m src/content/pages/band-name-ideas.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 20[2mms[22m[39m
+ [32m✓[39m src/lib/cubic-inch-engine.test.ts [2m([22m[2m17 tests[22m[2m)[22m[32m 16[2mms[22m[39m
+ [32m✓[39m src/lib/concrete-engine.test.ts [2m([22m[2m25 tests[22m[2m)[22m[32m 17[2mms[22m[39m
+ [32m✓[39m src/lib/tile-engine.test.ts [2m([22m[2m15 tests[22m[2m)[22m[32m 16[2mms[22m[39m
+ [32m✓[39m src/lib/binomial-engine.test.ts [2m([22m[2m10 tests[22m[2m)[22m[32m 14[2mms[22m[39m
+ [32m✓[39m src/lib/paint-engine.test.ts [2m([22m[2m14 tests[22m[2m)[22m[32m 16[2mms[22m[39m
+ [32m✓[39m src/lib/investment-return-engine.test.ts [2m([22m[2m9 tests[22m[2m)[22m[32m 14[2mms[22m[39m
  [32m✓[39m src/lib/shingle-engine.test.ts [2m([22m[2m20 tests[22m[2m)[22m[32m 17[2mms[22m[39m
+ [32m✓[39m src/lib/equipment-loan-engine.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 14[2mms[22m[39m
+ [32m✓[39m src/lib/right-triangle-engine.test.ts [2m([22m[2m10 tests[22m[2m)[22m[32m 15[2mms[22m[39m
+ [32m✓[39m src/lib/fraction-percent-engine.test.ts [2m([22m[2m14 tests[22m[2m)[22m[32m 18[2mms[22m[39m
+ [32m✓[39m src/lib/unit-price-engine.test.ts [2m([22m[2m11 tests[22m[2m)[22m[32m 17[2mms[22m[39m
+ [32m✓[39m src/lib/bathroom-remodel-engine.test.ts [2m([22m[2m12 tests[22m[2m)[22m[32m 15[2mms[22m[39m
+ [32m✓[39m src/lib/ab-test-engine.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 14[2mms[22m[39m
+ [32m✓[39m src/lib/margin-engine.test.ts [2m([22m[2m9 tests[22m[2m)[22m[32m 18[2mms[22m[39m
  [32m✓[39m src/lib/fence-cost-engine.test.ts [2m([22m[2m15 tests[22m[2m)[22m[32m 16[2mms[22m[39m
- [32m✓[39m src/lib/tank-engine.test.ts [2m([22m[2m12 tests[22m[2m)[22m[32m 13[2mms[22m[39m
- [32m✓[39m src/lib/bathroom-remodel-engine.test.ts [2m([22m[2m12 tests[22m[2m)[22m[32m 16[2mms[22m[39m
- [32m✓[39m src/lib/ratio-engine.test.ts [2m([22m[2m14 tests[22m[2m)[22m[32m 19[2mms[22m[39m
- [32m✓[39m src/lib/unit-price-engine.test.ts [2m([22m[2m11 tests[22m[2m)[22m[32m 16[2mms[22m[39m
- [32m✓[39m src/lib/loan-engine.test.ts [2m([22m[2m9 tests[22m[2m)[22m[32m 14[2mms[22m[39m
- [32m✓[39m src/lib/roi-engine.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 12[2mms[22m[39m
+ [32m✓[39m src/lib/volume-engine.test.ts [2m([22m[2m16 tests[22m[2m)[22m[32m 16[2mms[22m[39m
+ [32m✓[39m src/lib/rafter-engine.test.ts [2m([22m[2m11 tests[22m[2m)[22m[32m 16[2mms[22m[39m
+ [32m✓[39m src/lib/metal-roof-engine.test.ts [2m([22m[2m13 tests[22m[2m)[22m[32m 14[2mms[22m[39m
+ [32m✓[39m src/lib/lawn-mowing-engine.test.ts [2m([22m[2m22 tests[22m[2m)[22m[32m 18[2mms[22m[39m
+ [32m✓[39m src/lib/str-engine.test.ts [2m([22m[2m9 tests[22m[2m)[22m[32m 16[2mms[22m[39m
+ [32m✓[39m src/lib/cap-rate-engine.test.ts [2m([22m[2m9 tests[22m[2m)[22m[32m 14[2mms[22m[39m
+ [32m✓[39m src/lib/square-footage-engine.test.ts [2m([22m[2m11 tests[22m[2m)[22m[32m 12[2mms[22m[39m
+ [32m✓[39m src/lib/reading-time-engine.test.ts [2m([22m[2m14 tests[22m[2m)[22m[32m 14[2mms[22m[39m
+ [32m✓[39m src/lib/cinder-block-engine.test.ts [2m([22m[2m8 tests[22m[2m)[22m[32m 13[2mms[22m[39m
  [32m✓[39m src/lib/simple-interest-engine.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 15[2mms[22m[39m
- [32m✓[39m src/lib/discount-engine.test.ts [2m([22m[2m17 tests[22m[2m)[22m[32m 19[2mms[22m[39m
- [32m✓[39m src/lib/str-engine.test.ts [2m([22m[2m9 tests[22m[2m)[22m[32m 15[2mms[22m[39m
- [32m✓[39m src/lib/square-footage-engine.test.ts [2m([22m[2m11 tests[22m[2m)[22m[32m 15[2mms[22m[39m
- [32m✓[39m src/lib/cubic-inch-engine.test.ts [2m([22m[2m17 tests[22m[2m)[22m[32m 19[2mms[22m[39m
- [32m✓[39m src/lib/brick-engine.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 14[2mms[22m[39m
- [32m✓[39m src/lib/investment-return-engine.test.ts [2m([22m[2m9 tests[22m[2m)[22m[32m 17[2mms[22m[39m
- [32m✓[39m src/lib/lawn-mowing-engine.test.ts [2m([22m[2m22 tests[22m[2m)[22m[32m 15[2mms[22m[39m
- [32m✓[39m src/lib/se-tax-engine.test.ts [2m([22m[2m12 tests[22m[2m)[22m[32m 14[2mms[22m[39m
- [32m✓[39m src/lib/epoxy-engine.test.ts [2m([22m[2m14 tests[22m[2m)[22m[32m 14[2mms[22m[39m
- [32m✓[39m src/lib/ab-test-engine.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 16[2mms[22m[39m
- [32m✓[39m src/lib/margin-engine.test.ts [2m([22m[2m9 tests[22m[2m)[22m[32m 16[2mms[22m[39m
- [32m✓[39m src/lib/machining-engine.test.ts [2m([22m[2m14 tests[22m[2m)[22m[32m 14[2mms[22m[39m
- [32m✓[39m src/lib/binomial-engine.test.ts [2m([22m[2m10 tests[22m[2m)[22m[32m 17[2mms[22m[39m
- [32m✓[39m src/lib/reading-time-engine.test.ts [2m([22m[2m14 tests[22m[2m)[22m[32m 15[2mms[22m[39m
- [32m✓[39m src/lib/brick-metric-engine.test.ts [2m([22m[2m10 tests[22m[2m)[22m[32m 14[2mms[22m[39m
- [32m✓[39m src/lib/drawdown-engine.test.ts [2m([22m[2m9 tests[22m[2m)[22m[32m 14[2mms[22m[39m
- [32m✓[39m src/lib/fraction-percent-engine.test.ts [2m([22m[2m14 tests[22m[2m)[22m[32m 16[2mms[22m[39m
- [32m✓[39m src/lib/equipment-loan-engine.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 17[2mms[22m[39m
- [32m✓[39m src/lib/date-diff-engine.test.ts [2m([22m[2m8 tests[22m[2m)[22m[32m 13[2mms[22m[39m
- [32m✓[39m src/lib/metal-roof-engine.test.ts [2m([22m[2m13 tests[22m[2m)[22m[32m 16[2mms[22m[39m
+ [32m✓[39m src/lib/processing-fee-engine.test.ts [2m([22m[2m10 tests[22m[2m)[22m[32m 13[2mms[22m[39m
+ [32m✓[39m src/lib/epoxy-engine.test.ts [2m([22m[2m14 tests[22m[2m)[22m[32m 16[2mms[22m[39m
+ [32m✓[39m src/lib/brick-engine.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 13[2mms[22m[39m
+ [32m✓[39m src/lib/cubic-square-engine.test.ts [2m([22m[2m11 tests[22m[2m)[22m[32m 12[2mms[22m[39m
+ [32m✓[39m src/lib/labor-cost-engine.test.ts [2m([22m[2m12 tests[22m[2m)[22m[32m 16[2mms[22m[39m
+ [32m✓[39m src/lib/commercial-mortgage-engine.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 15[2mms[22m[39m
+ [32m✓[39m src/lib/brick-metric-engine.test.ts [2m([22m[2m10 tests[22m[2m)[22m[32m 13[2mms[22m[39m
  [32m✓[39m src/lib/real-estate-engine.test.ts [2m([22m[2m16 tests[22m[2m)[22m[32m 14[2mms[22m[39m
- [32m✓[39m src/lib/slope-engine.test.ts [2m([22m[2m9 tests[22m[2m)[22m[32m 13[2mms[22m[39m
  [32m✓[39m src/lib/t-test-engine.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 14[2mms[22m[39m
- [32m✓[39m src/lib/processing-fee-engine.test.ts [2m([22m[2m10 tests[22m[2m)[22m[32m 15[2mms[22m[39m
- [32m✓[39m src/lib/labor-cost-engine.test.ts [2m([22m[2m12 tests[22m[2m)[22m[32m 14[2mms[22m[39m
- [32m✓[39m src/lib/stone-engine.test.ts [2m([22m[2m10 tests[22m[2m)[22m[32m 13[2mms[22m[39m
- [32m✓[39m src/lib/commercial-mortgage-engine.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 14[2mms[22m[39m
- [32m✓[39m src/lib/final-grade-engine.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 13[2mms[22m[39m
+ [32m✓[39m src/lib/drawdown-engine.test.ts [2m([22m[2m9 tests[22m[2m)[22m[32m 15[2mms[22m[39m
+ [32m✓[39m src/lib/machining-engine.test.ts [2m([22m[2m14 tests[22m[2m)[22m[32m 13[2mms[22m[39m
+ [32m✓[39m src/lib/se-tax-engine.test.ts [2m([22m[2m12 tests[22m[2m)[22m[32m 15[2mms[22m[39m
+ [32m✓[39m src/lib/commercial-lease-engine.test.ts [2m([22m[2m10 tests[22m[2m)[22m[32m 13[2mms[22m[39m
+ [32m✓[39m src/lib/loan-engine.test.ts [2m([22m[2m9 tests[22m[2m)[22m[32m 15[2mms[22m[39m
+ [32m✓[39m src/lib/date-diff-engine.test.ts [2m([22m[2m8 tests[22m[2m)[22m[32m 13[2mms[22m[39m
+ [32m✓[39m src/lib/slope-engine.test.ts [2m([22m[2m9 tests[22m[2m)[22m[32m 12[2mms[22m[39m
+ [32m✓[39m src/lib/pulley-engine.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 14[2mms[22m[39m
+ [32m✓[39m src/lib/final-grade-engine.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 14[2mms[22m[39m
+ [32m✓[39m src/lib/tank-engine.test.ts [2m([22m[2m12 tests[22m[2m)[22m[32m 13[2mms[22m[39m
+ [32m✓[39m src/lib/area-depth-engine.test.ts [2m([22m[2m12 tests[22m[2m)[22m[32m 11[2mms[22m[39m
+ [32m✓[39m src/lib/stone-engine.test.ts [2m([22m[2m10 tests[22m[2m)[22m[32m 12[2mms[22m[39m
+ [32m✓[39m src/lib/stud-engine.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 11[2mms[22m[39m
+ [32m✓[39m src/lib/thread-engine.test.ts [2m([22m[2m8 tests[22m[2m)[22m[32m 11[2mms[22m[39m
+ [32m✓[39m src/lib/net-worth-engine.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 13[2mms[22m[39m
+ [32m✓[39m src/lib/business-valuation-engine.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 11[2mms[22m[39m
  [32m✓[39m src/lib/laminate-engine.test.ts [2m([22m[2m10 tests[22m[2m)[22m[32m 12[2mms[22m[39m
- [32m✓[39m src/lib/cubic-square-engine.test.ts [2m([22m[2m11 tests[22m[2m)[22m[32m 14[2mms[22m[39m
- [32m✓[39m src/lib/commercial-lease-engine.test.ts [2m([22m[2m10 tests[22m[2m)[22m[32m 14[2mms[22m[39m
- [32m✓[39m src/lib/area-depth-engine.test.ts [2m([22m[2m12 tests[22m[2m)[22m[32m 13[2mms[22m[39m
+ [32m✓[39m src/lib/roi-engine.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 12[2mms[22m[39m
+ [32m✓[39m src/lib/tons-yards-engine.test.ts [2m([22m[2m9 tests[22m[2m)[22m[32m 11[2mms[22m[39m
+ [32m✓[39m src/lib/reverse-tax-engine.test.ts [2m([22m[2m9 tests[22m[2m)[22m[32m 13[2mms[22m[39m
+ [32m✓[39m src/lib/volume-units-engine.test.ts [2m([22m[2m8 tests[22m[2m)[22m[32m 9[2mms[22m[39m
  [32m✓[39m src/lib/page-estimate-engine.test.ts [2m([22m[2m12 tests[22m[2m)[22m[32m 11[2mms[22m[39m
- [32m✓[39m src/lib/thread-engine.test.ts [2m([22m[2m8 tests[22m[2m)[22m[32m 12[2mms[22m[39m
- [32m✓[39m src/lib/budget-engine.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 10[2mms[22m[39m
- [32m✓[39m src/lib/net-worth-engine.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 12[2mms[22m[39m
- [32m✓[39m src/lib/cap-rate-engine.test.ts [2m([22m[2m9 tests[22m[2m)[22m[32m 15[2mms[22m[39m
- [32m✓[39m src/lib/pulley-engine.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 13[2mms[22m[39m
- [32m✓[39m src/lib/steps-engine.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 11[2mms[22m[39m
- [32m✓[39m src/lib/stud-engine.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 13[2mms[22m[39m
- [32m✓[39m src/lib/tons-yards-engine.test.ts [2m([22m[2m9 tests[22m[2m)[22m[32m 12[2mms[22m[39m
- [32m✓[39m src/lib/business-valuation-engine.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 12[2mms[22m[39m
- [32m✓[39m src/lib/freelance-rate-engine.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 11[2mms[22m[39m
- [32m✓[39m src/lib/volume-units-engine.test.ts [2m([22m[2m8 tests[22m[2m)[22m[32m 11[2mms[22m[39m
- [32m✓[39m src/lib/reverse-tax-engine.test.ts [2m([22m[2m9 tests[22m[2m)[22m[32m 12[2mms[22m[39m
- [32m✓[39m src/lib/fence-stain-engine.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 8[2mms[22m[39m
- [32m✓[39m src/lib/growth-engine.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 8[2mms[22m[39m
- [32m✓[39m src/lib/print-cost-engine.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 9[2mms[22m[39m
- [32m✓[39m src/lib/linear-foot-engine.test.ts [2m([22m[2m8 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m src/lib/steps-engine.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 10[2mms[22m[39m
+ [32m✓[39m src/lib/freelance-rate-engine.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 12[2mms[22m[39m
+ [32m✓[39m src/lib/budget-engine.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m src/lib/print-cost-engine.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m src/lib/growth-engine.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 9[2mms[22m[39m
+ [32m✓[39m src/lib/fence-stain-engine.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m src/lib/linear-foot-engine.test.ts [2m([22m[2m8 tests[22m[2m)[22m[32m 5[2mms[22m[39m
+ [32m✓[39m src/lib/batch7-review.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 4[2mms[22m[39m
  [32m✓[39m src/lib/paver-sand-engine.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 4[2mms[22m[39m
  [32m✓[39m src/lib/compost-engine.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 4[2mms[22m[39m
- [32m✓[39m src/lib/batch7-review.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 6[2mms[22m[39m
  [32m✓[39m src/lib/paver-base-engine.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 4[2mms[22m[39m
 
 [2m Test Files [22m [1m[32m115 passed[39m[22m[90m (115)[39m
 [2m      Tests [22m [1m[32m1387 passed[39m[22m[90m (1387)[39m
-[2m   Start at [22m 23:12:10
-[2m   Duration [22m 8.05s[2m (transform 19.21s, setup 0ms, import 27.22s, tests 9.96s, environment 62ms)[22m
+[2m   Start at [22m 23:29:13
+[2m   Duration [22m 5.54s[2m (transform 11.08s, setup 0ms, import 17.28s, tests 7.73s, environment 60ms)[22m
 
 
 ```

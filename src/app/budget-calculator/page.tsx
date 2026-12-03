@@ -101,13 +101,6 @@ export default function BudgetPage() {
             Organize personal finances using the 50/30/20 rule or custom percentage splits. Itemize take-home
             pay and living expenses with instant spreadsheet export and printable worksheets.
           </p>
-
-          <div className={styles.bluf}>
-            List your take-home pay, tag every expense as a need, a want
-            or savings, and see what&apos;s left over. Under the 50/30/20 guideline, a $5,000 monthly take-home
-            income designates $2,500 for needs, $1,500 for wants, and $1,000 for savings. Print a clean
-            budgeting worksheet or download it directly as an Excel/Sheets spreadsheet.
-          </div>
         </div>
 
         <div className={styles.calculatorWrapper}>

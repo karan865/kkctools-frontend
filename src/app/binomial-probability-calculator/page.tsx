@@ -97,10 +97,6 @@ export default function BinomialProbabilityPage() {
           <p className={styles.subtitle}>
             Calculate binomial probability mass function P(X = k), cumulative P(X ≤ k) and tail P(X ≥ k), with distribution moments, normal approximation and trials needed.
           </p>
-
-          <div className={styles.bluf}>
-            This binomial probability distribution calculator uses P(X = k) = C(n, k) × pᵏ × (1 − p)ⁿ⁻ᵏ. For 10 fair coin flips, the chance of exactly 3 heads is 0.1172, and of 3 or fewer is 0.1719.
-          </div>
         </div>
 
         <div className={styles.calculatorWrapper}>

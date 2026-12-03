@@ -101,12 +101,6 @@ export default function TTestCalculatorPage() {
             Compute Student-t and Welch&apos;s t-statistics, degrees of freedom, exact p-values, confidence intervals of
             differences, and standardized effect sizes from summary statistics or raw observations.
           </p>
-
-          <div className={styles.bluf}>
-            A t-test checks whether two means differ by more than chance.
-            Group means of 75 and 70 (SD 10 and 12, 30 each) give Welch&apos;s t = 1.753 with about 56 degrees of freedom:
-            a two-sided p-value of 0.085, so the difference is not significant at the 5% level.
-          </div>
         </div>
 
         <ToolShell

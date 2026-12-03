@@ -64,10 +64,6 @@ export default function SfmCalculatorPage() {
           <p className={styles.subtitle}>
             Convert Surface Feet per Minute (SFM) to spindle RPM for milling and lathe turning, calculate line speed for conveyor rollers, or generate a full speeds matrix.
           </p>
-
-          <div className={styles.bluf}>
-            <strong>Bottom Line Up Front (BLUF):</strong> RPM = (12 × SFM) ÷ (π × diameter in inches), about 3.82 × SFM ÷ D. A 0.5-inch tool at 300 SFM runs at 2,292 RPM; a 1-inch tool at 1,000 RPM moves at 261.8 surface feet per minute.
-          </div>
         </div>
 
         <div className={styles.calculatorWrapper}>

@@ -85,13 +85,6 @@ export default function WordsToPagesPage() {
             Convert word counts into exact printed pages for single, 1.5, and double spacing. Customize font
             size, paper dimensions, and margins, or paste your manuscript to count pages in real time.
           </p>
-
-          <div className={styles.bluf}>
-            1,000 words is about <strong>2 pages single-spaced</strong> or{' '}
-            <strong>4 pages double-spaced</strong>, using standard 12 pt type, 1-inch margins, and US Letter paper.
-            With 1.5 line spacing, 1,000 words takes approximately 3 pages. Customize your typography, paper
-            size, or margins below, or paste your essay directly into the calculator.
-          </div>
         </div>
 
         <div className={styles.calculatorWrapper}>

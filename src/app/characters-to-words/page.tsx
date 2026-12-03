@@ -81,13 +81,6 @@ export default function CharactersToWordsPage() {
             Convert character counts into estimated word totals with or without spaces. Measure your own writing
             pace, check strict application limits, and plan exact manuscript lengths.
           </p>
-
-          <div className={styles.bluf}>
-            1,000 characters is about <strong>175 words with spaces</strong>{' '}
-            (between 149 and 213 words), or about <strong>213 words if spaces aren’t counted</strong>. That assumes an
-            average English word length of 4.7 letters. Change the average, or paste your writing to measure your exact
-            pace, and every calculation below updates live.
-          </div>
         </header>
 
         <div className={styles.calculatorWrapper}>
