@@ -55,6 +55,11 @@ D:\1_programmins\5.kkctools\src\app\lawn-mowing-cost-calculator\page.tsx
 D:\1_programmins\5.kkctools\src\app\layout.tsx
   120:13  warning  Prefer `GoogleTagManager` component from `@next/third-parties/google` when using the inline script for Google Tag Manager. See: https://nextjs.org/docs/messages/next-script-for-ga  @next/next/next-script-for-ga
 
+D:\1_programmins\5.kkctools\src\app\markup-calculator\page.tsx
+  41:7  warning  'exBaseMargin' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  42:7  warning  'exBaseProfit' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  43:7  warning  'exBaseMult' is assigned a value but never used    @typescript-eslint/no-unused-vars
+
 D:\1_programmins\5.kkctools\src\app\metal-roof-cost-calculator\page.tsx
   40:7  warning  'noTear' is assigned a value but never used  @typescript-eslint/no-unused-vars
 
@@ -245,5 +250,5 @@ D:\1_programmins\5.kkctools\src\lib\tvm-engine.test.ts
 D:\1_programmins\5.kkctools\src\lib\volume-units-engine.test.ts
   5:3  warning  'calculateCylinderVolume' is defined but never used  @typescript-eslint/no-unused-vars
 
-✖ 120 problems (0 errors, 120 warnings)
+✖ 123 problems (0 errors, 123 warnings)
 

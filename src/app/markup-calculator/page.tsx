@@ -133,17 +133,6 @@ export default function MarkupCalculatorPage() {
           </div>
         </header>
 
-        {/* BLUF Box */}
-        <div className={styles.blufBox}>
-          <strong>Bottom Line Up Front (BLUF):</strong> Selling price = cost × (1 + markup %).
-          For example, a <strong>{formatCurrency(exBaseCost)}</strong> item marked up by{' '}
-          <strong>{formatPercent(exBaseMarkup)}</strong> sells for{' '}
-          <strong>{formatCurrency(exBasePrice)}</strong>, generating{' '}
-          <strong>{formatCurrency(exBaseProfit)}</strong> in gross profit per unit at an exact{' '}
-          <strong>{formatPercent(exBaseMargin)}</strong> gross margin and a{' '}
-          <strong>{exBaseMult.toFixed(2)}×</strong> pricing multiplier.
-        </div>
-
         {/* Ad Placement Top */}
         <AdSlot slotId="before-calculator" />
 

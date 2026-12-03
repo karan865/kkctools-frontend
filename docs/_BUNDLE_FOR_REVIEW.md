@@ -1,5 +1,5 @@
 # COMPLETE PROJECT REVIEW BUNDLE
-Generated on: 2026-12-03T09:03:53.333Z
+Generated on: 2026-12-03T09:20:50.369Z
 
 
 
@@ -2597,7 +2597,7 @@ No code changed.
 
 # SEO Audit Report
 
-Run Date: 2026-12-03T09:03:50.149Z
+Run Date: 2026-12-03T09:20:47.151Z
 Status: PASSED ✅
 
 | Route | Title | Words | H1 | Status |
@@ -2609,7 +2609,7 @@ Status: PASSED ✅
 | `/about/` | About KKC Tools – How Our Calculators Wo | 548 | About KKC Tools | PASS |
 | `/age-difference-calculator/` | Age Difference Calculator – Years, Month | 1997 | Age Difference Calculator: How | PASS |
 | `/airbnb-calculator/` | Airbnb Calculator – Short-Term Rental Pr | 2883 | Airbnb Profit Calculator: Shor | PASS |
-| `/asphalt-calculator/` | Asphalt Calculator: Tons, Cubic Yards &  | 2127 | Asphalt Calculator: How Many T | PASS |
+| `/asphalt-calculator/` | Asphalt Calculator: Tons, Cubic Yards &  | 2116 | Asphalt Calculator: How Many T | PASS |
 | `/band-name-generator/boy-band/` | Boy Band Name Generator – Catchy Group N | 1082 | Boy Band Name Generator | PASS |
 | `/band-name-generator/heavy-metal/` | Heavy Metal Band Name Generator – Classi | 1148 | Heavy Metal Band Name Generato | PASS |
 | `/band-name-generator/` | Band Name Generator – Free Band Name Ide | 2132 | Band Name Generator | PASS |
@@ -2621,7 +2621,7 @@ Status: PASSED ✅
 | `/binomial-probability-calculator/` | Binomial Probability Calculator – P(X =  | 2218 | Binomial Probability Calculato | PASS |
 | `/board-and-batten-calculator/` | Board and Batten Calculator – Spacing &  | 2410 | Board and Batten Calculator: B | PASS |
 | `/boolean-algebra-calculator/` | Boolean Algebra Calculator – Truth Table | 1718 | Boolean Algebra Calculator: Tr | PASS |
-| `/brick-calculator/` | Brick Calculator (Brick Wall & Mortar) | | 2749 | Brick Calculator: Bricks, Mort | PASS |
+| `/brick-calculator/` | Brick Calculator (Brick Wall & Mortar) | | 2750 | Brick Calculator: Bricks, Mort | PASS |
 | `/budget-calculator/` | Budget Calculator – Monthly Budget Plann | 1844 | Monthly Budget Calculator: Pla | PASS |
 | `/business-valuation-calculator/` | Business Valuation Calculator – SDE & EB | 2649 | Business Valuation Calculator: | PASS |
 | `/cagr-calculator/` | CAGR Calculator – Compound Annual Growth | 2352 | CAGR Calculator: Compound Annu | PASS |
@@ -2643,7 +2643,7 @@ Status: PASSED ✅
 | `/credit-card-payoff-calculator/` | Credit Card APR Calculator – Payoff Time | 2995 | Credit Card APR Calculator: Pa | PASS |
 | `/cubic-feet-to-square-feet/` | Cubic Feet to Square Feet Converter (wit | 1524 | Cubic Feet to Square Feet Conv | PASS |
 | `/cubic-inch-calculator/` | Cubic Inch Calculator – Volume & Engine  | 1720 | Cubic Inch Calculator (Volume  | PASS |
-| `/cubic-yard-calculator/` | Cubic Yard Calculator – Soil, Gravel, Mu | 2364 | Cubic Yard Calculator: How Man | PASS |
+| `/cubic-yard-calculator/` | Cubic Yard Calculator – Soil, Gravel, Mu | 2353 | Cubic Yard Calculator: How Man | PASS |
 | `/deck-cost-calculator/` | Deck Cost Calculator & Estimator – Wood  | 3318 | Deck Cost Calculator & Estimat | PASS |
 | `/deck-stain-calculator/` | Deck Stain Calculator – Gallons, Coverag | 2601 | Deck Stain Calculator | PASS |
 | `/disclaimer/` | Disclaimer – Estimates, Safety & Accurac | 549 | Disclaimer | PASS |
@@ -2655,7 +2655,7 @@ Status: PASSED ✅
 | `/equipment-loan-calculator/` | Equipment Loan Calculator – Business Loa | 2396 | Equipment Loan Calculator: Pay | PASS |
 | `/fence-cost-calculator/` | Fence Cost Calculator – Chain Link, Viny | 2296 | Fence Cost Calculator: Chain L | PASS |
 | `/fence-stain-calculator/` | Fence Stain Calculator (Gallons & Picket | 2254 | Fence Stain Calculator: Gallon | PASS |
-| `/fill-dirt-calculator/` | Fill Dirt Calculator: Cubic Yards & Tons | 1539 | Fill Dirt Calculator | PASS |
+| `/fill-dirt-calculator/` | Fill Dirt Calculator: Cubic Yards & Tons | 1540 | Fill Dirt Calculator | PASS |
 | `/final-grade-calculator/` | Final Grade Calculator – What Do I Need  | 1842 | Final Grade Calculator: What S | PASS |
 | `/floor-refinishing-cost-calculator/` | Hardwood Floor Refinishing Cost Calculat | 2547 | Hardwood Floor Refinishing & R | PASS |
 | `/fraction-to-percent-calculator/` | Fraction to Percent Calculator – X out o | 1817 | Fraction to Percent Calculator | PASS |
@@ -2667,7 +2667,7 @@ Status: PASSED ✅
 | `/guides/` | Guides – Band Naming & Name Checks | KKC | 249 | Guides: Band Naming and Checki | PASS |
 | `/hacker-name-generator/` | Hacker Name Generator – Cool Hacker User | 1252 | Hacker Name Generator: Cool Ha | PASS |
 | `/heloc-calculator/` | HELOC Loan Calculator – Payment, Limit & | 2488 | HELOC Calculator: Borrowing Li | PASS |
-| `/hourly-to-salary-calculator/` | Hourly to Salary Calculator – Yearly Wag | 2318 | Hourly to Salary Calculator (Y | PASS |
+| `/hourly-to-salary-calculator/` | Hourly to Salary Calculator – Yearly Wag | 2240 | Hourly to Salary Calculator (Y | PASS |
 | `/how-long-will-my-money-last/` | How Long Will My Money Last? Retirement  | 2673 | How Long Will My Money Last Ca | PASS |
 | `/` | KKC Tools – Free Construction, Business  | 967 | Free Construction Calculators  | PASS |
 | `/investment-return-calculator/` | Investment Calculator – S&P 500, T-Bills | 2579 | Investment Return Calculator:  | PASS |
@@ -2675,15 +2675,15 @@ Status: PASSED ✅
 | `/iqr-calculator/` | IQR Calculator – Quartiles, Outliers & B | 2356 | IQR Calculator: Interquartile  | PASS |
 | `/keyword-density-checker/` | Keyword Density Checker – Count Words in | 1794 | Keyword Density Checker: How O | PASS |
 | `/labor-cost-calculator/` | Labor Cost Calculator – Burdened Hourly  | 3060 | Labor Cost Calculator: True Ho | PASS |
-| `/laminate-flooring-calculator/` | Laminate Flooring Calculator (Boxes & Co | 2645 | Laminate Flooring Calculator:  | PASS |
+| `/laminate-flooring-calculator/` | Laminate Flooring Calculator (Boxes & Co | 2646 | Laminate Flooring Calculator:  | PASS |
 | `/lawn-mowing-cost-calculator/` | Lawn Mowing Cost Calculator – Price per  | 2429 | Lawn Mowing Cost Calculator | PASS |
-| `/linear-foot-calculator/` | Linear Foot Calculator (Sq Ft to Linear  | 1644 | Linear Foot Calculator (Linear | PASS |
-| `/markup-calculator/` | Markup Calculator – Selling Price, Marku | 2209 | Markup Calculator: Selling Pri | PASS |
+| `/linear-foot-calculator/` | Linear Foot Calculator (Sq Ft to Linear  | 1645 | Linear Foot Calculator (Linear | PASS |
+| `/markup-calculator/` | Markup Calculator – Selling Price, Marku | 2166 | Markup Calculator: Selling Pri | PASS |
 | `/metal-roof-cost-calculator/` | Metal Roof Cost Calculator – Standing Se | 1850 | Metal Roof Cost Calculator | PASS |
 | `/metric-conversion-calculator/` | Metric Conversion Calculator – Length, W | 1636 | Metric Conversion Calculator:  | PASS |
 | `/net-worth-calculator/` | Net Worth Calculator – Calculate Your Ne | 2380 | Net Worth Calculator: Calculat | PASS |
 | `/numbers-to-words/` | Numbers to Words Converter – Amount in W | 2079 | Numbers to Words: Write Any Nu | PASS |
-| `/paint-cost-calculator/` | Paint Cost Calculator (Coverage & Price) | 2221 | Paint Cost Calculator: Gallons | PASS |
+| `/paint-cost-calculator/` | Paint Cost Calculator (Coverage & Price) | 2222 | Paint Cost Calculator: Gallons | PASS |
 | `/passphrase-generator/` | Passphrase Generator – Random Memorable  | 1681 | Passphrase Generator: Strong P | PASS |
 | `/password-generator/` | Password Generator – Strong Random Passw | 1822 | Password Generator: Create a S | PASS |
 | `/password-strength-checker/` | Password Strength Checker – Test Your Pa | 1575 | Password Strength Checker: How | PASS |
@@ -2697,7 +2697,7 @@ Status: PASSED ✅
 | `/profit-margin-calculator/` | Profit Margin Calculator – Gross, Net &  | 1791 | Profit Margin Calculator: Gros | PASS |
 | `/pulley-calculator/` | Pulley Calculator – Ratio, Speed and Bel | 1907 | Pulley Ratio Calculator: Drive | PASS |
 | `/pythagorean-theorem-calculator/` | Pythagorean Theorem Calculator – Right T | 2072 | Pythagorean Theorem Calculator | PASS |
-| `/rafter-calculator/` | Rafter Calculator: Length, Pitch & Cut A | 2320 | Rafter Calculator – Find Rafte | PASS |
+| `/rafter-calculator/` | Rafter Calculator: Length, Pitch & Cut A | 2321 | Rafter Calculator – Find Rafte | PASS |
 | `/ratio-calculator/` | Ratio Calculator – Simplify and Solve Pr | 2161 | Ratio Calculator: Simplify Rat | PASS |
 | `/reading-time-calculator/` | Reading Time Calculator – Words to Minut | 2363 | Reading Time Calculator: How L | PASS |
 | `/rebar-calculator/` | Rebar Calculator – Reinforcement Steel B | 1997 | Reinforcement Steel Calculator | PASS |
@@ -2705,7 +2705,7 @@ Status: PASSED ✅
 | `/reverse-sales-tax-calculator/` | Reverse Sales Tax Calculator – Price Bef | 2075 | Reverse Sales Tax Calculator:  | PASS |
 | `/roi-calculator/` | ROI Calculator – Return on Investment &  | 1869 | ROI Calculator: Return on Inve | PASS |
 | `/roof-replacement-cost-calculator/` | Roof Replacement Cost Calculator – Per S | 3202 | Roof Replacement Cost Calculat | PASS |
-| `/sand-calculator/` | Sand Calculator: Cubic Yards, Tons & Bag | 1571 | Sand Calculator | PASS |
+| `/sand-calculator/` | Sand Calculator: Cubic Yards, Tons & Bag | 1572 | Sand Calculator | PASS |
 | `/sba-loan-calculator/` | SBA Loan Calculator – 7(a) and 504 Loan  | 2654 | SBA Loan Calculator: 7(a) and  | PASS |
 | `/self-employment-tax-calculator/` | 1099 Tax Calculator – Self-Employment Ta | 2341 | 1099 Tax Calculator: Self-Empl | PASS |
 | `/sentence-counter/` | Sentence Counter – Count Sentences and P | 1940 | Sentence Counter: Count Senten | PASS |
@@ -2719,14 +2719,14 @@ Status: PASSED ✅
 | `/standard-deviation-calculator/` | Standard Deviation Calculator – Variance | 2061 | Standard Deviation Calculator: | PASS |
 | `/steps-per-mm-calculator/` | Steps per mm Calculator – Stepper & E-st | 1906 | Steps per mm Calculator: Stepp | PASS |
 | `/stone-calculator/` | Gravel & Stone Calculator – Yards, Tons  | 3072 | Gravel Calculator: Stone, Rock | PASS |
-| `/stud-calculator/` | Stud Calculator: Wall Framing & Lumber C | 2211 | Stud Calculator: Wall Framing  | PASS |
+| `/stud-calculator/` | Stud Calculator: Wall Framing & Lumber C | 2212 | Stud Calculator: Wall Framing  | PASS |
 | `/t-test-calculator/` | T-Test Calculator – One, Two-Sample & Pa | 2228 | T-Test Calculator: One-Sample, | PASS |
 | `/tank-volume-calculator/` | Tank Volume Calculator – Gallons in Any  | 2050 | Tank Volume Calculator: Gallon | PASS |
 | `/terms/` | Terms of Service – Simple & Fair Usage | | 559 | Terms of Service | PASS |
 | `/thread-pitch-diameter-calculator/` | Thread Pitch Diameter Calculator – UN &  | 2022 | Thread Pitch Diameter Calculat | PASS |
-| `/tile-calculator/` | Tile Calculator (Tile Sq Ft & Boxes) | K | 2968 | Tile Calculator: Square Feet,  | PASS |
-| `/tons-to-cubic-yards/` | Tons to Cubic Yards Converter by Materia | 1844 | Tons to Cubic Yards Converter | PASS |
-| `/tools/` | All Free Tools – Construction Calculator | 3411 | All Free Tools: Construction C | PASS |
+| `/tile-calculator/` | Tile Calculator (Tile Sq Ft & Boxes) | K | 2969 | Tile Calculator: Square Feet,  | PASS |
+| `/tons-to-cubic-yards/` | Tons to Cubic Yards Converter by Materia | 1845 | Tons to Cubic Yards Converter | PASS |
+| `/tools/` | All Free Tools – Construction Calculator | 2717 | All Free Tools: Construction C | PASS |
 | `/twitter-character-counter/` | Twitter Character Counter – X & Instagra | 1968 | Twitter (X) Character Counter: | PASS |
 | `/unit-price-calculator/` | Unit Price Calculator – Price per Ounce, | 2369 | Unit Price Calculator: Compare | PASS |
 | `/uuid-generator/` | UUID Generator – Random UUID v4 & GUID O | 2143 | UUID Generator: Create Random  | PASS |
@@ -2912,6 +2912,7 @@ _not-found/index.html
 <!-- ========================================================= -->
 
 ```
+23c7cd1 seo-fix-2
 85116af seo-fix-1
 a621a33 seo safety docs added
 d380563 batch 7 complete
@@ -2931,7 +2932,6 @@ ed9608a Batch 3 remaining docs completed
 ed14ce6 feat(tool): build Discount & Percent Off Calculator (#46) with canonical 2-column UI
 f32ee21 feat(tool): build Hourly to Salary Calculator (#45) and fix FAQ answer white card styling
 cb8433a feat(tool): build Unit Price Calculator (#44) with interactive visual diagram and 3 modes
-e0883d1 feat(tool): build Profit Margin Calculator (#43) with interactive P&L waterfall diagram and 4 modes
 ```
 
 
@@ -2947,18 +2947,18 @@ e0883d1 feat(tool): build Profit Margin Calculator (#43) with interactive P&L wa
 > next build --webpack
 
 ▲ Next.js 16.4.5 (webpack)
-✓ Running next.config.ts took 135ms
+✓ Running next.config.ts took 30ms
 
   Creating an optimized production build ...
-✓ Compiled successfully in 15.2s
+✓ Compiled successfully in 11.3s
   Running TypeScript ...
-  Finished TypeScript in 6.4s ...
+  Finished TypeScript in 4.0s ...
   Collecting page data using 15 workers ...
   Generating static pages using 15 workers (0/146) ...
   Generating static pages using 15 workers (36/146) 
   Generating static pages using 15 workers (72/146) 
   Generating static pages using 15 workers (109/146) 
-✓ Generating static pages using 15 workers (146/146) in 5.8s
+✓ Generating static pages using 15 workers (146/146) in 5.5s
   Finalizing page optimization ...
   Collecting build traces ...
 
@@ -3197,6 +3197,11 @@ D:\1_programmins\5.kkctools\src\app\lawn-mowing-cost-calculator\page.tsx
 D:\1_programmins\5.kkctools\src\app\layout.tsx
   120:13  warning  Prefer `GoogleTagManager` component from `@next/third-parties/google` when using the inline script for Google Tag Manager. See: https://nextjs.org/docs/messages/next-script-for-ga  @next/next/next-script-for-ga
 
+D:\1_programmins\5.kkctools\src\app\markup-calculator\page.tsx
+  41:7  warning  'exBaseMargin' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  42:7  warning  'exBaseProfit' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  43:7  warning  'exBaseMult' is assigned a value but never used    @typescript-eslint/no-unused-vars
+
 D:\1_programmins\5.kkctools\src\app\metal-roof-cost-calculator\page.tsx
   40:7  warning  'noTear' is assigned a value but never used  @typescript-eslint/no-unused-vars
 
@@ -3387,7 +3392,7 @@ D:\1_programmins\5.kkctools\src\lib\tvm-engine.test.ts
 D:\1_programmins\5.kkctools\src\lib\volume-units-engine.test.ts
   5:3  warning  'calculateCylinderVolume' is defined but never used  @typescript-eslint/no-unused-vars
 
-✖ 120 problems (0 errors, 120 warnings)
+✖ 123 problems (0 errors, 123 warnings)
 
 
 ```
@@ -3412,9 +3417,9 @@ Report written to docs/seo-audit-report.md
 > band-name-generator-site@0.1.0 seo:guard
 > node scripts/seo-guard.mjs
 
-SEO Guard: 132 pages | 0 error(s) | 46 warning(s) | G5: PASS (0 new route(s) since 2026-12-04)
+SEO Guard: 132 pages | 0 error(s) | 45 warning(s) | G5: PASS (0 new route(s) since 2026-12-04)
 
-Warnings (46 total; see docs/evidence/seo-guard.txt for full list)
+Warnings (45 total; see docs/evidence/seo-guard.txt for full list)
 
 Full report written to docs/evidence/seo-guard.txt
 
@@ -3433,8 +3438,8 @@ Full report written to docs/evidence/seo-guard.txt
 
  Test Files  115 passed (115)
       Tests  1387 passed (1387)
-   Start at  14:32:52
-   Duration  6.64s (transform 13.04s, setup 0ms, import 19.88s, tests 8.57s, environment 32ms)
+   Start at  14:49:56
+   Duration  6.72s (transform 13.16s, setup 0ms, import 20.00s, tests 8.71s, environment 32ms)
 
 
 ```

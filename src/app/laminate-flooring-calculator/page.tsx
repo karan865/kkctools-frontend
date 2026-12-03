@@ -10,6 +10,7 @@ import { SITE_NAME, SITE_URL } from '@/config/site';
 import { LAMINATE_FAQS, RELATED_LAMINATE_TOOLS } from '@/content/pages/laminate-calculator';
 import styles from './page.module.css';
 import JsonLd from '@/components/seo/JsonLd';
+import { LastUpdated } from '@/components/seo/LastUpdated';
 import HowWeCalculate from '@/components/seo/HowWeCalculate';
 
 // Title: 44 chars (with template | KKC Tools = 56 chars <= 60 chars)
@@ -133,7 +134,7 @@ export default function LaminateFlooringCalculatorPage() {
         {/* Comprehensive SEO Content & Reference Guide */}
         <article className={styles.content}>
           <p className={styles.dateVerified} style={{ marginTop: '16px', marginBottom: '8px' }}>
-            Last updated: November 2026. Estimates are typical US retail ranges; enter your local price.
+            <LastUpdated path="/laminate-flooring-calculator/" />. Estimates are typical US retail ranges; enter your local price.
           </p>
           <div className={styles.intro} style={{ marginBottom: '28px' }}>
             <p>

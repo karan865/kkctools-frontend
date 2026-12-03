@@ -13,7 +13,7 @@ export const ASPHALT_PAGE_COPY = {
   h1: 'Asphalt Calculator: How Many Tons Do You Need?',
   introText:
     'Use this free online asphalt calculator to estimate how many tons and cubic yards of hot mix asphalt you need for a driveway, parking lot, road or walkway. Enter the area and compacted thickness, adjust the density if your supplier gave you a different number, and get an order quantity in seconds. Switch to Millings mode and it works as an asphalt millings calculator. The metric option and the optional binder estimate cover the same job as a bitumen calculator.',
-  trustLine: 'Estimates only · Default density 145 lb/ft³ · Last updated November 10, 2026',
+  trustLine: 'Estimates only · Default density 145 lb/ft³',
   toolH2: 'Asphalt Tonnage Calculator',
   toolFootnote:
     'Results are planning estimates. Confirm density, thickness and minimum load size with your asphalt plant or paving contractor before you order.',
@@ -69,6 +69,6 @@ export const ASPHALT_PAGE_COPY = {
     { label: 'Concrete Slab Cost Calculator', href: '/concrete-slab-cost-calculator/', live: false },
   ] as RelatedCalculatorLink[],
   aboutText:
-    'KKCTools calculators use standard unit conversions and commonly used planning densities. Results are estimates for planning and quoting. They are not engineering, structural or pavement design advice. Always confirm quantities, density and thickness with your asphalt supplier or paving contractor. Last updated November 10, 2026.',
+    'KKCTools calculators use standard unit conversions and commonly used planning densities. Results are estimates for planning and quoting. They are not engineering, structural or pavement design advice. Always confirm quantities, density and thickness with your asphalt supplier or paving contractor.',
 };
 

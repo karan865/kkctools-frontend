@@ -15,6 +15,7 @@ import {
 } from '@/components/seo/buildSchema';
 import styles from './page.module.css';
 import JsonLd from '@/components/seo/JsonLd';
+import { LastUpdated } from '@/components/seo/LastUpdated';
 import HowWeCalculate from '@/components/seo/HowWeCalculate';
 
 export const metadata: Metadata = buildMetadata({
@@ -254,7 +255,7 @@ export default function LinearFootCalculatorPage() {
               on the measurements you enter, and real projects need an allowance for cuts, joints
               and offcuts. Confirm quantities with your supplier before ordering.
             </p>
-            <p className={styles.lastUpdated}>Last updated: November 2026</p>
+            <p className={styles.lastUpdated}><LastUpdated path="/linear-foot-calculator/" /></p>
           </footer>
         </article>
       </main>

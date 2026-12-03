@@ -255,6 +255,25 @@ for (const file of htmlFiles) {
     }
   }
 
+  // G11: Visible "Last updated" date must match route.updated (error)
+  if (!is404 && route?.updated) {
+    const luMatches = [...visibleText.matchAll(/last updated:?\s*([a-z]+(?:\s+\d{1,2},)?\s+\d{4})/gi)];
+    for (const m of luMatches) {
+      const rawDate = m[1].trim();
+      const parsed = Date.parse(rawDate + ' UTC');
+      if (!/^[a-z]+\s+\d{1,2},\s+\d{4}$/i.test(rawDate) || Number.isNaN(parsed)) {
+        errors.push(`[G11] ${routePath}: Visible "Last updated: ${rawDate}" is incomplete/unparseable (expected full date matching ${route.updated})`);
+        pageErrors.push('G11');
+      } else {
+        const iso = new Date(parsed).toISOString().slice(0, 10);
+        if (iso !== route.updated) {
+          errors.push(`[G11] ${routePath}: Visible "Last updated: ${rawDate}" (${iso}) !== route.updated (${route.updated})`);
+          pageErrors.push('G11');
+        }
+      }
+    }
+  }
+
   const notes = [...pageErrors, ...pageWarnings].join(', ') || 'OK';
   rows.push({ path: routePath, faqCount, invisibleFaqCount, sizeKb, notes });
 }

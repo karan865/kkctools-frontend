@@ -10,6 +10,7 @@ import { SITE_NAME, SITE_URL } from '@/config/site';
 import { BRICK_FAQS } from '@/content/pages/brick-calculator';
 import JsonLd from '@/components/seo/JsonLd';
 import { METRIC_BRICK_PRESETS, bricksPerSquareMetre } from '@/lib/brick-metric-engine';
+import { LastUpdated } from '@/components/seo/LastUpdated';
 import HowWeCalculate from '@/components/seo/HowWeCalculate';
 
 export const metadata: Metadata = buildMetadata({
@@ -520,7 +521,7 @@ export default function BrickCalculatorPage() {
               Whether ordering a single pallet for a decorative garden walkway or scheduling tandem dump truckloads for a full residential exterior veneer, our <strong>brick calculator</strong> ensures you order accurate materials and avoid costly jobsite delays.
             </p>
             <p style={{ fontSize: '0.85rem', color: 'var(--muted)', marginBottom: '6px' }}>
-              <strong>Last updated:</strong> November 2026
+              <LastUpdated path="/brick-calculator/" />
             </p>
             <p style={{ fontSize: '0.85rem', color: 'var(--muted)', marginBottom: '8px' }}>
               <strong>How we calculate:</strong> Calculations use nominal face geometry (actual brick dimensions plus mortar joint thickness) and empirical material yields based on US masonry trade standards. All estimates compute client-side with zero external network requests.

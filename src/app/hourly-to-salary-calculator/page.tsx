@@ -116,18 +116,6 @@ export default function HourlyToSalaryCalculatorPage() {
           </div>
         </header>
 
-        {/* BLUF Summary Box */}
-        <aside className={styles.blufBox}>
-          <strong>Bottom Line Up Front (BLUF):</strong> To turn an hourly wage into a yearly salary,
-          multiply your hourly rate by the number of hours you work each week, then multiply by 52
-          (<code>Annual Gross = Hourly Rate × Hours/Week × 52</code>). At standard full-time hours
-          (40 hours/week), the annual multiplier is exactly <strong>2,080 hours</strong>. Thus,{' '}
-          <strong>$25.00 an hour</strong> equals <strong>${exStandard40.totalAnnualGross.toLocaleString()} a year</strong> before
-          taxes, which breaks down to <strong>${Math.round(exStandard40.periods.monthly).toLocaleString()} per month</strong>,{' '}
-          <strong>${Math.round(exStandard40.periods.biweekly).toLocaleString()} biweekly</strong> (every two weeks), or{' '}
-          <strong>${Math.round(exStandard40.periods.weekly).toLocaleString()} per week</strong>.
-        </aside>
-
         {/* Interactive Calculator Component */}
         <section className={styles.toolSection}>
           <ToolShell

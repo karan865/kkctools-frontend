@@ -15,6 +15,7 @@ import {
 import styles from './page.module.css';
 import JsonLd from '@/components/seo/JsonLd';
 import HowWeCalculate from '@/components/seo/HowWeCalculate';
+import { LastUpdated } from '@/components/seo/LastUpdated';
 
 export const metadata: Metadata = buildMetadata({
   title: 'Cinder Block Calculator – CMU & Concrete Block',
@@ -459,7 +460,7 @@ export default function CinderBlockCalculatorPage() {
             <div className={styles.disclaimerBox}>
               <div className={styles.disclaimerHeader}>
                 <strong>How We Calculate &amp; Engineering Disclaimer</strong>
-                <span className={styles.lastUpdated}>Last updated: November 11, 2026</span>
+                <span className={styles.lastUpdated}><LastUpdated path="/cinder-block-calculator/" /></span>
               </div>
               <p className={styles.disclaimerText}>
                 <strong>How We Calculate:</strong> Material quantities are computed using true geometric face coverage (unit length × unit height including mortar joints) applied to net wall surface area, with CEIL-rounded waste buffers. Mortar yields and core grout volumes use standard industry benchmarks (0.27 cu ft per 8&quot; CMU core; 13 blocks per 80 lb pre-blended bag).

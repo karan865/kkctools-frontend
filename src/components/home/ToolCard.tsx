@@ -16,6 +16,7 @@ interface ToolCardProps {
   isNew?: boolean;
   isUpdated?: boolean;
   variant?: 'default' | 'action' | 'suggest';
+  compact?: boolean;
 }
 
 /** Short category labels for the chip on the illustration. */
@@ -42,6 +43,7 @@ export default function ToolCard({
   isNew,
   isUpdated,
   variant = 'default',
+  compact = false,
 }: ToolCardProps) {
   const isSuggest = variant === 'suggest';
   const catClass = styles[`cat-${category}`] || '';
@@ -73,14 +75,16 @@ export default function ToolCard({
 
   return (
     <Link href={slug} className={`${styles.card} ${catClass}`}>
-      <div className={styles.art}>
-        <span className={styles.catChip}>{CATEGORY_LABEL[category]}</span>
-        {isNew && <span className={styles.badgeNew}>NEW</span>}
-        {!isNew && isUpdated && <span className={styles.badgeUpdated}>UPDATED</span>}
-        <div className={styles.artInner} aria-hidden="true">
-          <ToolArt name={icon} />
+      {!compact && (
+        <div className={styles.art}>
+          <span className={styles.catChip}>{CATEGORY_LABEL[category]}</span>
+          {isNew && <span className={styles.badgeNew}>NEW</span>}
+          {!isNew && isUpdated && <span className={styles.badgeUpdated}>UPDATED</span>}
+          <div className={styles.artInner} aria-hidden="true">
+            <ToolArt name={icon} />
+          </div>
         </div>
-      </div>
+      )}
 
       <div className={styles.body}>
         <div className={styles.titleRow}>

@@ -8,6 +8,7 @@ import typo from '@/styles/tool-typography.module.css';
 import AdSlot from '@/components/ads/AdSlot';
 import { SITE_NAME, SITE_URL } from '@/config/site';
 import JsonLd from '@/components/seo/JsonLd';
+import { LastUpdated } from '@/components/seo/LastUpdated';
 import HowWeCalculate from '@/components/seo/HowWeCalculate';
 
 export const dynamic = 'force-static';
@@ -100,7 +101,8 @@ const jsonLd = [
           '@type': 'Answer',
           text: 'A double top plate ties wall sections together, interlocks intersecting partition walls and corners, and distributes concentrated weight from roof trusses or floor joists evenly across adjacent studs. A single top plate is allowed in some cases (in-line framing with approved plate ties). Check local code.',
         },
-      },
+      },
+
       {
         '@type': 'Question',
         name: 'Should I use 2x4 or 2x6 lumber for framing?',
@@ -146,7 +148,7 @@ export default function StudCalculatorPage() {
             Looking for a stud wall calculator that handles real walls, not just a straight run? Enter your wall length, height and stud spacing, and this stud calculator for wall framing adds the extra studs for corners, partition tie-ins, doors and windows. It then shows how many 16-foot plate boards to buy and what the lumber will cost.
           </p>
           <div style={{ marginTop: '8px', fontSize: '0.85rem', color: 'var(--muted)' }}>
-            <span>Last updated: November 2026</span>
+            <span><LastUpdated path="/stud-calculator/" /></span>
           </div>
         </header>
 
@@ -473,7 +475,8 @@ export default function StudCalculatorPage() {
                 <p style={{ margin: 0, color: '#475569' }}>
                   A double top plate ties wall sections together, interlocks intersecting partition walls and corners, and distributes concentrated weight from roof trusses or floor joists evenly across adjacent studs. A single top plate is allowed in some cases (in-line framing with approved plate ties). Check local code.
                 </p>
-              </div>
+              </div>
+
 
               <div style={{ background: '#F8FAFC', padding: '16px 20px', borderRadius: '8px', border: '1px solid #E2E8F0' }}>
                 <h3 style={{ fontSize: '1.05rem', fontWeight: 600, color: '#0F172A', marginBottom: '6px' }}>

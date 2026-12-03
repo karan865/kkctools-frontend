@@ -8,6 +8,7 @@ import typo from '@/styles/tool-typography.module.css';
 import AdSlot from '@/components/ads/AdSlot';
 import { SITE_NAME, SITE_URL } from '@/config/site';
 import JsonLd from '@/components/seo/JsonLd';
+import { LastUpdated } from '@/components/seo/LastUpdated';
 import HowWeCalculate from '@/components/seo/HowWeCalculate';
 
 export const dynamic = 'force-static';
@@ -92,7 +93,8 @@ const jsonLd = [
           '@type': 'Answer',
           text: 'One US short ton of typical crushed gravel or road base equals approximately 0.71 to 0.74 cubic yards. Conversely, one cubic yard of gravel weighs about 1.35 to 1.40 tons (2,700 to 2,800 pounds).',
         },
-      },
+      },
+
       {
         '@type': 'Question',
         name: 'How many tons are in a yard?',
@@ -108,7 +110,9 @@ const jsonLd = [
           '@type': 'Answer',
           text: 'One cubic yard of dry concrete sand weighs 1.35 tons (2,700 lb), wet packed sand weighs 1.60 tons (3,200 lb), screened topsoil weighs 1.10 tons (2,200 lb), and shredded hardwood mulch weighs 0.40 tons (800 lb).',
         },
-      },
+      },
+
+
     ],
   },
 ];
@@ -171,7 +175,7 @@ export default function TonsToCubicYardsPage() {
           </div>
 
           <p style={{ fontSize: '0.85rem', color: 'var(--muted)', marginBottom: '24px' }}>
-            Last updated: November 2026 · Densities are typical loose (bulk) values; your supplier’s figure for their material always wins.
+            <LastUpdated path="/tons-to-cubic-yards/" /> · Densities are typical loose (bulk) values; your supplier’s figure for their material always wins.
           </p>
 
           {/* Section 1: How Many Yards in a Ton of Gravel? */}
@@ -529,7 +533,8 @@ export default function TonsToCubicYardsPage() {
                 <p style={{ margin: 0, color: '#475569' }}>
                   One US short ton of typical crushed gravel or road base equals approximately 0.71 to 0.74 cubic yards. Conversely, one cubic yard of gravel weighs about 1.35 to 1.40 tons (2,700 to 2,800 pounds).
                 </p>
-              </div>
+              </div>
+
 
               <div style={{ background: '#F8FAFC', padding: '16px 20px', borderRadius: '8px', border: '1px solid #E2E8F0' }}>
                 <h3 style={{ fontSize: '1.05rem', fontWeight: 600, color: '#0F172A', marginBottom: '6px' }}>
@@ -547,7 +552,9 @@ export default function TonsToCubicYardsPage() {
                 <p style={{ margin: 0, color: '#475569' }}>
                   One cubic yard of dry concrete sand weighs 1.35 tons (2,700 lb), wet packed sand weighs 1.60 tons (3,200 lb), screened topsoil weighs 1.10 tons (2,200 lb), and shredded hardwood mulch weighs 0.40 tons (800 lb).
                 </p>
-              </div>
+              </div>
+
+
             </div>
           </section>
 

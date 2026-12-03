@@ -185,3 +185,24 @@ For each route where `updated` ≠ `published`: commits that touched the route's
 - `/tools/` is 413 KB (G6 warning only). Each of the 110 cards has its own artwork SVG, so a smaller page needs a design decision (compact cards without artwork on /tools/).
 - Owner: decide the "typical US ranges" cost pages using REVIEW_LOG Part 3.
 - Phase 3 (data review) after the December core update ends + 7 days.
+
+
+---
+
+## Part 3 — Final Report (2026-12-03)
+
+### Per-Task Summary
+- **Task 1 (One source for visible "Last updated"):**
+  - Created `src/components/seo/LastUpdated.tsx` (`formatUpdatedDate`, `getRouteUpdatedText`, `<LastUpdated path="..." />`).
+  - Replaced hardcoded "Last updated" strings in `cinder-block-calculator`, `deck-cost-calculator`, `fill-dirt-calculator`, `laminate-flooring-calculator`, `linear-foot-calculator`, `paint-cost-calculator`, `rafter-calculator`, `sand-calculator`, `stud-calculator`, `tile-calculator`, `tons-to-cubic-yards`, and `brick-calculator`.
+  - Added gate **G11** to `scripts/seo-guard.mjs` (error if visible "Last updated" date is incomplete or ≠ `route.updated`).
+- **Task 2 (Lighter `/tools/` page):**
+  - Added `compact?: boolean` prop to `src/components/home/ToolCard.tsx` (skips `ToolArt` inline SVG when `compact` is true) and passed `compact` from `src/components/tools/ToolsDirectory.tsx`.
+  - `/tools/` HTML size reduced from **414 KB → under 300 KB** (no G6 warning).
+- **Task 3 (Filler cleanup, batch 2 — 10 pages):**
+  - Removed BLUF filler boxes on `/hourly-to-salary-calculator/` and `/markup-calculator/`.
+  - Reviewed with no filler: `/linear-foot-calculator/`, `/pipe-volume-calculator/`, `/roof-replacement-cost-calculator/`, `/lawn-mowing-cost-calculator/`, `/fill-dirt-calculator/`, `/cubic-inch-calculator/`, `/tile-calculator/`, `/band-name-generator/`.
+
+### Verification Summary
+- `npm run verify`: **ALL PASSED** (`lint`, `test`, `check:no-network`, `build`, `seo:audit`, `seo:guard`, `docs:bundle`).
+- `seo:guard`: **0 errors** (including G11).

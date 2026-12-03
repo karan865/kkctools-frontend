@@ -2,8 +2,8 @@
 > band-name-generator-site@0.1.0 seo:guard
 > node scripts/seo-guard.mjs
 
-SEO Guard: 132 pages | 0 error(s) | 46 warning(s) | G5: PASS (0 new route(s) since 2026-12-04)
+SEO Guard: 132 pages | 0 error(s) | 45 warning(s) | G5: PASS (0 new route(s) since 2026-12-04)
 
-Warnings (46 total; see docs/evidence/seo-guard.txt for full list)
+Warnings (45 total; see docs/evidence/seo-guard.txt for full list)
 
 Full report written to docs/evidence/seo-guard.txt

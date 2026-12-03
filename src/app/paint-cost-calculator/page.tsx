@@ -14,6 +14,7 @@ import {
 } from '@/content/pages/paint-calculator';
 import styles from './page.module.css';
 import JsonLd from '@/components/seo/JsonLd';
+import { LastUpdated } from '@/components/seo/LastUpdated';
 import HowWeCalculate from '@/components/seo/HowWeCalculate';
 
 export const metadata: Metadata = buildMetadata({
@@ -156,7 +157,7 @@ export default function PaintCostCalculatorPage() {
 
         <div className={styles.contentWrapper}>
           <p className={styles.dateVerified} style={{ marginTop: '16px', marginBottom: '8px' }}>
-            Last updated: November 2026. Paint prices are starting values you can change; enter your local price.
+            <LastUpdated path="/paint-cost-calculator/" />. Paint prices are starting values you can change; enter your local price.
           </p>
           <div style={{ marginBottom: '24px', color: 'var(--ink-2)', lineHeight: 1.65 }}>
             <p className={styles.paragraph}>

@@ -117,6 +117,7 @@ export default function ToolsDirectory() {
             icon={tool.icon}
             isNew={tool.isNew}
             isUpdated={tool.isUpdated}
+            compact
           />
         ))}
       </div>

@@ -9,6 +9,7 @@ import typo from '@/styles/tool-typography.module.css';
 import Breadcrumbs from '@/components/layout/Breadcrumbs';
 import AdSlot from '@/components/ads/AdSlot';
 import JsonLd from '@/components/seo/JsonLd';
+import { LastUpdated } from '@/components/seo/LastUpdated';
 import HowWeCalculate from '@/components/seo/HowWeCalculate';
 import { buildMetadata } from '@/components/seo/buildMetadata';
 import { buildWebApplicationSchema, buildFaqSchema } from '@/components/seo/buildSchema';
@@ -83,7 +84,7 @@ export default function DeckCostCalculatorPage() {
             and contractor labor side-by-side with DIY savings.
           </p>
           <div className={styles.meta}>
-            Last updated: November 17, 2026 · Based on 2026 HomeGuide, Fixr, This Old House &amp; US BLS
+            <LastUpdated path="/deck-cost-calculator/" /> · Based on 2026 HomeGuide, Fixr, This Old House &amp; US BLS
             Carpenter wage data
           </div>
         </header>

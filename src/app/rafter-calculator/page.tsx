@@ -15,6 +15,7 @@ import {
 } from '@/components/seo/buildSchema';
 import styles from './page.module.css';
 import JsonLd from '@/components/seo/JsonLd';
+import { LastUpdated } from '@/components/seo/LastUpdated';
 import HowWeCalculate from '@/components/seo/HowWeCalculate';
 
 export const metadata: Metadata = buildMetadata({
@@ -261,7 +262,7 @@ export default function RafterCalculatorPage() {
               and confirm your design with your local building department or a licensed
               professional before cutting or building.
             </p>
-            <p className={styles.lastUpdated}>Last updated: November 2026</p>
+            <p className={styles.lastUpdated}><LastUpdated path="/rafter-calculator/" /></p>
           </footer>
         </article>
       </main>

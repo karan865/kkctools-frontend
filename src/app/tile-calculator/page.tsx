@@ -10,6 +10,7 @@ import { SITE_NAME, SITE_URL } from '@/config/site';
 import { TILE_FAQS, RELATED_TILE_TOOLS } from '@/content/pages/tile-calculator';
 import styles from './page.module.css';
 import JsonLd from '@/components/seo/JsonLd';
+import { LastUpdated } from '@/components/seo/LastUpdated';
 import HowWeCalculate from '@/components/seo/HowWeCalculate';
 
 // Title: 47 chars (with template | KKC Tools = 59 chars <= 65)
@@ -133,7 +134,7 @@ export default function TileCalculatorPage() {
         {/* Comprehensive SEO Content & Reference Guide */}
         <article className={styles.content}>
           <p className={styles.dateVerified} style={{ marginTop: '16px', marginBottom: '8px' }}>
-            Last updated: November 2026. Prices are typical US ranges; enter your local price.
+            <LastUpdated path="/tile-calculator/" />. Prices are typical US ranges; enter your local price.
           </p>
           <div className={styles.intro} style={{ marginBottom: '28px' }}>
             <p>
