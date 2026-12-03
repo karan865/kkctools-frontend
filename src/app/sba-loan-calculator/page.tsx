@@ -67,10 +67,6 @@ export default function SbaLoanCalculatorPage() {
           <p className={styles.subtitle}>
             Accurately calculate monthly payments for U.S. Small Business Administration commercial loans. Model the true two-loan SBA 504 capital stack (bank first lien, CDC second lien, and borrower equity), evaluate SBA 7(a) variable rates with guarantee fees, run side-by-side cash flow comparisons, and underwrite business acquisitions.
           </p>
-
-          <div className={styles.bluf}>
-            <strong>Bottom Line Up Front (BLUF):</strong> An SBA 504 loan is really two separate loans: a conventional bank first lien and an SBA-backed CDC second lien debenture, plus your own equity injection. For a typical $2,000,000 commercial real estate project with a 50/40/10 split, the bank ($1,000,000 @ 7.0%) and CDC ($800,000 @ 6.5%) combine to cost $12,469 per month at a 6.78% blended rate. Financed under a single SBA 7(a) loan at 9.0%, the same $1,800,000 debt would cost $15,106 per month—a difference of $2,636 every month in preserved cash flow.
-          </div>
         </div>
 
         <ToolShell

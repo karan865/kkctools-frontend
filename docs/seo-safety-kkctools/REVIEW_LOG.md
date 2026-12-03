@@ -83,3 +83,6 @@ One row per page per review. Write "Reviewed" only when you read the whole page 
 | unit-price-calculator | Section with typical/average/most people + number without source link | src/app/unit-price-calculator/page.tsx | | |
 | word-counter | Section with typical/average/most people + number without source link | src/app/word-counter/page.tsx | | |
 | words-to-pages | Section with typical/average/most people + number without source link | src/app/words-to-pages/page.tsx | | |
+| concrete-slab-cost-calculator | Unsourced "typical" concrete slab prices/rates on page | src/app/concrete-slab-cost-calculator/page.tsx | | |
+| fence-cost-calculator | Unsourced "typical" fence prices/rates on page | src/app/fence-cost-calculator/page.tsx | | |
+| metal-roof-cost-calculator | Unsourced "typical" metal roof prices/rates on page | src/app/metal-roof-cost-calculator/page.tsx | | |

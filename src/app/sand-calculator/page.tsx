@@ -197,14 +197,6 @@ export default function SandCalculatorPage() {
             ))}
           </section>
 
-          {/* Section 8: Tips */}
-          <section className={styles.sectionBlock}>
-            <h2>{content.sections[7].heading}</h2>
-            {content.sections[7].paragraphs.map((p: string, idx: number) => (
-              <p key={idx}>{p}</p>
-            ))}
-          </section>
-
           {/* Section 9: Related Calculators (Only link live pages per spec) */}
           <section className={styles.sectionBlock}>
             <h2>{content.sections[8].heading}</h2>

@@ -206,3 +206,57 @@ For each route where `updated` ≠ `published`: commits that touched the route's
 ### Verification Summary
 - `npm run verify`: **ALL PASSED** (`lint`, `test`, `check:no-network`, `build`, `seo:audit`, `seo:guard`, `docs:bundle`).
 - `seo:guard`: **0 errors** (including G11).
+
+---
+
+## Part 4 — Final Report (2026-12-03)
+
+### Task 1 — Filler cleanup, batch 3 (10 pages)
+- `/sba-loan-calculator/`: removed repetitive BLUF summary box (`<div className={styles.bluf}>`); 2,654 → 2,564 words.
+- `/cubic-yard-calculator/`: removed generic "Tips Before You Order" section; 2,353 → 2,283 words.
+- `/construction-estimate-template/`: removed generic "Tips for Accurate Construction Estimates" section (`copy.tipsSection`); 2,773 → 2,529 words.
+- `/sand-calculator/`: removed generic "Tips to Avoid Ordering Too Much or Too Little Sand" section (`content.sections[7]`); 1,572 → 1,493 words.
+- `/cinder-block-calculator/`: reviewed, no filler (3,329 words).
+- `/metal-roof-cost-calculator/`: reviewed, no filler (1,850 words).
+- `/fence-cost-calculator/`: reviewed, no filler (2,296 words).
+- `/concrete-slab-cost-calculator/`: reviewed, no filler (2,980 words).
+- `/wire-gauge-calculator/`: reviewed, no filler (2,285 words; kept all code and safety warnings).
+- `/rafter-calculator/`: reviewed, no filler (2,321 words).
+
+### Pages whose `updated` / `updateNote` changed
+- `/sba-loan-calculator/` (`updated: '2026-12-03'`, `updateNote` updated)
+- `/cubic-yard-calculator/` (`updated: '2026-12-03'`, `updateNote` updated)
+- `/construction-estimate-template/` (`updated: '2026-12-03'`, `updateNote` updated)
+- `/sand-calculator/` (`updated: '2026-12-03'`, `updateNote` updated)
+
+### New `REVIEW_LOG.md` Part 3 rows
+- `concrete-slab-cost-calculator` (`src/app/concrete-slab-cost-calculator/page.tsx`)
+- `fence-cost-calculator` (`src/app/fence-cost-calculator/page.tsx`)
+- `metal-roof-cost-calculator` (`src/app/metal-roof-cost-calculator/page.tsx`)
+
+### Task 2 — Batch 4 (proposed)
+The newest GSC export (`docs/Google Search console data/kkctools.com-Performance-on-Search-2026-11-26 (1)/Pages.csv`) contains 0 uncleaned tool pages (all tool pages in that export were already cleaned in Parts 1–3 and Batches 1–3). Listed below are the next 10 uncleaned tool pages by order in `src/lib/routes.ts`:
+1. `/asphalt-calculator/`
+2. `/concrete-calculator/`
+3. `/rebar-calculator/`
+4. `/shingle-calculator/`
+5. `/board-and-batten-calculator/`
+6. `/deck-stain-calculator/`
+7. `/cubic-feet-to-square-feet/`
+8. `/profit-margin-calculator/`
+9. `/cap-rate-calculator/`
+10. `/rental-property-calculator/`
+
+### Part 4 — cost pages for owner decision (Task 3, read-only)
+| Route | Exact sentence | Feeds calculation or text only | File and line |
+|---|---|---|---|
+| `/paint-cost-calculator/` | `{ label: 'Prices', value: 'typical US retail ranges, editable' }` | Text only (describes editable defaults) | `src/content/calculation-methods.ts:403` |
+| `/concrete-slab-cost-calculator/` | `note: 'national average and range for an installed slab'` | Text only (source note) | `src/content/calculation-methods.ts:547` |
+| `/roof-replacement-cost-calculator/` | `note: 'national average costs per square and tear-off rates'` | Text only (source note) | `src/content/calculation-methods.ts:705` |
+| `/deck-cost-calculator/` | `note: 'national average costs per square foot for pressure-treated wood, composite, and PVC decks'` | Text only (source note) | `src/content/calculation-methods.ts:803` |
+| `/bathroom-remodel-cost-calculator/` | `* Line-item model built from This Old House / HomeAdvisor / Fixr 2025–2026 typical US ranges` | Comment only (feeds engine defaults) | `src/lib/bathroom-remodel-engine.ts:4` |
+| `/concrete-slab-cost-calculator/` | `/** NRMCA national average ready-mix price per cubic yard (~$145–$165/yd³) */` | Comment only (feeds `SLAB_DEFAULTS` in engine) | `src/lib/slab-cost-engine.ts:53` |
+
+### Verification Summary
+- `npm run verify`: **ALL PASSED** (`lint`, `test`, `check:no-network`, `build`, `seo:audit`, `seo:guard`, `docs:bundle`).
+- `graphify update .`: executed after all edits.

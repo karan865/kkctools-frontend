@@ -293,34 +293,6 @@ export default function ConstructionEstimatePage() {
             {/* Mid-content AdSlot */}
             <AdSlot slotId="ce-mid" format="horizontal" />
 
-            {/* Section 5: Tips for Accurate Construction Estimates */}
-            <article>
-              <h2
-                style={{
-                  fontFamily: 'var(--font-heading)',
-                  fontSize: '1.75rem',
-                  fontWeight: 700,
-                  color: 'var(--ink)',
-                  marginBottom: 'var(--space-3)',
-                  letterSpacing: '-0.01em',
-                }}
-              >
-                {copy.tipsSection.heading}
-              </h2>
-              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: 'var(--space-4)' }}>
-                {copy.tipsSection.tips.map((tip, idx) => (
-                  <Card key={idx} style={{ padding: 'var(--space-4)' }}>
-                    <h3 style={{ fontFamily: 'var(--font-heading)', fontSize: '1rem', fontWeight: 700, color: 'var(--ink)', marginBottom: 'var(--space-2)' }}>
-                      {tip.title}
-                    </h3>
-                    <p style={{ fontSize: '0.9rem', lineHeight: 1.6, color: 'var(--ink-2)', margin: 0 }}>
-                      {tip.body}
-                    </p>
-                  </Card>
-                ))}
-              </div>
-            </article>
-
             {/* Section 6: Construction Estimate Template for Excel and Spreadsheets */}
             <article>
               <h2

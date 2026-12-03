@@ -463,27 +463,6 @@ export default function CubicYardCalculatorPage() {
             </p>
             <p>For materials with their own calculators, use these:</p>
 
-            {/* Section 8: Tips Before You Order */}
-            <h2>Tips Before You Order</h2>
-            <ul style={{ paddingLeft: '1.25rem', marginBottom: 'var(--space-4)' }}>
-              <li style={{ marginBottom: 'var(--space-2)' }}>
-                <strong>Measure twice.</strong> Check thickness in several places, because subgrade is rarely perfectly flat.
-              </li>
-              <li style={{ marginBottom: 'var(--space-2)' }}>
-                <strong>Add 5–10% extra.</strong> The calculator starts at 10% for concrete and 5% for other materials.
-              </li>
-              <li style={{ marginBottom: 'var(--space-2)' }}>
-                <strong>Check the bag label.</strong> Yield differs between products.
-              </li>
-              <li style={{ marginBottom: 'var(--space-2)' }}>
-                <strong>Be ready when the truck arrives.</strong> Have forms, base and helpers in place before delivery,
-                because waiting time may cost extra.
-              </li>
-              <li style={{ marginBottom: 'var(--space-2)' }}>
-                <strong>Add every part of the job.</strong> Thickened edges, footings and steps need their own sections.
-              </li>
-            </ul>
-
             <HowWeCalculate slug="cubic-yard-calculator" />
 
             {/* Section 9: Frequently Asked Questions (10 FAQs) */}

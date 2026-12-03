@@ -1,6 +1,6 @@
 # SEO Audit Report
 
-Run Date: 2026-12-03T09:20:47.151Z
+Run Date: 2026-12-03T17:43:21.798Z
 Status: PASSED ✅
 
 | Route | Title | Words | H1 | Status |
@@ -40,13 +40,13 @@ Status: PASSED ✅
 | `/compound-interest-calculator/` | Compound Interest Calculator – Daily, Mo | 2780 | Compound Interest Calculator:  | PASS |
 | `/concrete-calculator/` | Concrete Calculator – Volume, Yards & Ba | 2393 | Concrete Calculator: Volume in | PASS |
 | `/concrete-slab-cost-calculator/` | Concrete Slab Cost Calculator – Per Yard | 2980 | Concrete Slab Cost Calculator | PASS |
-| `/construction-estimate-template/` | Construction Estimate Template – Free Bu | 2773 | Free Construction Estimate Tem | PASS |
+| `/construction-estimate-template/` | Construction Estimate Template – Free Bu | 2529 | Free Construction Estimate Tem | PASS |
 | `/contact/` | Contact KKC Tools – Report a Bug or Sugg | 205 | Contact KKC Tools | PASS |
 | `/contribution-margin-calculator/` | Contribution Margin Calculator – Ratio & | 2707 | Contribution Margin Calculator | PASS |
 | `/credit-card-payoff-calculator/` | Credit Card APR Calculator – Payoff Time | 2995 | Credit Card APR Calculator: Pa | PASS |
 | `/cubic-feet-to-square-feet/` | Cubic Feet to Square Feet Converter (wit | 1524 | Cubic Feet to Square Feet Conv | PASS |
 | `/cubic-inch-calculator/` | Cubic Inch Calculator – Volume & Engine  | 1720 | Cubic Inch Calculator (Volume  | PASS |
-| `/cubic-yard-calculator/` | Cubic Yard Calculator – Soil, Gravel, Mu | 2353 | Cubic Yard Calculator: How Man | PASS |
+| `/cubic-yard-calculator/` | Cubic Yard Calculator – Soil, Gravel, Mu | 2283 | Cubic Yard Calculator: How Man | PASS |
 | `/deck-cost-calculator/` | Deck Cost Calculator & Estimator – Wood  | 3318 | Deck Cost Calculator & Estimat | PASS |
 | `/deck-stain-calculator/` | Deck Stain Calculator – Gallons, Coverag | 2601 | Deck Stain Calculator | PASS |
 | `/disclaimer/` | Disclaimer – Estimates, Safety & Accurac | 549 | Disclaimer | PASS |
@@ -108,8 +108,8 @@ Status: PASSED ✅
 | `/reverse-sales-tax-calculator/` | Reverse Sales Tax Calculator – Price Bef | 2075 | Reverse Sales Tax Calculator:  | PASS |
 | `/roi-calculator/` | ROI Calculator – Return on Investment &  | 1869 | ROI Calculator: Return on Inve | PASS |
 | `/roof-replacement-cost-calculator/` | Roof Replacement Cost Calculator – Per S | 3202 | Roof Replacement Cost Calculat | PASS |
-| `/sand-calculator/` | Sand Calculator: Cubic Yards, Tons & Bag | 1572 | Sand Calculator | PASS |
-| `/sba-loan-calculator/` | SBA Loan Calculator – 7(a) and 504 Loan  | 2654 | SBA Loan Calculator: 7(a) and  | PASS |
+| `/sand-calculator/` | Sand Calculator: Cubic Yards, Tons & Bag | 1493 | Sand Calculator | PASS |
+| `/sba-loan-calculator/` | SBA Loan Calculator – 7(a) and 504 Loan  | 2564 | SBA Loan Calculator: 7(a) and  | PASS |
 | `/self-employment-tax-calculator/` | 1099 Tax Calculator – Self-Employment Ta | 2341 | 1099 Tax Calculator: Self-Empl | PASS |
 | `/sentence-counter/` | Sentence Counter – Count Sentences and P | 1940 | Sentence Counter: Count Senten | PASS |
 | `/sfm-to-rpm-calculator/` | SFM to RPM Calculator – Surface Feet per | 1760 | SFM to RPM Calculator: Surface | PASS |
