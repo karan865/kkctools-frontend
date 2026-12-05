@@ -64,6 +64,10 @@ export default function StepsCalculatorPage() {
           <p className={styles.subtitle}>
             Calculate exact stepper motor steps per millimeter for timing belt axes, lead screws, and extruders, or calibrate physical E-steps and test cubes with copy-ready Marlin, Klipper, and GRBL commands.
           </p>
+
+          <div className={styles.bluf}>
+            <strong>Bottom Line Up Front (BLUF):</strong> Steps per mm = (motor steps per revolution × microsteps) ÷ (belt pitch × pulley teeth). A 1.8° motor at 16 microsteps with a GT2 belt and 20-tooth pulley needs 80 steps/mm. To fix e-steps: new = current × requested ÷ measured.
+          </div>
         </div>
 
         <div className={styles.calculatorWrapper}>

@@ -82,6 +82,13 @@ export default function CommaSeparatorPage() {
             Convert columns of data into comma-delimited lists or split delimited text back into lines.
             Apply RFC 4180 CSV-safe quoting, deduplicate, sort, and export to SQL IN, JSON, and Python arrays.
           </p>
+
+          <div className={styles.bluf}>
+            Paste a vertical column (one item per line) to instantly generate a clean
+            comma-delimited list. Automatically trim excess spaces, remove empty lines, eliminate duplicates, and sort alphabetically
+            or numerically. Any value containing an embedded comma is safely quoted the standard CSV way (RFC 4180), and your
+            data is processed entirely within your browser — zero text ever leaves your machine.
+          </div>
         </div>
 
         <div className={styles.calculatorWrapper}>

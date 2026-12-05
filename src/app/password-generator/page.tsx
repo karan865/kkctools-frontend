@@ -96,6 +96,10 @@ export default function PasswordGeneratorPage() {
             Generate secure passwords, numeric PINs, and WPA2 Wi-Fi keys with custom length and character rules,
             powered by Web Crypto in your browser.
           </p>
+
+          <div className={styles.bluf}>
+            Generate a secure password in one click: 16 random characters from letters, numbers and symbols gives about 104.6 bits of randomness. Change the length or character rules, make a PIN or a Wi-Fi password, or create up to 50 at once. Passwords are made in your browser with Web Crypto and are never saved or sent.
+          </div>
         </div>
 
         <div className={styles.calculatorWrapper}>

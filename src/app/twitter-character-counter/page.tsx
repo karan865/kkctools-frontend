@@ -76,6 +76,14 @@ export default function TwitterCharacterCounterPage() {
             Count posts using authentic X weighted scoring (links 23, emoji 2), split long text into numbered threads,
             and monitor Instagram caption, hashtag, and mention boundaries.
           </p>
+
+          <div className={styles.bluf}>
+            Type or paste your post and this Twitter character counter counts it
+            the way X does: <strong>280 weighted characters</strong>, every web link counts as <strong>23</strong>, and
+            each emoji counts as <strong>2</strong>. A sample like &quot;Hello, world! 👋&quot; counts as{' '}
+            <strong>16</strong>, not 15. Switch tabs to check Instagram&apos;s 2,200-character caption limit or split
+            articles into threads.
+          </div>
         </header>
 
         <div className={styles.calculatorWrapper}>

@@ -98,6 +98,10 @@ export default function TankVolumePage() {
           <p className={styles.subtitle}>
             Calculate total storage capacity and partial liquid volume for horizontal cylinders, upright silos, cone-bottom hoppers, and rectangular tanks. Includes printable dipstick strapping charts.
           </p>
+
+          <div className={styles.bluf}>
+            For a vertical round tank, volume = π × radius² × height: 4 ft across and 6 ft tall holds about 564 US gallons. A horizontal 6 × 12 ft tank holds about 2,538 gallons, and at 2 ft of liquid it contains 740.6 gallons; the calculator does that partial-fill maths for any depth.
+          </div>
         </div>
 
         <div className={styles.calculatorWrapper}>

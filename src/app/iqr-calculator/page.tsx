@@ -64,6 +64,10 @@ export default function IqrCalculatorPage() {
           <p className={styles.subtitle}>
             Paste any dataset to instantly compute Q1, median, Q3, the interquartile range, Tukey outlier fences, and an interactive box plot with step-by-step arithmetic.
           </p>
+
+          <div className={styles.bluf}>
+            The interquartile range (IQR) equals Q3 − Q1, representing the spread of the middle 50% of your data. For the sample 1, 3, 5, 7, 9, 11, 13, 15, the lower half median Q1 is 4 and the upper half median Q3 is 12, yielding an IQR of 8. Different software algorithms (Excel, R, TI-84) can produce slight variations on small datasets; our calculator compares all four methods side by side.
+          </div>
         </div>
 
         <div className={styles.calculatorWrapper}>

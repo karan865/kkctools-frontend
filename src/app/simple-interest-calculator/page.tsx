@@ -85,6 +85,14 @@ export default function SimpleInterestPage() {
             Compute exact simple interest for loans, deposits, and promissory notes. Determine accrued
             interest between calendar dates using Actual/365, Actual/360, 30/360, or Actual/Actual day counts.
           </p>
+
+          <div className={styles.bluf}>
+            Accrued interest is interest earned but not yet paid.
+            Simple interest follows <em>Principal × Rate × Time</em>: a $10,000 principal at 5% simple
+            interest for 3 years produces $1,500 in interest (total $11,500). Between 15 January 2026 and
+            15 April 2026 (90 calendar days), $10,000 at 5% accrues $123.29 under Actual/365, or $125.00
+            under Actual/360.
+          </div>
         </div>
 
         <div className={styles.calculatorWrapper}>

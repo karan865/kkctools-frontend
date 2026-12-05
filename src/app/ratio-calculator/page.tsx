@@ -65,6 +65,10 @@ export default function RatioCalculatorPage() {
           <p className={styles.subtitle}>
             Use this ratio finder to simplify any ratio, solve a proportion for x, or split an amount by a ratio, with every step shown.
           </p>
+
+          <div className={styles.bluf}>
+            To simplify a ratio, divide every term by their greatest common factor: 12:18 ÷ 6 = 2:3. To solve a proportion a:b = c:x, cross-multiply: x = b × c ÷ a, so 2:3 = 10:x gives x = 15.
+          </div>
         </div>
 
         <div className={styles.calculatorWrapper}>

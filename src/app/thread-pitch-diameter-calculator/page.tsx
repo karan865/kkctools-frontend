@@ -64,6 +64,10 @@ export default function ThreadCalculatorPage() {
           <p className={styles.subtitle}>
             Calculate exact basic pitch diameter, minor root diameters, and tap drill sizes for Unified (UNC/UNF), ISO Metric, Acme 29°, and Trapezoidal 30° screw threads.
           </p>
+
+          <div className={styles.bluf}>
+            <strong>Bottom Line Up Front (BLUF):</strong> Pitch diameter is the diameter where a thread&apos;s ridge and groove are equally wide. For 60° UN and metric threads, basic pitch diameter = major diameter − 0.6495 × pitch, so an M10 × 1.5 thread has a pitch diameter of 9.026 mm.
+          </div>
         </div>
 
         <div className={styles.calculatorWrapper}>

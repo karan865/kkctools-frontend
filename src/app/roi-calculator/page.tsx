@@ -101,6 +101,13 @@ export default function RoiPage() {
             Compute cumulative ROI, compound annualized rate of return, marketing ROI on gross margin,
             and equipment payback period. Compare up to four investment options side-by-side.
           </p>
+
+          <div className={styles.bluf}>
+            ROI = (what you got back − what you put in) ÷ what you put in.
+            Turning $10,000 into $15,000 is a 50% return on investment; over 3 years that is 14.47% a year
+            annualized. Compare up to four options, evaluate marketing campaigns by gross margin profit, or
+            calculate equipment payback.
+          </div>
         </div>
 
         <div className={styles.calculatorWrapper}>

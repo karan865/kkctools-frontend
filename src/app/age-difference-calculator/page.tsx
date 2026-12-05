@@ -64,6 +64,10 @@ export default function AgeDifferenceCalculatorPage() {
           <p className={styles.subtitle}>
             Use this age difference calculator to find the exact gap in years, months, and days between any two birthdays, a whole family, or target age deadlines.
           </p>
+
+          <div className={styles.bluf}>
+            Enter two dates of birth to see the exact age difference. Someone born on 15 March 1990 is 4 years, 3 months and 17 days older than someone born on 2 July 1994: 1,570 days in total.
+          </div>
         </div>
 
         <div className={styles.calculatorWrapper}>

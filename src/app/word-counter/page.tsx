@@ -75,6 +75,13 @@ export default function WordCounterPage() {
             A fast, private online word counter and text analyzer. Track word quotas, check essay limits, inspect
             keyword density, and calculate speech durations in your browser.
           </p>
+
+          <div className={styles.bluf}>
+            Paste or type below and this free word counter shows words,
+            characters, sentences, paragraphs, and reading time as you write. Set an essay word limit to track how many
+            words you have left. Hyphenated words count as one and numbers count as words by default, with instant
+            toggles to customize rules. Your text stays entirely on your device.
+          </div>
         </header>
 
         <div className={styles.calculatorWrapper}>

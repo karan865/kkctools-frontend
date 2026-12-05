@@ -64,6 +64,10 @@ export default function EpoxyResinCalculatorPage() {
           <p className={styles.subtitle}>
             Accurate epoxy coverage for table tops, bar tops, river tables, and silicone molds. Calculate total volume in fluid ounces, gallons, or liters, split into exact Part A and Part B mix batches by volume or weight.
           </p>
+
+          <div className={styles.bluf}>
+            <strong>Bottom Line Up Front (BLUF):</strong> Multiply length × width × coat thickness to get cubic inches, then divide by 1.805 for fluid ounces or 231 for US gallons, and add 10% for waste. A 48 × 24 in table top at 1/8 in needs about 88 fl oz (about 44 fl oz resin and 44 fl oz hardener for a 1:1 mix).
+          </div>
         </div>
 
         <div className={styles.calculatorWrapper}>

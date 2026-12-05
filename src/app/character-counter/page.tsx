@@ -77,6 +77,13 @@ export default function CharacterCounterPage() {
             Analyze character length, words, sentences, whitespace, and storage bytes with real-time
             Unicode grapheme accuracy.
           </p>
+          <div className={styles.bluf}>
+            Paste or type below and the online
+            character counter updates as you go: characters with and without spaces, words,
+            sentences, lines, and UTF-8 bytes. Set a limit to see how many remaining characters you
+            have left before hitting platform boundaries. All emoji count as one character each, the
+            way people see them. Your text never leaves this browser.
+          </div>
         </header>
 
         <div className={styles.calculatorWrapper}>

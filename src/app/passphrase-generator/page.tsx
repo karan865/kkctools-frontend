@@ -112,6 +112,12 @@ export default function PassphraseGeneratorPage() {
             Generate a passphrase from the 7,776-word EFF Long Wordlist with live entropy breakdown,
             flexible separators, optional capitals or numbers, and bulk export—all inside your browser.
           </p>
+
+          <div className={styles.bluf}>
+            Generate a passphrase of random words that&apos;s strong and easy to remember: 6 words from a 7,776-word
+            list give about 77.5 bits, the length the EFF suggests. Choose 3 to 10 words, a separator, capitals or an
+            extra number, and the exact strength updates as you go. Everything is made in your browser and never sent.
+          </div>
         </div>
 
         <div className={styles.calculatorWrapper}>

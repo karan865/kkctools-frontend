@@ -77,6 +77,12 @@ export default function UuidGeneratorPage() {
             Generate RFC 9562 v4 random, v7 time-ordered, v5 (SHA-1), and v3 (MD5) UUIDs or Microsoft-style GUIDs,
             export up to 1,000 at once, and inspect or validate any identifier offline.
           </p>
+
+          <div className={styles.bluf}>
+            Generate valid RFC 9562 UUIDs and Microsoft-format GUIDs in your browser: random v4 (122 random bits),
+            sortable timestamp-ordered v7, deterministic v5 (SHA-1) or v3 (MD5), or validate and inspect any UUID.
+            Create up to 1,000 at once and copy or download — nothing leaves your device.
+          </div>
         </div>
 
         <div className={styles.calculatorWrapper}>

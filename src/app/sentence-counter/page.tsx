@@ -86,6 +86,14 @@ export default function SentenceCounterPage() {
               Analyze your prose with real-time sentence splitting, paragraph density monitoring,
               and customizable word threshold alerts.
             </p>
+
+            <div className={styles.bluf}>
+              Paste your text to count sentences, paragraphs,
+              and lines, with your average and longest sentence metrics. Abbreviations like
+              &ldquo;Dr.&rdquo; and &ldquo;Mr.&rdquo;, numeric values like 3.14, and initials like
+              &ldquo;J. K.&rdquo; do not break a sentence. Sentences longer than your custom limit
+              are automatically highlighted so you can refine and split them smoothly.
+            </div>
           </header>
 
           <div className={styles.calculatorWrapper}>

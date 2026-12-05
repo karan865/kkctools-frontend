@@ -64,6 +64,10 @@ export default function PulleyCalculatorPage() {
           <p className={styles.subtitle}>
             Comprehensive mechanical drive calculator for two-pulley systems, stock belt length and centre distance, multi-stage compound reductions, and wheel RPM to vehicle mph.
           </p>
+
+          <div className={styles.bluf}>
+            <strong>Bottom Line Up Front (BLUF):</strong> Driven RPM = driver RPM × driver diameter ÷ driven diameter. A 2-inch pulley at 1,725 RPM turning a 4-inch pulley gives 862.5 RPM, a 2:1 reduction, and the belt runs at about 903 feet per minute.
+          </div>
         </div>
 
         <div className={styles.calculatorWrapper}>

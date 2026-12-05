@@ -65,6 +65,10 @@ export default function SpeedsFeedsCalculatorPage() {
           <p className={styles.subtitle}>
             Comprehensive machining calculator for CNC milling, CNC wood routers, drilling, and rigid tapping. Calculate exact spindle RPM, table feed rate, radial chip thinning, and material removal rates.
           </p>
+
+          <div className={styles.bluf}>
+            <strong>Bottom Line Up Front (BLUF):</strong> RPM = (12 × SFM) ÷ (π × tool diameter), and feed rate = RPM × flutes × chip load. A 1/2-inch 3-flute end mill at 600 SFM runs 4,584 RPM; at 0.002 in per tooth that&apos;s a 27.5 IPM feed.
+          </div>
         </div>
 
         <div className={styles.calculatorWrapper}>

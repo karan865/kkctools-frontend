@@ -92,6 +92,10 @@ export default function FractionToPercentPage() {
           <p className={styles.subtitle}>
             Use this percentage finder to turn any fraction or test score into a percentage, or to find a percent of a number.
           </p>
+
+          <div className={styles.bluf}>
+            To turn a fraction or score into a percentage, divide the part by the whole and multiply by 100. For example: 4/5 = 80%, 16 out of 20 = 80%, 3/8 = 37.5%, and 1/3 = 33.3̅% (repeating decimal).
+          </div>
         </div>
 
         <div className={styles.calculatorWrapper}>
